@@ -1,0 +1,124 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C18 · Insertos y racks de plug-ins
+
+2
+00:00:07.400 --> 00:00:11.400
+Un inserto (INSERT) saca la señal
+del canal a un equipo externo.
+
+3
+00:00:11.600 --> 00:00:14.200
+El piano, sin el compresor…
+
+4
+00:00:14.400 --> 00:00:17.200
+…y con él: sale por la punta (SEND)…
+
+5
+00:00:17.400 --> 00:00:20.400
+…y vuelve comprimido
+por el anillo (RETURN).
+
+6
+00:00:20.600 --> 00:00:24.600
+Sin el inserto, vuelve a
+sonar con toda su dinámica.
+
+7
+00:00:25.400 --> 00:00:29.400
+En el canal, el inserto va
+después del EQ y antes del fader.
+
+8
+00:00:29.600 --> 00:00:34.000
+Lo que vuelve del equipo sigue por
+el fader, los envíos y el máster.
+
+9
+00:00:34.200 --> 00:00:38.600
+Por eso el fader no
+cambia cuánto comprime.
+
+10
+00:00:39.400 --> 00:00:43.400
+En una consola digital, el
+compresor es un PLUG-IN.
+
+11
+00:00:43.600 --> 00:00:47.600
+Va en una ranura (SLOT)
+del rack virtual del canal.
+
+12
+00:00:47.800 --> 00:00:51.800
+Hace lo mismo que el externo,
+sin cables ni conectores.
+
+13
+00:00:52.000 --> 00:00:56.600
+Cada canal y cada bus tienen sus ranuras.
+
+14
+00:00:57.400 --> 00:01:01.400
+En un bus: un ecualizador gráfico
+(GEQ 31) en la mezcla del wedge.
+
+15
+00:01:01.600 --> 00:01:05.600
+Bajamos 250 Hz y 2,5 kHz:
+el wedge suena más limpio.
+
+16
+00:01:05.800 --> 00:01:09.800
+Afecta a toda la mezcla
+de ese bus, no a un canal.
+
+17
+00:01:10.000 --> 00:01:12.800
+Plano otra vez.
+
+18
+00:01:13.400 --> 00:01:17.400
+Por USB, la consola graba
+los 32 canales del show.
+
+19
+00:01:17.600 --> 00:01:21.800
+32 canales a 48 kHz y
+24 bits: unos 37 Mbit/s.
+
+20
+00:01:22.000 --> 00:01:26.200
+Después se reproducen en los
+mismos canales: VIRTUAL SOUNDCHECK.
+
+21
+00:01:26.400 --> 00:01:30.600
+Se ajusta la mezcla sin
+la banda en el escenario.
+
+22
+00:01:31.400 --> 00:01:35.400
+Inserto: la señal sale, se
+procesa y vuelve al canal.
+
+23
+00:01:35.600 --> 00:01:39.400
+Afuera con cables, o adentro como plug-in.
+
+24
+00:01:39.600 --> 00:01:42.800
+Y por USB, la banda entera para ensayar.
+
+25
+00:01:43.300 --> 00:01:48.200
+El canal se puede abrir
+para sumarle un equipo.
+
+26
+00:01:48.400 --> 00:01:53.600
+Sigue: estructura de
+ganancia y line check (C19).

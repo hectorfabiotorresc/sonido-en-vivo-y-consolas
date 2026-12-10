@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C32 · El recorrido de la
+señal, de la fuente a la PA
+
+2
+00:00:07.400 --> 00:00:13.000
+Todo empieza como presión en el
+aire: el piano llega al micrófono.
+
+3
+00:00:13.200 --> 00:00:19.800
+El micrófono (MIC) la convierte
+en tensión: 20 mV por pascal.
+
+4
+00:00:20.000 --> 00:00:26.600
+Son apenas milivoltios:
+hay que amplificarlos.
+
+5
+00:00:27.400 --> 00:00:33.000
+En la medusa, el preamplificador
+(PREAMP) suma 20 dB…
+
+6
+00:00:33.200 --> 00:00:38.800
+…y el conversor lo pasa a números:
+dBFS, con 0 dBFS = +18 dBu.
+
+7
+00:00:39.000 --> 00:00:44.600
+24 bits a 48 kHz, por
+la red hasta la consola.
+
+8
+00:00:45.400 --> 00:00:51.200
+En el canal (CHANNEL),
+primero sin proceso…
+
+9
+00:00:54.000 --> 00:00:59.000
+…y con el HPF, la EQ (+4 dB
+en 3 kHz) y el compresor.
+
+10
+00:00:59.200 --> 00:01:04.600
+El piano gana presencia y se empareja.
+
+11
+00:01:05.400 --> 00:01:12.000
+El fader lo lleva al máster
+junto con la banda (MIX).
+
+12
+00:01:12.200 --> 00:01:19.600
+La consola lo devuelve como
+tensión: nivel de línea, en dBu.
+
+13
+00:01:20.400 --> 00:01:29.400
+El procesador del sistema (DSP) separa
+la mezcla: los agudos van a la caja…
+
+14
+00:01:30.000 --> 00:01:35.400
+…los graves, a los subwoofers…
+
+15
+00:01:36.000 --> 00:01:41.600
+…y sumados vuelven a ser la mezcla.
+
+16
+00:01:42.400 --> 00:01:49.600
+El amplificador (AMP) suma 32 dB:
+decenas de voltios en el parlante.
+
+17
+00:01:49.800 --> 00:01:57.600
+Con 8 Ω, eso son decenas
+de vatios: P = V²/R.
+
+18
+00:01:58.400 --> 00:02:05.600
+El parlante (SPEAKER) vuelve a hacer
+presión: 97 dB SPL con 1 W a 1 m.
+
+19
+00:02:05.800 --> 00:02:13.600
+Lo que se oye ahora es la
+presión a 1 m de la caja.
+
+20
+00:02:14.400 --> 00:02:20.400
+El aire (AIR) lleva el sonido a 343
+m/s: aquí, cien veces más lento.
+
+21
+00:02:20.600 --> 00:02:25.600
+A 20 m llega 58 ms después…
+
+22
+00:02:25.800 --> 00:02:30.600
+…y 26 dB más bajo: la
+presión cae con la distancia.
+
+23
+00:02:31.400 --> 00:02:35.800
+Presión, tensión, números,
+tensión y otra vez presión.
+
+24
+00:02:36.000 --> 00:02:43.800
+Del micrófono al oído: 1 ms en
+la consola y 58 ms en el aire.
+
+25
+00:02:44.300 --> 00:02:49.200
+Cada etapa cambia la señal de forma:
+seguirla es entender el sistema.
+
+26
+00:02:49.400 --> 00:02:54.600
+Sigue: patch de salidas y matrices (C33).

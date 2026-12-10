@@ -1,0 +1,235 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C07 · Microphone Types
+
+2
+00:00:07.400 --> 00:00:11.400
+A microphone turns air pressure
+into an electrical signal.
+
+3
+00:00:11.600 --> 00:00:16.200
+Three ways: DYNAMIC, CONDENSER and RIBBON.
+
+4
+00:00:16.400 --> 00:00:18.900
+All three hear the same piano: 94 dB SPL.
+
+5
+00:00:19.400 --> 00:00:23.400
+The dynamic mic, opened up:
+the workhorse of live sound.
+
+6
+00:00:23.600 --> 00:00:28.400
+The DIAPHRAGM has a small
+VOICE COIL glued to it.
+
+7
+00:00:28.600 --> 00:00:33.200
+The coil moves in a MAGNET's
+field, and that induces the signal.
+
+8
+00:00:33.400 --> 00:00:37.600
+It's a generator: no power needed,
+and it takes very high levels.
+
+9
+00:00:38.400 --> 00:00:42.200
+The condenser mic, opened up:
+its capsule is a capacitor.
+
+10
+00:00:42.400 --> 00:00:47.200
+A DIAPHRAGM a few microns
+thick, facing a fixed BACKPLATE.
+
+11
+00:00:47.400 --> 00:00:51.600
+As it moves, the GAP changes, and
+so do capacitance and voltage.
+
+12
+00:00:51.800 --> 00:00:54.800
+It needs voltage: without
++48V it gives nothing.
+
+13
+00:00:55.400 --> 00:00:59.600
+On the console, each channel has
+its own +48V (PHANTOM) button.
+
+14
+00:00:59.800 --> 00:01:04.600
+Switch it on with the fader
+down: it thumps as it connects.
+
+15
+00:01:04.800 --> 00:01:09.600
+It runs down the same cable: 48
+V on pins 2 and 3, back on pin 1.
+
+16
+00:01:09.800 --> 00:01:14.600
+Equal on both conductors: the
+balanced input doesn't hear it.
+
+17
+00:01:15.400 --> 00:01:19.600
+The ribbon mic: an aluminium strip
+about 2 microns thick (RIBBON).
+
+18
+00:01:19.800 --> 00:01:24.600
+It hangs between a MAGNET's poles
+and is itself the conductor.
+
+19
+00:01:24.800 --> 00:01:29.600
+It gives so little voltage
+that a TRANSFORMER steps it up.
+
+20
+00:01:30.400 --> 00:01:36.600
+It picks up front and back, not
+the sides: a FIGURE-8 pattern.
+
+21
+00:01:37.400 --> 00:01:43.200
+The dynamic gives about 2 mV per
+pascal: it needs +44 dB of GAIN.
+
+22
+00:01:43.600 --> 00:01:49.200
+The condenser, about 20 mV/Pa:
+20 dB more, so just +24 dB.
+
+23
+00:01:49.600 --> 00:01:53.000
+The ribbon, about 1
+mV/Pa: it needs +50 dB.
+
+24
+00:01:53.200 --> 00:01:58.600
+And no +48V: a passive ribbon doesn't use
+it, and a faulty cable could damage it.
+
+25
+00:01:59.400 --> 00:02:03.200
+The same drums through all
+three (SOLO), each at its gain.
+
+26
+00:02:03.400 --> 00:02:08.600
+Dynamic: a presence lift (5
+kHz), falling above 10 kHz.
+
+27
+00:02:08.900 --> 00:02:14.100
+Condenser: flat up to 20 kHz;
+hear how the hi-hat shines.
+
+28
+00:02:14.400 --> 00:02:19.600
+Ribbon: the highs roll off gently
+above 10 kHz; it sounds warmer.
+
+29
+00:02:19.800 --> 00:02:22.400
+None is better: each one has its job.
+
+30
+00:02:22.900 --> 00:02:26.900
+The WIRELESS handheld: the
+same CAPSULE, no cable.
+
+31
+00:02:27.100 --> 00:02:31.900
+Inside: a TRANSMITTER and its BATTERIES.
+
+32
+00:02:32.100 --> 00:02:37.100
+Its ANTENNA sends the audio
+by radio: 548.200 MHz.
+
+33
+00:02:37.900 --> 00:02:41.900
+The RECEIVER, tuned to
+the same UHF frequency.
+
+34
+00:02:42.100 --> 00:02:46.100
+It shows the radio signal
+(RF) and the audio (AF).
+
+35
+00:02:46.300 --> 00:02:50.100
+Its XLR OUT goes to the
+console, like any mic.
+
+36
+00:02:50.900 --> 00:02:55.100
+The radio wave also
+bounces off a METAL WALL.
+
+37
+00:02:55.300 --> 00:03:00.100
+Where the direct and reflected waves
+cancel, the signal drops (FADING).
+
+38
+00:03:00.300 --> 00:03:05.100
+With one ANTENNA, below the
+SQUELCH level the receiver mutes.
+
+39
+00:03:05.300 --> 00:03:10.100
+Five metres of the SINGER
+walking: three DROPOUTs.
+
+40
+00:03:10.900 --> 00:03:15.100
+DIVERSITY: two antennas,
+A and B, 80 cm apart.
+
+41
+00:03:15.300 --> 00:03:20.100
+The receiver uses the stronger
+one; both rarely drop at once.
+
+42
+00:03:20.300 --> 00:03:25.100
+The same walk, without a single dropout.
+
+43
+00:03:25.300 --> 00:03:30.100
+Fresh batteries and clear
+frequencies, before every show.
+
+44
+00:03:31.100 --> 00:03:35.300
+Dynamic: rugged, no
+power, for loud sources.
+
+45
+00:03:35.500 --> 00:03:39.700
+Condenser: +48V, sensitive,
+with highs up to 20 kHz.
+
+46
+00:03:39.900 --> 00:03:44.300
+Ribbon: figure-8, smooth and fragile.
+Wireless: radio and batteries.
+
+47
+00:03:44.800 --> 00:03:49.700
+Choosing the mic is the
+first decision in the sound.
+
+48
+00:03:49.900 --> 00:03:55.100
+Next: polar patterns and
+the proximity effect (C08).

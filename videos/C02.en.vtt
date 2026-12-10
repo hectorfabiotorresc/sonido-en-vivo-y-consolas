@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C02 · Phase & Polarity
+
+2
+00:00:07.600 --> 00:00:10.600
+A SPEAKER plays a 1 kHz tone.
+
+3
+00:00:10.800 --> 00:00:15.600
+MIC A picks it up at 1 m;
+only A is up on the console.
+
+4
+00:00:16.000 --> 00:00:22.600
+MIC B, at the same distance: both waves
+arrive together, and the sum rises 6 dB.
+
+5
+00:00:23.400 --> 00:00:26.800
+PHASE: where the wave is in its cycle.
+
+6
+00:00:27.000 --> 00:00:32.600
+B moves back 8.6 cm, a quarter wave:
+90° late, and the sum drops to +2.7 dB.
+
+7
+00:00:33.000 --> 00:00:37.600
+At 17 cm, half a wave (180°):
+when one pushes, the other pulls.
+
+8
+00:00:37.800 --> 00:00:41.800
+They cancel: −17 dB, almost
+silence. B, farther away, is weaker.
+
+9
+00:00:42.000 --> 00:00:46.600
+Back at 1 m, in phase again: +6 dB.
+
+10
+00:00:50.400 --> 00:00:53.800
+Now pink noise: every frequency at once.
+
+11
+00:00:54.000 --> 00:00:56.800
+With A and B at 1 m, the RTA stays even.
+
+12
+00:00:57.000 --> 00:01:02.800
+As B moves back, some frequencies add
+and others cancel: it sounds hollow.
+
+13
+00:01:03.000 --> 00:01:07.600
+B, 34 cm farther: 1 ms late. Half a
+cycle at 500 Hz, a full one at 1 kHz…
+
+14
+00:01:07.800 --> 00:01:13.400
+500, 1500, 2500 Hz…
+cancel: it's a COMB FILTER.
+
+15
+00:01:14.400 --> 00:01:18.800
+A SNARE drum often gets two
+mics: on TOP and on the BOTTOM.
+
+16
+00:01:19.000 --> 00:01:23.600
+The stick pushes the head down:
+above it, the air stretches.
+
+17
+00:01:23.800 --> 00:01:28.600
+Inside, the air is squeezed and
+pushes the bottom head down.
+
+18
+00:01:28.800 --> 00:01:33.600
+Below, the air is squeezed: the
+two mics get opposite pressures.
+
+19
+00:01:33.800 --> 00:01:37.600
+And the bottom one gets it 0.4
+ms later: the drum is 14 cm deep.
+
+20
+00:01:38.400 --> 00:01:43.600
+On the console, only the top mic
+(SNARE T): a full-bodied snare.
+
+21
+00:01:45.000 --> 00:01:50.600
+We bring up the bottom one (SNARE B): the
+body cancels, and the snare sounds thin.
+
+22
+00:01:50.800 --> 00:01:54.400
+Opposite polarity and 0.4 ms
+of delay: a comb from 0 Hz.
+
+23
+00:01:54.600 --> 00:01:57.600
+That's why the low end is lost.
+
+24
+00:01:58.400 --> 00:02:03.600
+The Ø button flips the POLARITY:
+it changes the signal's sign.
+
+25
+00:02:04.000 --> 00:02:09.600
+With Ø on SNARE B, both push
+together, and the body comes back.
+
+26
+00:02:09.800 --> 00:02:14.800
+It's not a delay: Ø flips
+every frequency at once.
+
+27
+00:02:15.000 --> 00:02:21.400
+The comb shifts: its first notch moves
+up to 1.2 kHz, where it matters less.
+
+28
+00:02:22.600 --> 00:02:27.400
+Phase: where the wave is in
+its cycle. A delay shifts it.
+
+29
+00:02:27.600 --> 00:02:32.400
+Polarity: the sign. Ø flips
+it at every frequency.
+
+30
+00:02:32.600 --> 00:02:37.600
+Two mics on one source: listen to
+the sum and check the polarity.
+
+31
+00:02:38.300 --> 00:02:43.800
+PHASE, POLARITY, COMB FILTER and
+Ø: two mics that add up or cancel.
+
+32
+00:02:44.000 --> 00:02:49.600
+Indoors or outdoors, sound
+behaves differently (C03).

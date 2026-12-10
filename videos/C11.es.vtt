@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C11 · Line arrays,
+subwoofers, wedges e in-ear
+
+2
+00:00:07.400 --> 00:00:11.400
+La consola de sala (FOH)
+está a 20 m del escenario.
+
+3
+00:00:11.600 --> 00:00:16.800
+El sistema: un line array colgado (LINE
+ARRAY) y subwoofers (SUBS) a cada lado.
+
+4
+00:00:17.000 --> 00:00:22.600
+En el escenario, el músico oye su mezcla
+en un WEDGE o en sus in-ear (IEM).
+
+5
+00:00:23.400 --> 00:00:27.400
+Primero, una sola caja (ONE
+BOX): se abre como una esfera.
+
+6
+00:00:27.600 --> 00:00:31.400
+Medimos con ruido rosa en
+la banda de 2 kHz, a 4 m…
+
+7
+00:00:31.800 --> 00:00:34.600
+…y a 16 m: 12 dB menos.
+
+8
+00:00:34.800 --> 00:00:37.600
+Cada doble de distancia, 6 dB menos.
+
+9
+00:00:38.400 --> 00:00:41.400
+Ahora suenan las ocho
+cajas, en línea recta.
+
+10
+00:00:41.600 --> 00:00:46.400
+Se acoplan: suman como una
+sola fuente larga (COUPLING).
+
+11
+00:00:46.800 --> 00:00:50.000
+De 4 a 16 m solo pierden 3,4 dB, no 12.
+
+12
+00:00:50.200 --> 00:00:53.800
+A 16 m, 16,9 dB más que una
+caja: unas 7 veces la presión.
+
+13
+00:00:54.400 --> 00:00:56.600
+Pero el público está abajo.
+
+14
+00:00:56.800 --> 00:01:01.000
+Recto, el arreglo tira todo
+al fondo: a 5 m llega poco.
+
+15
+00:01:01.400 --> 00:01:06.800
+Entre 5 y 35 m, 17 dB de diferencia
+en 2 kHz: adelante faltan agudos.
+
+16
+00:01:07.400 --> 00:01:10.600
+La solución: abrir ángulos
+entre las cajas (SPLAY).
+
+17
+00:01:10.800 --> 00:01:14.600
+El arreglo se curva en J:
+arriba, ángulos chicos.
+
+18
+00:01:14.800 --> 00:01:18.200
+Las cajas de arriba siguen
+acopladas y tiran lejos.
+
+19
+00:01:18.400 --> 00:01:21.800
+Abajo, ángulos grandes:
+cubren las primeras filas.
+
+20
+00:01:22.400 --> 00:01:24.800
+Con la J, la energía se reparte.
+
+21
+00:01:25.000 --> 00:01:29.200
+De 4 a 36 m, todo el público
+queda dentro de ±3 dB en 2 kHz.
+
+22
+00:01:29.600 --> 00:01:35.800
+A 5 m y a 35 m llega lo mismo: 84,9 dB.
+
+23
+00:01:36.400 --> 00:01:39.600
+En graves, un subwoofer suena
+igual hacia todos lados.
+
+24
+00:01:39.800 --> 00:01:44.200
+A 10 m, en el público
+(AUDIENCE): 96 dB en 63 Hz.
+
+25
+00:01:44.600 --> 00:01:49.800
+Atrás, en el escenario (STAGE), todavía
+más: 101 dB. Ensucia los micrófonos.
+
+26
+00:01:50.400 --> 00:01:53.400
+Damos vuelta el sub de arriba (REVERSED).
+
+27
+00:01:53.600 --> 00:01:57.000
+Le damos 2,2 ms de retardo y
+la polaridad invertida (Ø).
+
+28
+00:01:57.200 --> 00:02:00.800
+Adelante siguen sumando:
+93 dB a 10 m (3 dB menos).
+
+29
+00:02:01.200 --> 00:02:05.000
+Atrás llegan juntos y en
+contrafase: se anulan.
+
+30
+00:02:05.100 --> 00:02:08.900
+En el escenario, 16 dB menos:
+un arreglo cardioide (CARDIOID).
+
+31
+00:02:09.400 --> 00:02:12.600
+En el escenario, el músico
+oye su mezcla en un wedge.
+
+32
+00:02:12.800 --> 00:02:16.200
+Oye también la banda:
+97 dB(A) en su lugar.
+
+33
+00:02:16.400 --> 00:02:20.000
+Para oírse, el wedge suena más:
+104 dB(A) en el oído (EAR).
+
+34
+00:02:20.200 --> 00:02:23.600
+A 104 dB(A), el oído aguanta
+6 minutos al día (NIOSH).
+
+35
+00:02:23.800 --> 00:02:28.600
+Y si el wedge sube más, vuelve
+al micrófono: acopla (FEEDBACK).
+
+36
+00:02:29.400 --> 00:02:32.400
+Otra opción: audífonos
+cerrados (HEADPHONES).
+
+37
+00:02:32.600 --> 00:02:36.600
+Tapan el oído: la banda
+llega 13 dB más baja.
+
+38
+00:02:36.800 --> 00:02:40.200
+La mezcla suena clara con
+menos nivel: 90 dB(A).
+
+39
+00:02:40.400 --> 00:02:44.000
+Van con cable: sirven a quien
+no se mueve, como el baterista.
+
+40
+00:02:44.400 --> 00:02:47.800
+In-ear (IEM): un transmisor
+manda la mezcla por radio…
+
+41
+00:02:48.000 --> 00:02:51.400
+…a una petaca (RECEIVER),
+y de ahí a los auriculares.
+
+42
+00:02:51.600 --> 00:02:55.400
+Sellan el oído: la banda
+llega 24 dB más baja.
+
+43
+00:02:55.600 --> 00:02:59.200
+La misma mezcla, clara a 84
+dB(A): más de 8 horas al día.
+
+44
+00:02:59.400 --> 00:03:02.800
+Sin wedge en el escenario, no hay acople.
+
+45
+00:03:03.600 --> 00:03:08.000
+Line array: acoplado tira
+lejos; en J cubre parejo.
+
+46
+00:03:08.200 --> 00:03:12.800
+Subs en cardioide: graves
+al público, no al escenario.
+
+47
+00:03:13.000 --> 00:03:17.600
+In-ear: menos nivel en
+el oído y sin acople.
+
+48
+00:03:18.300 --> 00:03:23.200
+Del sistema al oído del músico,
+cada parlante en su lugar.
+
+49
+00:03:23.400 --> 00:03:28.600
+Sigue: la anatomía de la consola (C12).

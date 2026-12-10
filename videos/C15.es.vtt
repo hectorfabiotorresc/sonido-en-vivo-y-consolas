@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C15 · La tira de canal
+
+2
+00:00:07.500 --> 00:00:11.300
+Cada canal tiene la
+misma tira de controles.
+
+3
+00:00:11.500 --> 00:00:16.800
+Entra arriba (INPUT) y baja, bloque
+a bloque, hasta el fader (OUTPUT).
+
+4
+00:00:17.300 --> 00:00:20.500
+Piano con micrófono de
+condensador: primero, +48V.
+
+5
+00:00:20.700 --> 00:00:22.900
+Con poca ganancia, llega débil.
+
+6
+00:00:23.200 --> 00:00:28.600
+GAIN: se sube mientras toca,
+hasta picos entre −18 y −6 dBFS.
+
+7
+00:00:29.000 --> 00:00:32.300
+Con demasiada, el conversor
+recorta y distorsiona.
+
+8
+00:00:32.600 --> 00:00:36.200
+La ganancia se fija una vez.
+El fader es para mezclar.
+
+9
+00:00:36.500 --> 00:00:40.400
+Ø invierte la polaridad:
+para micrófonos enfrentados.
+
+10
+00:00:41.300 --> 00:00:44.800
+Por el pie de micrófono sube
+el retumbe del escenario.
+
+11
+00:00:45.000 --> 00:00:48.200
+Escucha el retumbe de
+fondo, por debajo de 60 Hz.
+
+12
+00:00:48.500 --> 00:00:53.000
+HPF, filtro pasa altos: corta lo que
+está por debajo de su frecuencia.
+
+13
+00:00:53.200 --> 00:00:57.800
+A 120 Hz el retumbe baja más de
+15 dB; el piano casi no cambia.
+
+14
+00:01:00.300 --> 00:01:03.800
+La compuerta (GATE) está en la pantalla.
+
+15
+00:01:06.700 --> 00:01:09.000
+Entre frase y frase se oye un zumbido.
+
+16
+00:01:09.200 --> 00:01:12.600
+Encendida, solo pasa lo que
+supera el umbral (THRESHOLD).
+
+17
+00:01:12.800 --> 00:01:15.800
+RANGE: cuánto baja al
+cerrar. Ojo con las colas.
+
+18
+00:01:16.300 --> 00:01:20.800
+Micrófono muy cerca de las
+cuerdas: más graves y aspereza.
+
+19
+00:01:21.200 --> 00:01:27.800
+LO: se cortan 5 dB en 220
+Hz. El piano pierde lo opaco.
+
+20
+00:01:28.200 --> 00:01:34.800
+MID: se cortan 5 dB en 3,2
+kHz, donde estaba la aspereza.
+
+21
+00:01:35.200 --> 00:01:37.800
+HI: un realce suave de aire en 8 kHz.
+
+22
+00:01:38.000 --> 00:01:44.600
+Antes y después (EQ IN / OUT).
+Primero se corta; se realza poco.
+
+23
+00:01:46.300 --> 00:01:50.000
+El piano cambia mucho de
+volumen: frases suaves y fuertes.
+
+24
+00:01:50.300 --> 00:01:55.800
+Sin compresor, lo suave se pierde
+en la mezcla y lo fuerte salta.
+
+25
+00:01:56.100 --> 00:02:01.400
+COMP: sobre el umbral (THRESHOLD)
+reduce según la relación (RATIO 4:1).
+
+26
+00:02:01.700 --> 00:02:04.600
+Ataque 3 ms, liberación 100 ms.
+
+27
+00:02:04.800 --> 00:02:08.000
+Hasta 6 dB de reducción
+(GR): el nivel queda parejo.
+
+28
+00:02:09.500 --> 00:02:14.000
+INSERT abre el camino del canal
+para pasar por otro procesador.
+
+29
+00:02:14.300 --> 00:02:18.800
+En el jack TRS: la punta (TIP)
+envía y el anillo (RING) retorna.
+
+30
+00:02:19.000 --> 00:02:22.600
+En una consola digital,
+el inserto es un plug-in.
+
+31
+00:02:23.300 --> 00:02:29.800
+AUX 1 manda el piano al monitor.
+Es PRE: no depende del fader.
+
+32
+00:02:33.000 --> 00:02:37.200
+Se baja el fader: el público deja
+de oír el piano; el monitor, no.
+
+33
+00:02:37.400 --> 00:02:42.400
+AUX 2 manda el piano a la
+reverberación. Es POST: sigue al fader.
+
+34
+00:02:42.600 --> 00:02:48.200
+Con el fader abajo, la
+reverberación también se va.
+
+35
+00:02:50.300 --> 00:02:55.000
+PAN ubica el piano entre el
+altavoz izquierdo y el derecho.
+
+36
+00:02:55.300 --> 00:03:02.600
+El piano va al centro: lo
+oye igual todo el público.
+
+37
+00:03:04.300 --> 00:03:09.400
+MUTE apaga el canal en todas sus salidas.
+
+38
+00:03:11.600 --> 00:03:17.200
+SOLO (PFL): solo en los audífonos del
+técnico. El público oye la mezcla.
+
+39
+00:03:17.500 --> 00:03:20.800
+Así se revisa un canal
+sin que nadie más lo note.
+
+40
+00:03:22.300 --> 00:03:27.400
+El FADER es el último bloque: decide
+cuánto de este canal va a la mezcla.
+
+41
+00:03:27.700 --> 00:03:33.500
+Se trabaja cerca de 0 dB (U, ganancia
+unitaria), donde tiene más resolución.
+
+42
+00:03:33.800 --> 00:03:39.500
+Si la ganancia está bien fijada,
+los faders quedan cerca de U.
+
+43
+00:03:42.300 --> 00:03:48.000
+GAIN, HPF, GATE, EQ, COMP, INSERT,
+AUX, PAN, MUTE, SOLO, FADER.
+
+44
+00:03:48.500 --> 00:03:53.000
+Siguiente: C16 · Buses

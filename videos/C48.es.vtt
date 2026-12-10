@@ -1,0 +1,104 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C48 · Herramientas de medición
+
+2
+00:00:07.400 --> 00:00:12.400
+El ruido blanco (WHITE NOISE) tiene la
+misma energía en cada Hz: suena chillón.
+
+3
+00:00:12.600 --> 00:00:15.000
+En el RTA sube 3 dB por octava.
+
+4
+00:00:15.200 --> 00:00:20.600
+El ruido rosa (PINK NOISE) tiene la misma
+energía en cada octava: plano en el RTA.
+
+5
+00:00:20.800 --> 00:00:26.600
+Por eso se mide con ruido rosa:
+cada octava pesa lo mismo.
+
+6
+00:00:27.400 --> 00:00:32.600
+La función de transferencia (TRANSFER
+FUNCTION) compara dos señales.
+
+7
+00:00:32.800 --> 00:00:38.000
+La referencia (REFERENCE), lo que entra
+al sistema, y el micrófono de medición.
+
+8
+00:00:38.200 --> 00:00:43.000
+El RTA se mueve con la música;
+la función de transferencia, no.
+
+9
+00:00:43.200 --> 00:00:48.600
+Muestra el sistema: +4 dB en 200 Hz
+y −4 dB arriba, con cualquier música.
+
+10
+00:00:49.400 --> 00:00:53.800
+El micrófono está a 30 m: el
+sonido tarda 87,5 ms (DELAY).
+
+11
+00:00:54.000 --> 00:00:56.600
+Sin compensarlo, la fase es ruido.
+
+12
+00:00:56.800 --> 00:01:02.000
+Con el retardo compensado, la
+coherencia (COHERENCE) sube cerca de 1.
+
+13
+00:01:02.200 --> 00:01:05.200
+Cerca de 1, la medición es confiable.
+
+14
+00:01:05.400 --> 00:01:10.600
+Si el público hace ruido, la
+coherencia cae en esas frecuencias.
+
+15
+00:01:11.400 --> 00:01:16.600
+El sonómetro (SPL METER) mide el nivel: en
+dBA, como el oído; en dBC, con los graves.
+
+16
+00:01:16.800 --> 00:01:20.000
+Se promedia 1 segundo (slow).
+
+17
+00:01:20.200 --> 00:01:26.000
+Con 6 dB más de subwoofers, los
+dBC suben mucho más que los dBA.
+
+18
+00:01:26.200 --> 00:01:30.600
+Para los límites de ruido se
+usa dBA; para los graves, dBC.
+
+19
+00:01:31.400 --> 00:01:36.800
+Ruido rosa, función de transferencia
+con coherencia y sonómetro.
+
+20
+00:01:37.000 --> 00:01:42.800
+Se mide antes de ecualizar:
+primero se ve, después se corrige.
+
+21
+00:01:43.300 --> 00:01:48.200
+Medir es escuchar con números.
+
+22
+00:01:48.400 --> 00:01:53.600
+Sigue: buenas prácticas (C49).

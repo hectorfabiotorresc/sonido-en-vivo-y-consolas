@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C12 · Anatomía de la consola
+
+2
+00:00:07.400 --> 00:00:11.600
+TSPM LIVE 32: una consola
+digital de 32 canales.
+
+3
+00:00:11.800 --> 00:00:16.800
+Entradas (INPUTS) a los lados; la
+pantalla (SCREEN), en el centro.
+
+4
+00:00:17.000 --> 00:00:22.600
+Abajo, la sección MASTER.
+Atrás, los conectores.
+
+5
+00:00:23.300 --> 00:00:27.000
+32 tiras de canal (CHANNEL
+STRIP), todas iguales.
+
+6
+00:00:27.200 --> 00:00:30.600
+Una por cada micrófono o instrumento.
+
+7
+00:00:30.800 --> 00:00:33.600
+SCRIBBLE STRIP: nombre y color del canal.
+
+8
+00:00:33.800 --> 00:00:36.600
+Batería en rojo, voces en azul.
+
+9
+00:00:36.800 --> 00:00:42.600
+METER: el nivel de cada
+canal mientras la banda toca.
+
+10
+00:00:42.800 --> 00:00:48.400
+Abajo, el FADER: cuánto de
+ese canal va a la mezcla.
+
+11
+00:00:49.300 --> 00:00:53.200
+Con capas (LAYERS), los mismos
+faders controlan otras cosas.
+
+12
+00:00:53.400 --> 00:00:56.800
+LAYER 1: los 32 canales de entrada.
+
+13
+00:00:57.000 --> 00:01:00.800
+BUS: los faders pasan a ser
+los niveles de las mezclas.
+
+14
+00:01:01.000 --> 00:01:04.800
+Monitores (MON), efectos
+(FX) y grupos (GRP).
+
+15
+00:01:05.000 --> 00:01:08.800
+DCA: un fader controla
+un grupo de canales.
+
+16
+00:01:09.000 --> 00:01:12.800
+Los faders son motorizados:
+se mueven solos.
+
+17
+00:01:13.000 --> 00:01:16.800
+Volver a LAYER 1 trae
+los canales de vuelta.
+
+18
+00:01:17.000 --> 00:01:20.600
+Cambiar de capa no cambia el sonido.
+
+19
+00:01:21.300 --> 00:01:26.800
+SEL elige el canal que se edita.
+
+20
+00:01:27.000 --> 00:01:31.400
+La pantalla (SCREEN) muestra
+ese canal en detalle.
+
+21
+00:01:31.600 --> 00:01:35.800
+EQ, dinámica, envíos y
+medidores en una vista.
+
+22
+00:01:36.000 --> 00:01:42.600
+Los ENCODERS de abajo ajustan
+lo que muestra la pantalla.
+
+23
+00:01:43.300 --> 00:01:48.000
+MAIN L/R: el fader máster,
+la salida al sistema de sala.
+
+24
+00:01:48.200 --> 00:01:53.800
+Su medidor estéreo no debe llegar al rojo.
+
+25
+00:01:54.000 --> 00:01:59.600
+Bajar el máster 10 dB
+baja toda la mezcla 10 dB.
+
+26
+00:01:59.800 --> 00:02:05.400
+El balance no cambia, solo el volumen.
+
+27
+00:02:07.600 --> 00:02:10.800
+SCENE: guarda y recupera toda la mezcla.
+
+28
+00:02:11.300 --> 00:02:13.600
+Atrás, el panel de conectores.
+
+29
+00:02:13.800 --> 00:02:19.600
+INPUTS: entradas XLR de
+micrófono y de línea.
+
+30
+00:02:19.800 --> 00:02:25.400
+OUTPUTS: salidas XLR hacia
+amplificadores y parlantes.
+
+31
+00:02:25.600 --> 00:02:30.000
+AUX OUT: las mezclas de
+monitores del escenario.
+
+32
+00:02:30.200 --> 00:02:34.600
+AUDIO NETWORK: un cable de red
+trae las señales de la medusa.
+
+33
+00:02:35.300 --> 00:02:40.600
+TALKBACK: el técnico
+habla con los músicos.
+
+34
+00:02:41.000 --> 00:02:46.000
+Mientras se oprime TALK, su
+micrófono va a los monitores.
+
+35
+00:02:46.200 --> 00:02:52.600
+El público no lo oye:
+no pasa por el MAIN L/R.
+
+36
+00:02:53.300 --> 00:02:58.600
+PHONES: el volumen de los
+audífonos del técnico.
+
+37
+00:02:58.800 --> 00:03:04.600
+Sin solo, los audífonos
+oyen la mezcla principal.
+
+38
+00:03:05.000 --> 00:03:10.600
+SOLO en el piano: en los
+audífonos queda solo el piano.
+
+39
+00:03:10.800 --> 00:03:16.600
+El público sigue oyendo
+la mezcla completa.
+
+40
+00:03:19.500 --> 00:03:25.000
+Esa es la consola completa.
+Ahora, cada sección en detalle.

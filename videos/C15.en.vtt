@@ -1,0 +1,210 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C15 · The Channel Strip
+
+2
+00:00:07.500 --> 00:00:11.300
+Every channel has the
+same strip of controls.
+
+3
+00:00:11.500 --> 00:00:16.800
+In at the top (INPUT), down block
+by block, out at the fader (OUTPUT).
+
+4
+00:00:17.300 --> 00:00:20.500
+Piano on a condenser
+mic: first, +48V phantom.
+
+5
+00:00:20.700 --> 00:00:22.900
+Too little gain: a weak signal.
+
+6
+00:00:23.200 --> 00:00:28.600
+GAIN: raise it while it plays,
+until peaks hit −18 to −6 dBFS.
+
+7
+00:00:29.000 --> 00:00:32.300
+Too much gain: the converter
+clips and distorts.
+
+8
+00:00:32.600 --> 00:00:36.200
+Gain is set once, at the
+start. The fader is for mixing.
+
+9
+00:00:36.500 --> 00:00:40.400
+Ø flips polarity: for
+mics facing each other.
+
+10
+00:00:41.300 --> 00:00:44.800
+Stage rumble travels up the mic stand.
+
+11
+00:00:45.000 --> 00:00:48.200
+Listen for the rumble
+underneath, below 60 Hz.
+
+12
+00:00:48.500 --> 00:00:53.000
+HPF, the high-pass filter, cuts
+everything below its frequency.
+
+13
+00:00:53.200 --> 00:00:57.800
+At 120 Hz the rumble drops over
+15 dB; the piano barely changes.
+
+14
+00:01:00.300 --> 00:01:03.800
+The GATE lives on the
+selected channel's screen.
+
+15
+00:01:06.700 --> 00:01:09.000
+Between phrases you can hear a hum.
+
+16
+00:01:09.200 --> 00:01:12.600
+On, it only passes what
+exceeds the THRESHOLD.
+
+17
+00:01:12.800 --> 00:01:15.800
+RANGE: how far it drops. Mind long tails.
+
+18
+00:01:16.300 --> 00:01:20.800
+A mic close to the strings thickens
+the low end and adds harshness.
+
+19
+00:01:21.200 --> 00:01:27.800
+LO: cut 5 dB at 220 Hz. The mud goes away.
+
+20
+00:01:28.200 --> 00:01:34.800
+MID: cut 5 dB at 3.2 kHz,
+where the harshness was.
+
+21
+00:01:35.200 --> 00:01:37.800
+HI: a gentle air boost at 8 kHz.
+
+22
+00:01:38.000 --> 00:01:44.600
+Before and after (EQ IN / OUT).
+Cut first; boost sparingly.
+
+23
+00:01:46.300 --> 00:01:50.000
+The piano swings in level:
+soft phrases and loud phrases.
+
+24
+00:01:50.300 --> 00:01:55.800
+Without compression, the soft parts
+get lost and the loud parts jump out.
+
+25
+00:01:56.100 --> 00:02:01.400
+COMP: above the THRESHOLD, it
+reduces by the RATIO (4:1).
+
+26
+00:02:01.700 --> 00:02:04.600
+Attack 3 ms, release 100 ms.
+
+27
+00:02:04.800 --> 00:02:08.000
+Up to 6 dB of gain reduction
+(GR): a steadier level.
+
+28
+00:02:09.500 --> 00:02:14.000
+INSERT opens the channel path to
+route through another processor.
+
+29
+00:02:14.300 --> 00:02:18.800
+On the TRS jack, the TIP
+sends and the RING returns.
+
+30
+00:02:19.000 --> 00:02:22.600
+On a digital console,
+the insert is a plug-in.
+
+31
+00:02:23.300 --> 00:02:29.800
+AUX 1 feeds the player's wedge.
+It's PRE: fader-independent.
+
+32
+00:02:33.000 --> 00:02:37.200
+Fader down: the audience loses
+the piano; the wedge doesn't.
+
+33
+00:02:37.400 --> 00:02:42.400
+AUX 2 feeds the reverb. It's
+POST: it follows the fader.
+
+34
+00:02:42.600 --> 00:02:48.200
+With the fader down, the
+reverb goes away too.
+
+35
+00:02:50.300 --> 00:02:55.000
+PAN places the piano between
+the left and right speakers.
+
+36
+00:02:55.300 --> 00:03:02.600
+The piano goes dead center, so the
+whole audience hears it equally.
+
+37
+00:03:04.300 --> 00:03:09.400
+MUTE kills the channel at every output.
+
+38
+00:03:11.600 --> 00:03:17.200
+SOLO (PFL): alone in the engineer's
+phones. The audience hears the mix.
+
+39
+00:03:17.500 --> 00:03:20.800
+Check a channel without anyone noticing.
+
+40
+00:03:22.300 --> 00:03:27.400
+The FADER is the last block: it decides
+how much of this channel goes to the mix.
+
+41
+00:03:27.700 --> 00:03:33.500
+Work it near 0 dB (U, unity gain),
+where it has the most resolution.
+
+42
+00:03:33.800 --> 00:03:39.500
+With gain set right, the
+faders end up near U.
+
+43
+00:03:42.300 --> 00:03:48.000
+GAIN, HPF, GATE, EQ, COMP, INSERT,
+AUX, PAN, MUTE, SOLO, FADER.
+
+44
+00:03:48.500 --> 00:03:53.000
+Next: C16 · Buses

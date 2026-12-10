@@ -1,0 +1,202 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C10 · Amplifiers & Speakers
+
+2
+00:00:07.400 --> 00:00:11.600
+The console delivers
+line level: a few volts.
+
+3
+00:00:11.800 --> 00:00:16.200
+The AMP gives power to the SPEAKER.
+
+4
+00:00:16.400 --> 00:00:20.800
+The ACTIVE speaker carries
+its own amp inside.
+
+5
+00:00:21.400 --> 00:00:25.600
+Line level comes in and
+the amp adds 32 dB of gain.
+
+6
+00:00:25.800 --> 00:00:30.400
+The GAIN knobs attenuate
+the input: here, −11 dB.
+
+7
+00:00:30.600 --> 00:00:34.000
+The green light (SIGNAL)
+shows there is signal.
+
+8
+00:00:34.200 --> 00:00:37.600
+The output reaches about 57 V peak.
+
+9
+00:00:38.400 --> 00:00:41.000
+We turn the knob all the way up (0 dB).
+
+10
+00:00:41.200 --> 00:00:45.400
+The signal asks for more
+voltage than the supply gives.
+
+11
+00:00:45.600 --> 00:00:48.400
+It clips at ±102 V (CLIP): it distorts.
+
+12
+00:00:48.600 --> 00:00:52.600
+Back at −11 dB, it sounds clean.
+
+13
+00:00:53.400 --> 00:00:57.600
+The SPEAKON cable carries
+the power to an 8 Ω speaker.
+
+14
+00:00:57.800 --> 00:01:04.600
+Power = V² / R (IMPEDANCE):
+into 8 Ω, up to 650 W.
+
+15
+00:01:05.400 --> 00:01:08.400
+A second speaker, in parallel:
+
+16
+00:01:08.600 --> 00:01:12.800
+with the LINK cable the load drops
+to 4 Ω and the current doubles.
+
+17
+00:01:13.000 --> 00:01:17.600
+Up to 1100 W, not double: the
+supply sags with the current.
+
+18
+00:01:18.400 --> 00:01:22.600
+Sensitivity: 97 dB of pressure
+(SPL) at 1 m with 1 W.
+
+19
+00:01:22.800 --> 00:01:27.000
+Double the power adds only 3 dB.
+
+20
+00:01:27.200 --> 00:01:32.600
+650 W gives 125 dB at 1 m; each
+doubling of distance, −6 dB.
+
+21
+00:01:33.400 --> 00:01:36.400
+In BRIDGE, both channels
+drive one speaker.
+
+22
+00:01:36.600 --> 00:01:40.600
+One pushes, the other pulls:
+twice the voltage, ×4 the power.
+
+23
+00:01:40.800 --> 00:01:46.600
+On channel A's SPEAKON, pins 1+
+and 2+: up to 2200 W into 8 Ω.
+
+24
+00:01:47.400 --> 00:01:50.800
+With two speakers (4 Ω),
+each channel sees 2 Ω.
+
+25
+00:01:51.000 --> 00:01:54.800
+The current goes past 25
+A: it shuts down (PROTECT).
+
+26
+00:01:55.000 --> 00:01:58.600
+In bridge, this amp needs 8 Ω or more.
+
+27
+00:01:59.400 --> 00:02:03.000
+Inside the PASSIVE speaker:
+a WOOFER and a HORN.
+
+28
+00:02:03.200 --> 00:02:06.800
+The amp is outside; the
+CROSSOVER is inside.
+
+29
+00:02:07.000 --> 00:02:09.800
+The crossover sends
+the lows to the woofer…
+
+30
+00:02:10.000 --> 00:02:12.800
+…and the highs to the horn, from 1.6 kHz.
+
+31
+00:02:13.000 --> 00:02:15.400
+Together, the full sound.
+
+32
+00:02:15.600 --> 00:02:18.400
+The horn is 10 dB more
+sensitive: too bright.
+
+33
+00:02:18.600 --> 00:02:20.900
+Two resistors (L-PAD) even it out.
+
+34
+00:02:21.400 --> 00:02:24.400
+Line level goes into the
+active speaker (LINE IN).
+
+35
+00:02:24.600 --> 00:02:28.400
+Inside, a DSP does the
+crossover, 24 dB per octave.
+
+36
+00:02:28.600 --> 00:02:32.000
+Each way has its own AMP:
+1000 W woofer, 250 W horn.
+
+37
+00:02:32.200 --> 00:02:36.000
+Turn it up too far and the
+LIMIT acts before clipping.
+
+38
+00:02:36.200 --> 00:02:39.600
+It never clips: the
+DSP knows its own amps.
+
+39
+00:02:40.600 --> 00:02:44.600
+The amp delivers power: P = V² /
+R, up to what its supply gives.
+
+40
+00:02:44.800 --> 00:02:49.000
+In bridge, twice the voltage: 8 Ω or more.
+
+41
+00:02:49.200 --> 00:02:53.600
+Passive: crossover inside, amp
+outside. Active: all inside.
+
+42
+00:02:54.300 --> 00:02:59.200
+From amp to speaker, power becomes sound.
+
+43
+00:02:59.400 --> 00:03:04.600
+Next: line arrays, subwoofers,
+wedges and IEM (C11).

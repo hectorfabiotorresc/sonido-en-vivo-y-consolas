@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C08 · Polar Patterns & Proximity
+
+2
+00:00:07.400 --> 00:00:11.400
+A microphone doesn't hear
+equally from every direction.
+
+3
+00:00:11.600 --> 00:00:16.000
+This handheld condenser (VOCAL
+MIC) has three PATTERNs.
+
+4
+00:00:16.200 --> 00:00:19.800
+The SOURCE plays piano 1 m
+away and circles around it.
+
+5
+00:00:20.400 --> 00:00:24.400
+OMNI (omnidirectional): it hears
+equally in every direction.
+
+6
+00:00:24.600 --> 00:00:29.600
+The source goes halfway around:
+the level doesn't change.
+
+7
+00:00:29.800 --> 00:00:36.600
+So it also picks up the room,
+the wedge, everything nearby.
+
+8
+00:00:37.400 --> 00:00:41.400
+CARDIOID: heart-shaped, it faces forward.
+
+9
+00:00:41.600 --> 00:00:46.400
+From behind (180°) it barely
+picks up: that's its NULL.
+
+10
+00:00:46.600 --> 00:00:50.400
+At 90°, half: −6 dB.
+
+11
+00:00:50.600 --> 00:00:54.600
+In front (0°), all of it.
+
+12
+00:00:55.400 --> 00:00:59.400
+SUPERCARDIOID: narrower at the front.
+
+13
+00:00:59.600 --> 00:01:02.400
+The source goes around again.
+
+14
+00:01:02.600 --> 00:01:06.400
+At 90° it drops more than
+the cardioid: −8.6 dB.
+
+15
+00:01:06.600 --> 00:01:10.200
+Its NULL is at 126°.
+
+16
+00:01:10.400 --> 00:01:13.600
+At the back, a small REAR LOBE: −11.7 dB.
+
+17
+00:01:14.400 --> 00:01:17.600
+The WEDGE sends sound
+back toward the stage.
+
+18
+00:01:17.800 --> 00:01:23.400
+With a CARDIOID it goes behind the
+mic, in its NULL: very little gets in.
+
+19
+00:01:23.800 --> 00:01:29.400
+With OMNI, it all comes in.
+
+20
+00:01:29.800 --> 00:01:35.200
+With a SUPERCARDIOID, the rear
+lobe faces it: more gets in.
+
+21
+00:01:35.400 --> 00:01:42.200
+For a SUPERCARDIOID, the wedge
+goes at 126°, in its NULL.
+
+22
+00:01:43.000 --> 00:01:46.400
+How is it done? By mixing
+two ideal responses.
+
+23
+00:01:46.600 --> 00:01:51.200
+Pressure (OMNI) plus gradient
+(FIGURE-8), half and half: CARDIOID.
+
+24
+00:01:51.400 --> 00:01:55.400
+At the back, the figure-8's
+opposite sign cancels the sphere.
+
+25
+00:01:55.600 --> 00:01:58.400
+More figure-8, narrower: SUPERCARDIOID.
+
+26
+00:01:59.000 --> 00:02:04.200
+Now the source moves in, with PINK
+NOISE so we can see it on the RTA.
+
+27
+00:02:04.400 --> 00:02:09.200
+From 1 m to 3 cm: the GAIN comes down
+30 dB to make up for the distance.
+
+28
+00:02:09.400 --> 00:02:14.200
+Even so, the lows rise: +19 dB at 100 Hz.
+
+29
+00:02:14.400 --> 00:02:18.200
+That's the PROXIMITY EFFECT.
+
+30
+00:02:18.400 --> 00:02:22.200
+Up close the wave is curved, and
+the gradient grows in the lows.
+
+31
+00:02:23.000 --> 00:02:28.200
+With the piano: at 3 cm it
+sounds deeper and fuller.
+
+32
+00:02:28.400 --> 00:02:33.000
+At 30 cm, thinner.
+
+33
+00:02:33.200 --> 00:02:36.200
+Singers use it: moving in adds body.
+
+34
+00:02:37.000 --> 00:02:40.600
+The same pink noise at
+3 cm, with CARDIOID.
+
+35
+00:02:40.800 --> 00:02:46.400
+With OMNI it's gone: it only
+hears pressure, not gradient.
+
+36
+00:02:46.600 --> 00:02:50.200
+The omni has no proximity effect.
+
+37
+00:02:51.000 --> 00:02:55.000
+On the console, the channel's
+HPF keeps it in check.
+
+38
+00:02:55.200 --> 00:03:00.400
+At 150 Hz it stops booming
+and keeps its presence.
+
+39
+00:03:00.600 --> 00:03:07.200
+Moving the mic back a little works too.
+
+40
+00:03:08.200 --> 00:03:12.000
+OMNI: hears everything
+equally, no proximity effect.
+
+41
+00:03:12.200 --> 00:03:16.000
+CARDIOID: null at the back; the
+wedge, in front of the singer.
+
+42
+00:03:16.200 --> 00:03:20.000
+SUPERCARDIOID: narrower;
+the wedge at 126°.
+
+43
+00:03:20.200 --> 00:03:23.400
+And up close, more lows:
+the PROXIMITY EFFECT.
+
+44
+00:03:23.900 --> 00:03:28.800
+The pattern decides what the
+mic hears, and what it doesn't.
+
+45
+00:03:29.000 --> 00:03:34.200
+Next: DI boxes (C09).

@@ -1,0 +1,107 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C24 · Graphic EQ
+
+2
+00:00:07.400 --> 00:00:11.400
+A graphic EQ (GEQ) has 31
+fixed bands (31 BANDS).
+
+3
+00:00:11.600 --> 00:00:15.800
+One every third of an
+octave, from 20 Hz to 20 kHz.
+
+4
+00:00:16.000 --> 00:00:21.800
+Each fader cuts or boosts only
+its band: here, 1 kHz at −12 dB.
+
+5
+00:00:22.000 --> 00:00:30.600
+The faders draw the curve themselves:
+that's why it's called graphic.
+
+6
+00:00:31.400 --> 00:00:35.600
+The bands OVERLAP: each one
+reaches into its neighbors.
+
+7
+00:00:35.800 --> 00:00:42.800
+Three neighbors at −6 dB make a −8.6
+dB dip, almost three times wider.
+
+8
+00:00:43.000 --> 00:00:48.600
+That's why you move them in
+small steps, watching the curve.
+
+9
+00:00:49.400 --> 00:00:53.400
+The GEQ goes on an OUTPUT:
+AUX 1, the WEDGE mix.
+
+10
+00:00:53.600 --> 00:00:59.200
+Pink noise shows its resonances:
+250 Hz, 630 Hz, 2.5 kHz and 4 kHz.
+
+11
+00:00:59.400 --> 00:01:04.800
+The GEQ cuts them and
+the wedge comes out flat.
+
+12
+00:01:05.200 --> 00:01:10.800
+With the band: this is
+the wedge uncorrected…
+
+13
+00:01:11.000 --> 00:01:18.600
+…and corrected: it applies to everything
+that comes out of that speaker.
+
+14
+00:01:19.400 --> 00:01:26.400
+If the problem belongs to one CHANNEL,
+like this piano resonance at 700 Hz…
+
+15
+00:01:26.600 --> 00:01:32.400
+…the GEQ has no 700 band: with 630 and
+800, a peak stays and two holes open.
+
+16
+00:01:32.600 --> 00:01:38.600
+The channel's parametric EQ (PEQ) goes
+right to 700 Hz, as narrow as needed.
+
+17
+00:01:38.800 --> 00:01:44.600
+On the channel, the parametric; on
+the outputs, wedge or PA, the graphic.
+
+18
+00:01:45.400 --> 00:01:49.400
+31 fixed bands that overlap.
+
+19
+00:01:49.600 --> 00:01:53.400
+On the outputs it fixes
+the speaker and the room.
+
+20
+00:01:53.600 --> 00:01:56.800
+And one channel's problem,
+with its parametric.
+
+21
+00:01:57.300 --> 00:02:02.200
+Every EQ has its place.
+
+22
+00:02:02.400 --> 00:02:07.600
+Next: Compressor (C25).

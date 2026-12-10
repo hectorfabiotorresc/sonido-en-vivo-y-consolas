@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C46 · Diseño del sistema
+
+2
+00:00:07.400 --> 00:00:12.800
+La primera fila queda debajo del line
+array, fuera de su cobertura (COVERAGE).
+
+3
+00:00:13.000 --> 00:00:16.000
+Le faltan los agudos: suena opaco.
+
+4
+00:00:16.200 --> 00:00:22.000
+Un front fill (FRONT FILL) en el
+borde del escenario cubre esas filas.
+
+5
+00:00:22.200 --> 00:00:26.600
+Cada zona del público,
+cubierta por alguna caja.
+
+6
+00:00:27.400 --> 00:00:32.800
+Una fuente puntual (POINT SOURCE): −6
+dB cada vez que se duplica la distancia.
+
+7
+00:00:33.000 --> 00:00:36.000
+De 10 a 40 m, −12 dB.
+
+8
+00:00:36.200 --> 00:00:41.600
+Un line array (LINE ARRAY) curvado
+reparte el nivel: de 10 a 40 m, −3 dB.
+
+9
+00:00:41.800 --> 00:00:48.600
+Las cajas de arriba apuntan
+lejos; las de abajo, cerca.
+
+10
+00:00:49.400 --> 00:00:54.600
+El presupuesto de SPL (SPL BUDGET): 100
+dB en la mesa y 12 dB más para los picos.
+
+11
+00:00:54.800 --> 00:00:58.000
+Faltan 6 dB: los limitadores
+aplastan los picos.
+
+12
+00:00:58.200 --> 00:01:04.000
+Con un sistema 6 dB más grande,
+los picos pasan limpios.
+
+13
+00:01:04.200 --> 00:01:08.600
+El presupuesto se hace antes
+del show, sobre el plano.
+
+14
+00:01:09.400 --> 00:01:14.600
+Subwoofers (SUBWOOFERS) a los dos lados:
+fuera del centro, uno llega más tarde.
+
+15
+00:01:14.800 --> 00:01:18.000
+Con 3 m de diferencia, 57 Hz se cancela.
+
+16
+00:01:18.200 --> 00:01:24.000
+Juntos en el centro, llegan a
+la vez a todos los asientos.
+
+17
+00:01:24.200 --> 00:01:28.600
+Y el bombo suena parejo
+en todo el público.
+
+18
+00:01:29.400 --> 00:01:34.800
+Cobertura, presupuesto de SPL, line
+array y subwoofers: sobre el plano.
+
+19
+00:01:35.000 --> 00:01:40.800
+Después se suman los fills
+y las torres de retardo.
+
+20
+00:01:41.300 --> 00:01:46.200
+Un buen diseño se hace antes
+de colgar la primera caja.
+
+21
+00:01:46.400 --> 00:01:51.600
+Sigue: alineación de PA y monitores (C47).

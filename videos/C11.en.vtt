@@ -1,0 +1,235 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C11 · Line Arrays, Subs, Wedges & IEM
+
+2
+00:00:07.400 --> 00:00:11.400
+The front-of-house (FOH) console
+sits 20 m from the stage.
+
+3
+00:00:11.600 --> 00:00:16.800
+The system: a flown LINE
+ARRAY and SUBS on each side.
+
+4
+00:00:17.000 --> 00:00:22.600
+On stage, the musician hears a
+mix on a WEDGE or in-ears (IEM).
+
+5
+00:00:23.400 --> 00:00:27.400
+First, a single box (ONE BOX):
+it spreads like a sphere.
+
+6
+00:00:27.600 --> 00:00:31.400
+We measure with pink noise
+in the 2 kHz band, at 4 m…
+
+7
+00:00:31.800 --> 00:00:34.600
+…and at 16 m: 12 dB less.
+
+8
+00:00:34.800 --> 00:00:37.600
+Each doubling of distance, 6 dB less.
+
+9
+00:00:38.400 --> 00:00:41.400
+Now all eight boxes
+play, in a straight line.
+
+10
+00:00:41.600 --> 00:00:46.400
+They couple: they add up like
+one long source (COUPLING).
+
+11
+00:00:46.800 --> 00:00:50.000
+From 4 to 16 m they lose
+only 3.4 dB, not 12.
+
+12
+00:00:50.200 --> 00:00:53.800
+At 16 m, 16.9 dB above one
+box: about 7× the pressure.
+
+13
+00:00:54.400 --> 00:00:56.600
+But the audience is down below.
+
+14
+00:00:56.800 --> 00:01:01.000
+Straight, the array throws everything
+to the back: little reaches 5 m.
+
+15
+00:01:01.400 --> 00:01:06.800
+Between 5 and 35 m, 17 dB of difference
+at 2 kHz: the front lacks highs.
+
+16
+00:01:07.400 --> 00:01:10.600
+The fix: open angles
+between the boxes (SPLAY).
+
+17
+00:01:10.800 --> 00:01:14.600
+The array curves into a J:
+small angles at the top.
+
+18
+00:01:14.800 --> 00:01:18.200
+The top boxes stay coupled and throw far.
+
+19
+00:01:18.400 --> 00:01:21.800
+At the bottom, wide angles
+cover the front rows.
+
+20
+00:01:22.400 --> 00:01:24.800
+With the J, the energy is spread out.
+
+21
+00:01:25.000 --> 00:01:29.200
+From 4 to 36 m, the whole
+audience is within ±3 dB at 2 kHz.
+
+22
+00:01:29.600 --> 00:01:35.800
+At 5 m and at 35 m, the
+same level: 84.9 dB.
+
+23
+00:01:36.400 --> 00:01:39.600
+Down low, a sub radiates
+equally in all directions.
+
+24
+00:01:39.800 --> 00:01:44.200
+At 10 m, in the AUDIENCE: 96 dB at 63 Hz.
+
+25
+00:01:44.600 --> 00:01:49.800
+Behind, on STAGE, even more:
+101 dB. It muddies the mics.
+
+26
+00:01:50.400 --> 00:01:53.400
+We turn the top sub around (REVERSED).
+
+27
+00:01:53.600 --> 00:01:57.000
+We give it 2.2 ms of delay
+and reversed polarity (Ø).
+
+28
+00:01:57.200 --> 00:02:00.800
+In front they still add up:
+93 dB at 10 m (3 dB less).
+
+29
+00:02:01.200 --> 00:02:05.000
+Behind, they arrive together
+and out of phase: they cancel.
+
+30
+00:02:05.100 --> 00:02:08.900
+On stage, 16 dB less low end:
+a cardioid array (CARDIOID).
+
+31
+00:02:09.400 --> 00:02:12.600
+On stage, the musician
+hears their mix on a wedge.
+
+32
+00:02:12.800 --> 00:02:16.200
+They also hear the band:
+97 dB(A) where they stand.
+
+33
+00:02:16.400 --> 00:02:20.000
+To be heard, the wedge plays
+louder: 104 dB(A) at the EAR.
+
+34
+00:02:20.200 --> 00:02:23.600
+At 104 dB(A), the ear can
+take 6 minutes a day (NIOSH).
+
+35
+00:02:23.800 --> 00:02:28.600
+Push the wedge further and it
+feeds back into the mic (FEEDBACK).
+
+36
+00:02:29.400 --> 00:02:32.400
+Another option: closed-back HEADPHONES.
+
+37
+00:02:32.600 --> 00:02:36.600
+They cover the ear: the
+band arrives 13 dB lower.
+
+38
+00:02:36.800 --> 00:02:40.200
+The mix sounds clear at
+a lower level: 90 dB(A).
+
+39
+00:02:40.400 --> 00:02:44.000
+They're wired: fine for players
+who stay put, like drummers.
+
+40
+00:02:44.400 --> 00:02:47.800
+In-ears (IEM): a transmitter
+sends the mix over radio…
+
+41
+00:02:48.000 --> 00:02:51.400
+…to a bodypack (RECEIVER),
+and on to the earpieces.
+
+42
+00:02:51.600 --> 00:02:55.400
+They seal the ear: the
+band arrives 24 dB lower.
+
+43
+00:02:55.600 --> 00:02:59.200
+The same mix, clear at 84
+dB(A): over 8 hours a day.
+
+44
+00:02:59.400 --> 00:03:02.800
+No wedge on stage, so no feedback.
+
+45
+00:03:03.600 --> 00:03:08.000
+Line array: coupled, it throws
+far; as a J, it covers evenly.
+
+46
+00:03:08.200 --> 00:03:12.800
+Cardioid subs: low end to
+the audience, not the stage.
+
+47
+00:03:13.000 --> 00:03:17.600
+In-ears: lower level at
+the ear, and no feedback.
+
+48
+00:03:18.300 --> 00:03:23.200
+From the system to the musician's
+ear, every speaker in its place.
+
+49
+00:03:23.400 --> 00:03:28.600
+Next: Console Anatomy (C12).

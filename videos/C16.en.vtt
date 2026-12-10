@@ -1,0 +1,163 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C16 · Buses: Aux,
+Groups, DCA, Matrix, Main
+
+2
+00:00:07.400 --> 00:00:11.400
+Each channel is sent to several
+places through the buses.
+
+3
+00:00:11.600 --> 00:00:16.000
+MAIN feeds the PA; the AUX buses
+feed the monitors and the FX.
+
+4
+00:00:16.200 --> 00:00:21.800
+The MATRIX outputs feed the delay
+tower and the recording (REC).
+
+5
+00:00:23.400 --> 00:00:27.400
+All channels add up on
+the stereo MAIN L/R bus.
+
+6
+00:00:27.600 --> 00:00:31.600
+Its fader moves the
+whole house mix at once.
+
+7
+00:00:31.800 --> 00:00:35.800
+It's what the audience
+hears through the PA.
+
+8
+00:00:36.400 --> 00:00:40.400
+AUX 1 builds the pianist's
+wedge mix; we listen with AFL.
+
+9
+00:00:40.600 --> 00:00:44.600
+In the house, the piano FADER goes down…
+
+10
+00:00:44.800 --> 00:00:48.800
+…and nothing changes in the wedge.
+
+11
+00:00:49.000 --> 00:00:52.800
+The send is PRE: it
+leaves before the fader.
+
+12
+00:00:53.400 --> 00:00:57.400
+If the send were POST, it
+would leave after the fader.
+
+13
+00:00:57.600 --> 00:01:01.600
+Now, pulling the fader also
+takes the piano out of the wedge.
+
+14
+00:01:01.800 --> 00:01:06.800
+That's why monitors are fed PRE: the
+musician doesn't depend on the house.
+
+15
+00:01:08.400 --> 00:01:12.400
+The send to the effect (FX) is POST.
+
+16
+00:01:12.600 --> 00:01:16.600
+Pulling the fader takes away the
+piano and its reverb together.
+
+17
+00:01:16.800 --> 00:01:21.800
+If it were PRE, the reverb
+would keep ringing on its own.
+
+18
+00:01:23.400 --> 00:01:27.400
+A GROUP sums audio: here, the drums.
+
+19
+00:01:27.600 --> 00:01:31.600
+Pull it down: the drums
+go… but their REVERB stays.
+
+20
+00:01:31.800 --> 00:01:35.800
+The FX sends leave each
+channel, before the group.
+
+21
+00:01:36.000 --> 00:01:39.800
+A group is for processing
+the sum, not for muting it.
+
+22
+00:01:40.400 --> 00:01:44.400
+A DCA sums no audio: it moves
+its channels' faders remotely.
+
+23
+00:01:44.600 --> 00:01:48.600
+Pull it down: the drums and
+their reverb go together.
+
+24
+00:01:48.800 --> 00:01:52.800
+POST sends follow the faders,
+and the DCA moves them.
+
+25
+00:01:53.000 --> 00:01:56.800
+To ride whole sections, use the DCA.
+
+26
+00:01:57.400 --> 00:02:01.400
+At the back of the audience, the
+PA arrives late: it's 40 m away.
+
+27
+00:02:01.600 --> 00:02:05.600
+A tower 10 m away, fed by a
+MATRIX, arrives first: an ECHO.
+
+28
+00:02:05.800 --> 00:02:09.800
+The matrix output has a DELAY: 97.5 ms.
+
+29
+00:02:10.000 --> 00:02:14.400
+Now the tower lands just after
+the PA: one single source.
+
+30
+00:02:17.400 --> 00:02:21.600
+Monitors PRE; effects POST.
+
+31
+00:02:21.800 --> 00:02:26.400
+A GROUP sums and processes; a
+DCA moves faders without summing.
+
+32
+00:02:26.600 --> 00:02:30.800
+And the matrices send the mixes
+to each zone, with their delay.
+
+33
+00:02:31.300 --> 00:02:36.200
+Every bus, a destination: the house,
+the musician, the FX, the tower.
+
+34
+00:02:36.400 --> 00:02:41.600
+Next: Solo, PFL/AFL & Metering (C17).

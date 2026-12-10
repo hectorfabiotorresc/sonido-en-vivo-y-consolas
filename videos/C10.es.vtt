@@ -1,0 +1,203 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C10 · Amplificadores y parlantes
+
+2
+00:00:07.400 --> 00:00:11.600
+La consola entrega nivel de
+línea: unos pocos voltios.
+
+3
+00:00:11.800 --> 00:00:16.200
+El amplificador (AMP) da
+potencia al parlante (SPEAKER).
+
+4
+00:00:16.400 --> 00:00:20.800
+El parlante activo (ACTIVE)
+lleva su amplificador adentro.
+
+5
+00:00:21.400 --> 00:00:25.600
+Entra nivel de línea y el
+amplificador suma 32 dB de ganancia.
+
+6
+00:00:25.800 --> 00:00:30.400
+Las perillas (GAIN) atenúan
+la entrada: aquí, −11 dB.
+
+7
+00:00:30.600 --> 00:00:34.000
+La luz verde (SIGNAL) dice que hay señal.
+
+8
+00:00:34.200 --> 00:00:37.600
+La salida llega a unos 57 V de pico.
+
+9
+00:00:38.400 --> 00:00:41.000
+Subimos la perilla al máximo (0 dB).
+
+10
+00:00:41.200 --> 00:00:45.400
+La señal pide más tensión
+de la que da la fuente.
+
+11
+00:00:45.600 --> 00:00:48.400
+Se recorta en ±102 V (CLIP): distorsiona.
+
+12
+00:00:48.600 --> 00:00:52.600
+De vuelta a −11 dB, suena limpio.
+
+13
+00:00:53.400 --> 00:00:57.600
+Por el cable (SPEAKON) va la
+potencia a un parlante de 8 Ω.
+
+14
+00:00:57.800 --> 00:01:04.600
+Potencia = V² / R (IMPEDANCE):
+con 8 Ω, hasta 650 W.
+
+15
+00:01:05.400 --> 00:01:08.400
+Un segundo parlante, en paralelo:
+
+16
+00:01:08.600 --> 00:01:12.800
+con el cable LINK la carga baja
+a 4 Ω y la corriente se duplica.
+
+17
+00:01:13.000 --> 00:01:17.600
+Hasta 1100 W, no el doble: la
+fuente cae con la corriente.
+
+18
+00:01:18.400 --> 00:01:22.600
+Sensibilidad: 97 dB de
+presión (SPL) a 1 m con 1 W.
+
+19
+00:01:22.800 --> 00:01:27.000
+El doble de potencia suma solo 3 dB.
+
+20
+00:01:27.200 --> 00:01:32.600
+650 W dan 125 dB a 1 m; cada
+doble de distancia, −6 dB.
+
+21
+00:01:33.400 --> 00:01:36.400
+En puente (BRIDGE), dos
+canales y un parlante.
+
+22
+00:01:36.600 --> 00:01:40.600
+Uno empuja y el otro tira: el
+doble de tensión, ×4 de potencia.
+
+23
+00:01:40.800 --> 00:01:46.600
+En el SPEAKON del canal A, pines
+1+ y 2+: hasta 2200 W en 8 Ω.
+
+24
+00:01:47.400 --> 00:01:50.800
+Con dos parlantes (4
+Ω), cada canal ve 2 Ω.
+
+25
+00:01:51.000 --> 00:01:54.800
+La corriente pasa de 25
+A: se protege (PROTECT).
+
+26
+00:01:55.000 --> 00:01:58.600
+En puente, este
+amplificador pide 8 Ω o más.
+
+27
+00:01:59.400 --> 00:02:03.000
+Adentro del pasivo (PASSIVE):
+WOOFER y bocina (HORN).
+
+28
+00:02:03.200 --> 00:02:06.800
+El amplificador está afuera;
+el cruce (CROSSOVER), adentro.
+
+29
+00:02:07.000 --> 00:02:09.800
+El cruce manda los graves al woofer…
+
+30
+00:02:10.000 --> 00:02:12.800
+…y los agudos a la bocina, desde 1,6 kHz.
+
+31
+00:02:13.000 --> 00:02:15.400
+Juntos, el sonido completo.
+
+32
+00:02:15.600 --> 00:02:18.400
+La bocina es 10 dB más
+sensible: sobran agudos.
+
+33
+00:02:18.600 --> 00:02:20.900
+Dos resistencias (L-PAD) la igualan.
+
+34
+00:02:21.400 --> 00:02:24.400
+Al parlante activo entra
+nivel de línea (LINE IN).
+
+35
+00:02:24.600 --> 00:02:28.400
+Adentro, un DSP hace el
+cruce, 24 dB por octava.
+
+36
+00:02:28.600 --> 00:02:32.000
+Cada vía con su AMP: 1000 W
+al woofer, 250 W a la bocina.
+
+37
+00:02:32.200 --> 00:02:36.000
+Si se sube de más, el limitador
+(LIMIT) actúa antes del recorte.
+
+38
+00:02:36.200 --> 00:02:39.600
+Nunca recorta: el DSP
+conoce a sus amplificadores.
+
+39
+00:02:40.600 --> 00:02:44.600
+El amplificador da potencia: P =
+V² / R, hasta lo que da su fuente.
+
+40
+00:02:44.800 --> 00:02:49.000
+En puente, el doble de tensión: 8 Ω o más.
+
+41
+00:02:49.200 --> 00:02:53.600
+Pasivo: cruce adentro, amplificador
+afuera. Activo: todo adentro.
+
+42
+00:02:54.300 --> 00:02:59.200
+Del amplificador al parlante,
+la potencia se vuelve sonido.
+
+43
+00:02:59.400 --> 00:03:04.600
+Sigue: line arrays, subwoofers,
+monitores e in-ear (C11).

@@ -1,0 +1,124 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C38 · Analógico y digital juntos
+
+2
+00:00:07.400 --> 00:00:13.000
+AES3 lleva dos canales digitales
+por un solo cable XLR de 110 Ω.
+
+3
+00:00:13.200 --> 00:00:19.000
+Llega a 100 m y el reloj viaja con los
+datos: el receptor se engancha solo.
+
+4
+00:00:19.200 --> 00:00:24.600
+S/PDIF es la versión doméstica:
+RCA de 75 Ω o fibra óptica.
+
+5
+00:00:25.400 --> 00:00:31.000
+ADAT lleva 8 canales por una sola fibra
+óptica, con la luz roja de TOSLINK.
+
+6
+00:00:31.200 --> 00:00:37.000
+A 48 kHz son 8 canales de 24
+bits; a 96 kHz, la mitad (S/MUX).
+
+7
+00:00:37.200 --> 00:00:42.600
+Un PREAMP de 8 canales suma entradas
+por la tarjeta de la consola.
+
+8
+00:00:43.400 --> 00:00:49.200
+Todos los equipos digitales tienen que
+muestrear con un mismo reloj (WORD CLOCK).
+
+9
+00:00:49.400 --> 00:00:56.400
+Con su reloj interno (INTERNAL), el PREAMP
+va 0,1 % rápido: un clic por segundo.
+
+10
+00:00:56.800 --> 00:01:02.200
+La consola es el reloj maestro y los
+demás la siguen por cable BNC de 75 Ω…
+
+11
+00:01:02.400 --> 00:01:07.600
+…y el último de la cadena lleva una
+terminación de 75 Ω (TERMINATOR).
+
+12
+00:01:09.400 --> 00:01:14.600
+Cada entrada analógica pasa por un AD
+y cada salida por un DA (CONVERTERS).
+
+13
+00:01:14.800 --> 00:01:19.800
+En la consola, AD, proceso y
+DA suman 48 muestras: 1 ms.
+
+14
+00:01:20.000 --> 00:01:24.600
+Un enlace analógico suma otro DA y
+otro AD (0,75 ms); AES3 no suma nada.
+
+15
+00:01:25.400 --> 00:01:31.000
+Por USB 2.0, la tarjeta graba 32
+canales y devuelve otros 32 (USB).
+
+16
+00:01:31.200 --> 00:01:36.200
+Se graba cada canal tal
+como entra, con 24 bits…
+
+17
+00:01:36.400 --> 00:01:42.600
+…y reproducido en los mismos canales
+(VIRTUAL SOUNDCHECK), suena igual.
+
+18
+00:01:42.800 --> 00:01:46.600
+32 canales de ida y 32 de vuelta:
+73,7 Mbit/s; USB 2.0 da 480.
+
+19
+00:01:47.400 --> 00:01:52.800
+Si la sesión está a 44,1 kHz y la
+consola a 48 kHz (SAMPLE RATE)…
+
+20
+00:01:53.000 --> 00:01:57.000
+…sin convertir suena 8,8 % más
+rápida y 1,5 semitonos más aguda.
+
+21
+00:01:57.200 --> 00:02:04.600
+Con todo a 48 kHz, o
+convertida, vuelve a sonar bien.
+
+22
+00:02:05.400 --> 00:02:10.800
+AES3 y ADAT llevan canales, un solo
+reloj los sincroniza y USB graba todo.
+
+23
+00:02:11.000 --> 00:02:16.800
+Y todos a la misma frecuencia de muestreo.
+
+24
+00:02:17.300 --> 00:02:22.200
+Analógico y digital conviven bien
+cuando todos siguen un mismo reloj.
+
+25
+00:02:22.400 --> 00:02:27.600
+Sigue: seguir la señal para
+encontrar fallas (C39).

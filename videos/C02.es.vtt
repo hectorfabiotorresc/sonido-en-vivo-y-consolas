@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C02 · Fase y polaridad
+
+2
+00:00:07.600 --> 00:00:10.600
+Un parlante (SPEAKER)
+toca un tono de 1 kHz.
+
+3
+00:00:10.800 --> 00:00:15.600
+El micrófono A (MIC A) lo capta a
+1 m; en la consola suena solo A.
+
+4
+00:00:16.000 --> 00:00:22.600
+MIC B, a la misma distancia: las dos
+ondas llegan juntas y la suma sube 6 dB.
+
+5
+00:00:23.400 --> 00:00:26.800
+La fase (PHASE): en qué
+punto de su ciclo va la onda.
+
+6
+00:00:27.000 --> 00:00:32.600
+B se aleja 8,6 cm, un cuarto de onda:
+llega 90° tarde y la suma baja a +2,7 dB.
+
+7
+00:00:33.000 --> 00:00:37.600
+A 17 cm, media onda (180°):
+cuando una empuja, la otra tira.
+
+8
+00:00:37.800 --> 00:00:41.800
+Se restan: −17 dB, casi silencio.
+B, más lejos, llega más débil.
+
+9
+00:00:42.000 --> 00:00:46.600
+De vuelta a 1 m, otra vez en fase: +6 dB.
+
+10
+00:00:50.400 --> 00:00:53.800
+Ahora, ruido rosa: todas
+las frecuencias a la vez.
+
+11
+00:00:54.000 --> 00:00:56.800
+Con A y B a 1 m, el RTA queda parejo.
+
+12
+00:00:57.000 --> 00:01:02.800
+Al alejar B, unas frecuencias suman
+y otras se restan: suena hueco.
+
+13
+00:01:03.000 --> 00:01:07.600
+B, a 34 cm más: llega 1 ms tarde.
+Medio ciclo en 500 Hz, uno en 1 kHz…
+
+14
+00:01:07.800 --> 00:01:13.400
+Se anulan 500, 1500, 2500 Hz…: es
+un filtro de peine (COMB FILTER).
+
+15
+00:01:14.400 --> 00:01:18.800
+En una caja (SNARE) se usan dos
+micrófonos: arriba (TOP) y abajo (BOTTOM).
+
+16
+00:01:19.000 --> 00:01:23.600
+El palo hunde el parche:
+encima, el aire se estira.
+
+17
+00:01:23.800 --> 00:01:28.600
+Adentro se comprime y empuja
+hacia abajo el parche de abajo.
+
+18
+00:01:28.800 --> 00:01:33.600
+Debajo, el aire se comprime: los
+micrófonos reciben presiones opuestas.
+
+19
+00:01:33.800 --> 00:01:37.600
+Y el de abajo, 0,4 ms
+después: la caja mide 14 cm.
+
+20
+00:01:38.400 --> 00:01:43.600
+En la consola, solo el micrófono de
+arriba (SNARE T): la caja con cuerpo.
+
+21
+00:01:45.000 --> 00:01:50.600
+Subimos el de abajo (SNARE B): el
+cuerpo se resta y la caja suena delgada.
+
+22
+00:01:50.800 --> 00:01:54.400
+Polaridad opuesta y 0,4 ms de
+retardo: un peine desde 0 Hz.
+
+23
+00:01:54.600 --> 00:01:57.600
+Por eso se pierden los graves.
+
+24
+00:01:58.400 --> 00:02:03.600
+El botón Ø invierte la polaridad
+(POLARITY): cambia el signo de la señal.
+
+25
+00:02:04.000 --> 00:02:09.600
+Con Ø en SNARE B, los dos empujan
+juntos y vuelve el cuerpo.
+
+26
+00:02:09.800 --> 00:02:14.800
+No es un retraso: Ø invierte
+todas las frecuencias a la vez.
+
+27
+00:02:15.000 --> 00:02:21.400
+El peine se corre: su primer diente
+sube a 1,2 kHz, donde molesta menos.
+
+28
+00:02:22.600 --> 00:02:27.400
+Fase: en qué punto del ciclo va
+la onda. Un retraso la corre.
+
+29
+00:02:27.600 --> 00:02:32.400
+Polaridad: el signo. Ø la
+invierte en todas las frecuencias.
+
+30
+00:02:32.600 --> 00:02:37.600
+Dos micrófonos en una misma fuente:
+escucha la suma y revisa la polaridad.
+
+31
+00:02:38.300 --> 00:02:43.800
+PHASE, POLARITY, COMB FILTER y Ø:
+dos micrófonos que suman o se restan.
+
+32
+00:02:44.000 --> 00:02:49.600
+En una sala o al aire libre, el
+sonido se comporta distinto (C03).

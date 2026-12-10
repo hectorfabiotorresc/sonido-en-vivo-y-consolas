@@ -1,0 +1,164 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C30 · Mezcla de monitores
+y mezcla principal
+
+2
+00:00:07.400 --> 00:00:12.600
+Con las mismas entradas, la consola
+arma varias mezclas a la vez.
+
+3
+00:00:12.800 --> 00:00:19.600
+La principal (MAIN MIX) sale por el
+máster hacia la PA: es la del público.
+
+4
+00:00:20.400 --> 00:00:25.400
+La de monitores (MONITOR MIX) sale
+por un aux: el AUX 1 va al wedge.
+
+5
+00:00:25.600 --> 00:00:30.600
+Lleva lo que pide el pianista: su
+piano, el bajo, el bombo y algo de caja…
+
+6
+00:00:30.800 --> 00:00:35.800
+…sin guitarra ni teclado:
+otra mezcla, para otro oído.
+
+7
+00:00:36.400 --> 00:00:41.600
+Los envíos de monitor salen antes
+del fader (PRE FADER), como en C16.
+
+8
+00:00:41.800 --> 00:00:47.600
+En la sala bajan el piano
+12 dB: el wedge sigue igual.
+
+9
+00:00:47.800 --> 00:00:53.600
+Cada ingeniero mueve su
+mezcla sin tocar la del otro.
+
+10
+00:00:54.400 --> 00:00:59.400
+¿En qué punto del canal sale el
+envío? Antes del fader hay dos.
+
+11
+00:00:59.600 --> 00:01:04.800
+PRE 1 sale después del HPF y la
+puerta, antes de la EQ y el compresor.
+
+12
+00:01:05.000 --> 00:01:10.000
+En la sala recortan los
+graves del piano con la EQ…
+
+13
+00:01:10.200 --> 00:01:15.600
+…y con PRE 1 el wedge no cambia: el
+pianista sigue oyendo su piano entero.
+
+14
+00:01:16.400 --> 00:01:21.600
+PRE 2 sale después de todo el proceso:
+EQ y compresor, antes del fader.
+
+15
+00:01:21.800 --> 00:01:27.200
+Con PRE 2, el recorte de graves
+de la sala también llega al wedge…
+
+16
+00:01:27.400 --> 00:01:32.200
+…y el pianista pierde
+el cuerpo de su piano.
+
+17
+00:01:32.400 --> 00:01:37.600
+El StudioLive trae los
+aux en PRE 1 de fábrica.
+
+18
+00:01:38.400 --> 00:01:43.600
+En la sala comprimen el piano: 4:1
+y +8 dB de ganancia de compensación.
+
+19
+00:01:43.800 --> 00:01:48.800
+Con PRE 2, el compresor también
+está en el camino del wedge…
+
+20
+00:01:49.000 --> 00:01:54.400
+…en cada pausa suelta la reducción y el
+lazo pasa de 0 dB: acople (FEEDBACK).
+
+21
+00:01:54.600 --> 00:01:59.600
+El wedge vuelve al micrófono
+y silba cerca de 2,5 kHz.
+
+22
+00:02:00.400 --> 00:02:05.600
+La solución: el wedge en
+PRE 1, antes del compresor.
+
+23
+00:02:05.800 --> 00:02:10.800
+El lazo queda 7 dB bajo 0 y
+las pausas quedan limpias.
+
+24
+00:02:11.000 --> 00:02:15.800
+Por eso PRE 2 se evita
+en los monitores de piso.
+
+25
+00:02:16.400 --> 00:02:21.600
+El in-ear (IN-EAR) recibe su
+mezcla por radio: aquí, el AUX 2.
+
+26
+00:02:21.800 --> 00:02:28.800
+Ningún parlante apunta al micrófono:
+no hay lazo y PRE 2 no acopla.
+
+27
+00:02:29.600 --> 00:02:35.400
+Con PRE 1, el piano llega sin
+compresor: sus picos saltan en el oído…
+
+28
+00:02:36.000 --> 00:02:41.800
+…con PRE 2, comprimido y parejo: el
+manual lo recomienda para in-ear.
+
+29
+00:02:42.400 --> 00:02:46.400
+Monitores antes del fader:
+cada músico, su mezcla.
+
+30
+00:02:46.600 --> 00:02:50.400
+Wedges en PRE 1: el
+compresor fuera del lazo.
+
+31
+00:02:50.600 --> 00:02:53.800
+In-ear en PRE 2: comprimido y sin lazo.
+
+32
+00:02:54.300 --> 00:02:59.200
+La mezcla de monitores es otra
+mezcla, con sus propias reglas.
+
+33
+00:02:59.400 --> 00:03:04.600
+Sigue: el ingeniero de monitores (C31).

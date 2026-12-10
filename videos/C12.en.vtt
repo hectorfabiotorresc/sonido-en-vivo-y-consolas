@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C12 · Console Anatomy
+
+2
+00:00:07.400 --> 00:00:11.600
+TSPM LIVE 32: a 32-channel
+digital console.
+
+3
+00:00:11.800 --> 00:00:16.800
+INPUTS on both sides,
+the SCREEN in the middle.
+
+4
+00:00:17.000 --> 00:00:22.600
+Below it, the MASTER section.
+The jacks are at the back.
+
+5
+00:00:23.300 --> 00:00:27.000
+32 identical channel
+strips (CHANNEL STRIP).
+
+6
+00:00:27.200 --> 00:00:30.600
+One for each mic or instrument.
+
+7
+00:00:30.800 --> 00:00:33.600
+SCRIBBLE STRIP: the
+channel's name and color.
+
+8
+00:00:33.800 --> 00:00:36.600
+Drums in red, vocals in blue.
+
+9
+00:00:36.800 --> 00:00:42.600
+METER: each channel's
+level while the band plays.
+
+10
+00:00:42.800 --> 00:00:48.400
+At the bottom, the FADER:
+how much goes into the mix.
+
+11
+00:00:49.300 --> 00:00:53.200
+With LAYERS, the same
+faders control other things.
+
+12
+00:00:53.400 --> 00:00:56.800
+LAYER 1: the 32 input channels.
+
+13
+00:00:57.000 --> 00:01:00.800
+BUS: the faders become the mix levels.
+
+14
+00:01:01.000 --> 00:01:04.800
+Monitors (MON), effects
+(FX) and groups (GRP).
+
+15
+00:01:05.000 --> 00:01:08.800
+DCA: one fader controls
+a group of channels.
+
+16
+00:01:09.000 --> 00:01:12.800
+The faders are motorized:
+they move on their own.
+
+17
+00:01:13.000 --> 00:01:16.800
+Back to LAYER 1 brings the channels back.
+
+18
+00:01:17.000 --> 00:01:20.600
+Changing layers doesn't change the sound.
+
+19
+00:01:21.300 --> 00:01:26.800
+SEL picks the channel you edit.
+
+20
+00:01:27.000 --> 00:01:31.400
+The SCREEN shows that channel in detail.
+
+21
+00:01:31.600 --> 00:01:35.800
+EQ, dynamics, sends
+and meters in one view.
+
+22
+00:01:36.000 --> 00:01:42.600
+The ENCODERS below adjust
+what the screen shows.
+
+23
+00:01:43.300 --> 00:01:48.000
+MAIN L/R: the master fader,
+the output to the PA.
+
+24
+00:01:48.200 --> 00:01:53.800
+Its stereo meter should
+stay out of the red.
+
+25
+00:01:54.000 --> 00:01:59.600
+Pull the master down 10 dB:
+the whole mix drops 10 dB.
+
+26
+00:01:59.800 --> 00:02:05.400
+The balance stays the same;
+only the volume changes.
+
+27
+00:02:07.600 --> 00:02:10.800
+SCENE: stores and recalls the whole mix.
+
+28
+00:02:11.300 --> 00:02:13.600
+At the back: the connector panel.
+
+29
+00:02:13.800 --> 00:02:19.600
+INPUTS: XLR inputs for
+mics and line sources.
+
+30
+00:02:19.800 --> 00:02:25.400
+OUTPUTS: XLR outputs to amps and speakers.
+
+31
+00:02:25.600 --> 00:02:30.000
+AUX OUT: the monitor mixes for the stage.
+
+32
+00:02:30.200 --> 00:02:34.600
+AUDIO NETWORK: one network
+cable from the stage box.
+
+33
+00:02:35.300 --> 00:02:40.600
+TALKBACK: the engineer talks to the band.
+
+34
+00:02:41.000 --> 00:02:46.000
+While TALK is held, its
+mic goes to the monitors.
+
+35
+00:02:46.200 --> 00:02:52.600
+The audience doesn't hear
+it: it skips the MAIN L/R.
+
+36
+00:02:53.300 --> 00:02:58.600
+PHONES: the engineer's headphone level.
+
+37
+00:02:58.800 --> 00:03:04.600
+With no solo, the headphones
+hear the main mix.
+
+38
+00:03:05.000 --> 00:03:10.600
+SOLO on the piano: only the
+piano in the headphones.
+
+39
+00:03:10.800 --> 00:03:16.600
+The audience still hears the full mix.
+
+40
+00:03:19.500 --> 00:03:25.000
+That's the whole console.
+Next, each section in detail.

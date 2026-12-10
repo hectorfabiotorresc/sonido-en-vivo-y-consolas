@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C22 · Balance y panorama
+
+2
+00:00:07.400 --> 00:00:11.200
+La mezcla se arma en orden
+(ORDER), desde la base.
+
+3
+00:00:11.400 --> 00:00:16.200
+Primero el bombo (KICK):
+el pulso de toda la banda.
+
+4
+00:00:16.400 --> 00:00:21.200
+Después el bajo (BASS),
+que se apoya en el bombo.
+
+5
+00:00:21.400 --> 00:00:27.200
+Encima, la batería (DRUMS):
+la caja y el hi-hat.
+
+6
+00:00:27.400 --> 00:00:33.800
+Los instrumentos (INSTRUMENTS):
+guitarra y teclado, a los costados.
+
+7
+00:00:36.000 --> 00:00:41.400
+Y al final la voz principal (LEAD):
+aquí, el piano que lleva la melodía.
+
+8
+00:00:41.600 --> 00:00:47.600
+Cada canal entra en el lugar
+que dejan los anteriores.
+
+9
+00:00:48.400 --> 00:00:51.400
+El PAN reparte un canal entre L y R.
+
+10
+00:00:51.600 --> 00:00:55.000
+El piano solo, al centro:
+igual por los dos lados.
+
+11
+00:00:55.200 --> 00:01:01.000
+Hacia un lado, ese lado sube
+3 dB y el otro se apaga.
+
+12
+00:01:01.200 --> 00:01:06.800
+La potencia total no cambia: suena
+igual de fuerte en cualquier posición.
+
+13
+00:01:07.000 --> 00:01:11.600
+Es la ley de panorama de −3 dB.
+
+14
+00:01:12.400 --> 00:01:16.400
+Desde arriba: la PA izquierda
+y derecha, y el público.
+
+15
+00:01:16.600 --> 00:01:23.400
+En la consola de sala, los dos lados
+llegan juntos: se oye el estéreo (STEREO).
+
+16
+00:01:23.600 --> 00:01:29.800
+A un costado, el parlante cercano
+llega 12 ms antes (FIRST ARRIVAL)…
+
+17
+00:01:30.000 --> 00:01:36.400
+…y todo se oye de ese lado: la
+imagen se va al parlante más cercano.
+
+18
+00:01:36.600 --> 00:01:42.000
+Con un milisegundo y medio
+de diferencia ya alcanza.
+
+19
+00:01:42.200 --> 00:01:47.800
+La franja estéreo es angosta: unos
+dos metros en la consola de sala.
+
+20
+00:01:48.400 --> 00:01:52.600
+Un sistema LCR suma un tercer
+parlante, en el centro (C).
+
+21
+00:01:52.800 --> 00:01:57.600
+La voz va solo al centro; la
+banda, a izquierda y derecha.
+
+22
+00:01:57.800 --> 00:02:02.400
+En el mismo asiento, el piano ahora
+llega desde el centro (CENTER).
+
+23
+00:02:02.600 --> 00:02:08.400
+En la consola de sala
+suena igual que antes.
+
+24
+00:02:08.600 --> 00:02:17.600
+En vivo, el PAN se usa con
+cuidado: lo esencial, al centro.
+
+25
+00:02:18.400 --> 00:02:22.000
+Orden: bombo, bajo,
+batería, instrumentos y voz.
+
+26
+00:02:22.200 --> 00:02:26.400
+PAN de potencia constante; el
+estéreo vive en una franja.
+
+27
+00:02:26.600 --> 00:02:29.800
+Con LCR, la voz llega
+del centro para todos.
+
+28
+00:02:30.300 --> 00:02:35.200
+Primero el balance; después,
+el lugar de cada canal.
+
+29
+00:02:35.400 --> 00:02:40.600
+Sigue: el ecualizador paramétrico (C23).

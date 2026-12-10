@@ -1,0 +1,204 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C14 · The Rear Panel: Every Jack
+
+2
+00:00:07.400 --> 00:00:11.400
+At the back, the jack panel:
+everything plugs in here.
+
+3
+00:00:11.600 --> 00:00:16.600
+On the left, the analog
+INPUTS and OUTPUTS.
+
+4
+00:00:16.800 --> 00:00:21.400
+In the middle, the AUDIO
+NETWORK and DIGITAL I/O.
+
+5
+00:00:21.600 --> 00:00:24.600
+On the right, the POWER section.
+
+6
+00:00:25.300 --> 00:00:29.000
+MIC / LINE INPUTS: 16 female XLR inputs.
+
+7
+00:00:29.200 --> 00:00:32.600
+They take mics and line sources.
+
+8
+00:00:32.800 --> 00:00:36.800
+INPUT 7: the piano, on a condenser mic.
+
+9
+00:00:37.000 --> 00:00:41.400
+No +48V, no signal. Mute the
+channel, then switch it on.
+
+10
+00:00:41.600 --> 00:00:46.800
++48V powers the condenser:
+the piano enters the mix.
+
+11
+00:00:47.200 --> 00:00:51.600
+XLR is balanced: pin 2 hot, pin 3 cold.
+
+12
+00:00:51.800 --> 00:00:56.600
+Pin 1 is ground. That
+rejects noise on the cable.
+
+13
+00:00:57.300 --> 00:01:01.000
+OUTPUTS: 8 male XLR outputs.
+
+14
+00:01:01.200 --> 00:01:04.400
+The signal leaves for amps and speakers.
+
+15
+00:01:04.600 --> 00:01:11.400
+Outputs 1 and 2 carry
+the MAIN L/R to the PA.
+
+16
+00:01:11.600 --> 00:01:15.000
+OUTPUT 3-8: assigned in the output patch.
+
+17
+00:01:15.200 --> 00:01:18.600
+Matrices, fills, delays or direct outs.
+
+18
+00:01:19.300 --> 00:01:23.200
+INSERTS: one TRS jack per
+channel, for outboard gear.
+
+19
+00:01:23.400 --> 00:01:28.800
+A single jack carries
+the signal both ways.
+
+20
+00:01:29.000 --> 00:01:33.800
+SEND, on the tip: the signal
+goes out to the processor.
+
+21
+00:01:34.000 --> 00:01:38.800
+RETURN, on the ring: it
+comes back processed.
+
+22
+00:01:39.000 --> 00:01:43.600
+A Y CABLE splits the TRS into
+two plugs: send and return.
+
+23
+00:01:43.800 --> 00:01:48.600
+The sleeve is the shared ground.
+
+24
+00:01:49.300 --> 00:01:53.400
+AUX OUT: four balanced TRS outputs.
+
+25
+00:01:53.600 --> 00:01:57.800
+They carry the monitor mixes to the stage.
+
+26
+00:01:58.000 --> 00:02:03.000
+AFL on AUX 1: the phones
+hear the wedge mix.
+
+27
+00:02:03.200 --> 00:02:08.800
+Lots of piano, a little keys:
+what the player asked for.
+
+28
+00:02:09.000 --> 00:02:12.800
+The audience still hears the MAIN L/R.
+
+29
+00:02:15.300 --> 00:02:19.600
+AUDIO NETWORK: etherCON
+jacks for network cable.
+
+30
+00:02:19.800 --> 00:02:24.600
+STAGE A: one cable to
+and from the stage box.
+
+31
+00:02:24.800 --> 00:02:30.600
+STAGE B: a backup link in
+case the first one fails.
+
+32
+00:02:30.800 --> 00:02:38.600
+EXPANSION: more inputs and
+outputs, or a monitor console.
+
+33
+00:02:39.300 --> 00:02:42.600
+DIGITAL I/O: the digital connections.
+
+34
+00:02:42.800 --> 00:02:46.400
+WORD CLOCK (BNC): syncs
+the clock between devices.
+
+35
+00:02:46.600 --> 00:02:50.000
+AES/EBU: two digital
+channels on one XLR cable.
+
+36
+00:02:50.200 --> 00:02:53.400
+For example, to a recorder or a processor.
+
+37
+00:02:53.600 --> 00:02:57.400
+USB AUDIO: records every
+channel on a computer.
+
+38
+00:02:57.600 --> 00:03:01.400
+And plays it back for
+a virtual soundcheck.
+
+39
+00:03:01.600 --> 00:03:05.000
+MIDI IN and OUT: remote
+control between devices.
+
+40
+00:03:05.200 --> 00:03:08.600
+For example, recalling
+scenes from another device.
+
+41
+00:03:09.300 --> 00:03:14.600
+LAMP: a gooseneck light
+to see the console.
+
+42
+00:03:14.800 --> 00:03:19.800
+POWER: switch the console
+on before the amplifiers.
+
+43
+00:03:20.000 --> 00:03:24.600
+100-240 V~: the mains input, any voltage.
+
+44
+00:03:25.500 --> 00:03:31.000
+Every jack in its place.
+Next, the channel strip.

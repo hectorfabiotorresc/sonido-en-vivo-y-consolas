@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C32 · Signal Path: Source to PA
+
+2
+00:00:07.400 --> 00:00:13.000
+It all starts as air pressure:
+the piano reaches the mic.
+
+3
+00:00:13.200 --> 00:00:19.800
+The MIC turns it into
+voltage: 20 mV per pascal.
+
+4
+00:00:20.000 --> 00:00:26.600
+That's just millivolts:
+it needs amplifying.
+
+5
+00:00:27.400 --> 00:00:33.000
+In the stage box, the PREAMP adds 20 dB…
+
+6
+00:00:33.200 --> 00:00:38.800
+…and the converter turns it into
+numbers: dBFS, with 0 dBFS = +18 dBu.
+
+7
+00:00:39.000 --> 00:00:44.600
+24 bits at 48 kHz, over
+the network to the console.
+
+8
+00:00:45.400 --> 00:00:51.200
+In the CHANNEL, first with no processing…
+
+9
+00:00:54.000 --> 00:00:59.000
+…and with the HPF, the EQ (+4
+dB at 3 kHz) and the compressor.
+
+10
+00:00:59.200 --> 00:01:04.600
+The piano gains presence and evens out.
+
+11
+00:01:05.400 --> 00:01:12.000
+The fader sends it to the
+master with the band (MIX).
+
+12
+00:01:12.200 --> 00:01:19.600
+The console turns it back into
+voltage: line level, in dBu.
+
+13
+00:01:20.400 --> 00:01:29.400
+The system processor (DSP) splits
+the mix: the highs go to the box…
+
+14
+00:01:30.000 --> 00:01:35.400
+…the lows, to the subwoofers…
+
+15
+00:01:36.000 --> 00:01:41.600
+…and added together they're the mix again.
+
+16
+00:01:42.400 --> 00:01:49.600
+The AMP adds 32 dB: tens
+of volts at the speaker.
+
+17
+00:01:49.800 --> 00:01:57.600
+Into 8 Ω, that's tens of watts: P = V²/R.
+
+18
+00:01:58.400 --> 00:02:05.600
+The SPEAKER makes pressure
+again: 97 dB SPL with 1 W at 1 m.
+
+19
+00:02:05.800 --> 00:02:13.600
+What you hear now is the
+pressure 1 m from the box.
+
+20
+00:02:14.400 --> 00:02:20.400
+The AIR carries sound at 343 m/s:
+here, a hundred times slower.
+
+21
+00:02:20.600 --> 00:02:25.600
+At 20 m it arrives 58 ms later…
+
+22
+00:02:25.800 --> 00:02:30.600
+…and 26 dB lower: pressure
+falls with distance.
+
+23
+00:02:31.400 --> 00:02:35.800
+Pressure, voltage, numbers,
+voltage and pressure again.
+
+24
+00:02:36.000 --> 00:02:43.800
+From mic to ear: 1 ms in the
+console and 58 ms in the air.
+
+25
+00:02:44.300 --> 00:02:49.200
+Each stage changes the signal's form:
+following it is understanding the system.
+
+26
+00:02:49.400 --> 00:02:54.600
+Next: Output Patch & Matrix (C33).

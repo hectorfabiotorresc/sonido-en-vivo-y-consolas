@@ -1,0 +1,152 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C25 · Compresor
+
+2
+00:00:07.400 --> 00:00:12.600
+El piano alterna frases
+fuertes y frases suaves.
+
+3
+00:00:12.800 --> 00:00:18.600
+Entre unas y otras hay
+unos 8 dB de diferencia.
+
+4
+00:00:18.800 --> 00:00:24.200
+El compresor (COMP) acerca esos niveles.
+
+5
+00:00:25.300 --> 00:00:30.800
+THRESHOLD (umbral): el
+nivel desde el que actúa.
+
+6
+00:00:31.000 --> 00:00:36.000
+En 0 dB el piano nunca
+llega: no hay reducción.
+
+7
+00:00:36.200 --> 00:00:42.200
+En −20 dB las frases fuertes
+lo pasan: reducción (GR).
+
+8
+00:00:42.400 --> 00:00:47.800
+Las suaves quedan debajo: no se tocan.
+
+9
+00:00:49.300 --> 00:00:57.800
+RATIO 2:1: por cada 2 dB
+sobre el umbral, sale 1.
+
+10
+00:00:58.000 --> 00:01:03.400
+4:1: compresión clara, la
+habitual en voz y piano.
+
+11
+00:01:03.600 --> 00:01:08.800
+Con 4:1, 8 dB sobre el
+umbral salen como 2.
+
+12
+00:01:09.000 --> 00:01:16.800
+10:1: casi un limitador;
+los picos quedan aplastados.
+
+13
+00:01:17.000 --> 00:01:18.600
+Se vuelve a 4:1.
+
+14
+00:01:19.300 --> 00:01:22.800
+Ahora el canal 20 recibe una batería.
+
+15
+00:01:23.000 --> 00:01:26.400
+ATTACK (ataque): qué tan
+rápido empieza a reducir.
+
+16
+00:01:26.600 --> 00:01:30.500
+1 ms: atrapa el golpe
+del bombo y lo aplana.
+
+17
+00:01:30.700 --> 00:01:36.000
+30 ms: el golpe pasa entero
+y la reducción llega después.
+
+18
+00:01:36.200 --> 00:01:41.600
+Más lento, más golpe;
+más rápido, más control.
+
+19
+00:01:42.700 --> 00:01:46.800
+RELEASE (liberación):
+qué tan rápido suelta.
+
+20
+00:01:47.000 --> 00:01:54.500
+50 ms: suelta enseguida; entre golpe y
+golpe el nivel vuelve a subir (bombeo).
+
+21
+00:01:54.700 --> 00:01:59.800
+1 s: la reducción se queda; el
+nivel queda quieto y más bajo.
+
+22
+00:02:00.000 --> 00:02:05.000
+Entre 100 y 300 ms suele
+seguir el ritmo de la música.
+
+23
+00:02:06.100 --> 00:02:09.200
+KNEE (rodilla): cómo
+entra al pasar el umbral.
+
+24
+00:02:09.400 --> 00:02:14.600
+Rodilla dura (HARD KNEE): entra
+de golpe, justo en el umbral.
+
+25
+00:02:14.800 --> 00:02:23.000
+Rodilla suave (SOFT KNEE):
+empieza antes y entra de a poco.
+
+26
+00:02:24.100 --> 00:02:28.800
+La reducción bajó el nivel de los picos.
+
+27
+00:02:29.000 --> 00:02:34.700
+MAKE-UP GAIN (compensación) lo recupera.
+
+28
+00:02:34.900 --> 00:02:40.400
++4 dB: los picos vuelven a donde estaban…
+
+29
+00:02:40.600 --> 00:02:46.400
+…y las frases suaves suben 4
+dB: el nivel queda más parejo.
+
+30
+00:02:48.800 --> 00:02:58.400
+Sin compresor y con
+compresor (COMP IN / OUT).
+
+31
+00:02:59.500 --> 00:03:05.200
+COMP: THRESHOLD, RATIO, ATTACK,
+RELEASE, KNEE y MAKE-UP.
+
+32
+00:03:05.700 --> 00:03:10.200
+Siguiente: C26 · Puerta y expansor

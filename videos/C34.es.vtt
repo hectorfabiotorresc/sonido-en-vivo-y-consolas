@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C34 · Medusas y stageboxes
+
+2
+00:00:07.400 --> 00:00:11.800
+Dos maneras de llevar el
+escenario a la consola.
+
+3
+00:00:12.000 --> 00:00:17.200
+A la derecha, la medusa analógica
+(SNAKE): un multipar de cobre.
+
+4
+00:00:17.400 --> 00:00:22.600
+A la izquierda, el STAGEBOX
+digital y un solo cable de red.
+
+5
+00:00:23.400 --> 00:00:28.400
+La caja del escenario es pasiva:
+cada entrada (INPUTS) es un par.
+
+6
+00:00:28.600 --> 00:00:33.200
+32 entradas y 8 retornos son
+40 pares en un mismo cable.
+
+7
+00:00:33.400 --> 00:00:38.000
+Por cada par viaja el micrófono
+tal cual: milivoltios, por 50 m.
+
+8
+00:00:38.200 --> 00:00:44.600
+En la consola, el abanico (FAN-OUT)
+reparte los pares en las entradas.
+
+9
+00:00:45.400 --> 00:00:51.400
+En 50 m, el multipar capta
+interferencias del cable de corriente.
+
+10
+00:00:51.600 --> 00:00:58.600
+El par balanceado cancela casi todo; lo
+que queda entra antes del preamplificador…
+
+11
+00:00:58.800 --> 00:01:06.600
+…y se amplifica con el micrófono: un
+zumbido (HUM) de 60 Hz y sus armónicos.
+
+12
+00:01:07.400 --> 00:01:13.400
+En el STAGEBOX, el PREAMP y el
+conversor están en el escenario.
+
+13
+00:01:13.600 --> 00:01:20.600
+Por el cable viajan números:
+una interferencia no los cambia.
+
+14
+00:01:20.800 --> 00:01:28.600
+La misma mezcla, sin zumbido.
+
+15
+00:01:29.400 --> 00:01:35.800
+Un cable de red (NETWORK) con etherCON
+lleva 48 canales de ida y 48 de vuelta.
+
+16
+00:01:36.000 --> 00:01:42.600
+Cat5e blindado, hasta 100 m,
+según el manual de la X32 (AES50).
+
+17
+00:01:42.800 --> 00:01:48.600
+Más lejos, fibra óptica (FIBER):
+MADI llega a 2 km con 64 canales.
+
+18
+00:01:49.400 --> 00:01:55.800
+50 m de multipar de 32
+pares pesan 46,5 kg.
+
+19
+00:01:56.000 --> 00:02:02.600
+50 m de Cat5e blindado, menos de 3 kg.
+
+20
+00:02:03.400 --> 00:02:08.000
+Si se daña un par de la
+medusa, se pierde un canal…
+
+21
+00:02:08.200 --> 00:02:13.600
+…el del bajo (BASS); los
+demás siguen sonando.
+
+22
+00:02:14.000 --> 00:02:18.400
+Si se corta el cable de red, se
+pierden todos (ALL) a la vez.
+
+23
+00:02:18.600 --> 00:02:23.400
+Dos segundos sin cable:
+silencio en todos los canales.
+
+24
+00:02:23.600 --> 00:02:28.600
+Por eso se lleva un cable de repuesto
+o un enlace redundante (C37).
+
+25
+00:02:29.400 --> 00:02:34.800
+Medusa: un par por canal, la
+señal analógica hasta la consola.
+
+26
+00:02:35.000 --> 00:02:40.800
+Stagebox: números desde el
+escenario, por un solo cable.
+
+27
+00:02:41.300 --> 00:02:46.200
+Menos cobre, menos peso y menos
+ruido, pero todo depende de un cable.
+
+28
+00:02:46.400 --> 00:02:51.600
+Sigue: patchbays (C35).

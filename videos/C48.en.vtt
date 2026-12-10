@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C48 · Measurement Tools
+
+2
+00:00:07.400 --> 00:00:12.400
+WHITE NOISE has the same energy
+in every Hz: it sounds hissy.
+
+3
+00:00:12.600 --> 00:00:15.000
+On the RTA it rises 3 dB per octave.
+
+4
+00:00:15.200 --> 00:00:20.600
+PINK NOISE has the same energy
+in every octave: flat on the RTA.
+
+5
+00:00:20.800 --> 00:00:26.600
+That's why we measure with pink
+noise: every octave weighs the same.
+
+6
+00:00:27.400 --> 00:00:32.600
+The TRANSFER FUNCTION
+compares two signals.
+
+7
+00:00:32.800 --> 00:00:38.000
+The REFERENCE, what goes into the
+system, and the measurement mic.
+
+8
+00:00:38.200 --> 00:00:43.000
+The RTA moves with the music;
+the transfer function doesn't.
+
+9
+00:00:43.200 --> 00:00:48.600
+It shows the system: +4 dB at 200
+Hz and −4 dB on top, with any music.
+
+10
+00:00:49.400 --> 00:00:53.800
+The mic is 30 m away: the
+sound takes 87.5 ms (DELAY).
+
+11
+00:00:54.000 --> 00:00:56.600
+Uncompensated, the phase is noise.
+
+12
+00:00:56.800 --> 00:01:02.000
+With the delay compensated,
+the COHERENCE rises close to 1.
+
+13
+00:01:02.200 --> 00:01:05.200
+Close to 1, the
+measurement is trustworthy.
+
+14
+00:01:05.400 --> 00:01:10.600
+If the audience is noisy, coherence
+drops at those frequencies.
+
+15
+00:01:11.400 --> 00:01:16.600
+The SPL METER measures level: in dBA,
+like the ear; in dBC, with the lows.
+
+16
+00:01:16.800 --> 00:01:20.000
+It's averaged over 1 second (slow).
+
+17
+00:01:20.200 --> 00:01:26.000
+With 6 dB more subs, dBC
+rises much more than dBA.
+
+18
+00:01:26.200 --> 00:01:30.600
+For noise limits use
+dBA; for the lows, dBC.
+
+19
+00:01:31.400 --> 00:01:36.800
+Pink noise, transfer function
+with coherence, and an SPL meter.
+
+20
+00:01:37.000 --> 00:01:42.800
+Measure before you EQ:
+first see it, then fix it.
+
+21
+00:01:43.300 --> 00:01:48.200
+Measuring is listening with numbers.
+
+22
+00:01:48.400 --> 00:01:53.600
+Next: Good Practices (C49).

@@ -1,0 +1,124 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C38 · Analog + Digital Together
+
+2
+00:00:07.400 --> 00:00:13.000
+AES3 carries two digital channels
+over a single 110 Ω XLR cable.
+
+3
+00:00:13.200 --> 00:00:19.000
+It reaches 100 m and the clock rides
+with the data: the receiver locks on.
+
+4
+00:00:19.200 --> 00:00:24.600
+S/PDIF is the consumer version:
+75 Ω RCA or optical fiber.
+
+5
+00:00:25.400 --> 00:00:31.000
+ADAT carries 8 channels over a single
+optical fiber, on TOSLINK's red light.
+
+6
+00:00:31.200 --> 00:00:37.000
+At 48 kHz that's 8 channels of
+24 bits; at 96 kHz, half (S/MUX).
+
+7
+00:00:37.200 --> 00:00:42.600
+An 8-channel PREAMP adds inputs
+through the console's card.
+
+8
+00:00:43.400 --> 00:00:49.200
+Every digital device must sample
+on one shared clock (WORD CLOCK).
+
+9
+00:00:49.400 --> 00:00:56.400
+On its INTERNAL clock, the PREAMP
+runs 0.1% fast: one click a second.
+
+10
+00:00:56.800 --> 00:01:02.200
+The console is the master clock; the
+others follow over 75 Ω BNC cable…
+
+11
+00:01:02.400 --> 00:01:07.600
+…and the last device in the
+chain gets a 75 Ω TERMINATOR.
+
+12
+00:01:09.400 --> 00:01:14.600
+Each analog input goes through an AD,
+each output through a DA (CONVERTERS).
+
+13
+00:01:14.800 --> 00:01:19.800
+In the console, AD, processing
+and DA add up to 48 samples: 1 ms.
+
+14
+00:01:20.000 --> 00:01:24.600
+An analog link adds another DA and
+AD (0.75 ms); AES3 adds nothing.
+
+15
+00:01:25.400 --> 00:01:31.000
+Over USB 2.0, the card records 32
+channels and returns another 32 (USB).
+
+16
+00:01:31.200 --> 00:01:36.200
+Each channel is recorded just
+as it comes in, at 24 bits…
+
+17
+00:01:36.400 --> 00:01:42.600
+…and played back into the same channels
+(VIRTUAL SOUNDCHECK), it sounds the same.
+
+18
+00:01:42.800 --> 00:01:46.600
+32 channels each way: 73.7
+Mbit/s; USB 2.0 gives 480.
+
+19
+00:01:47.400 --> 00:01:52.800
+If the session is at 44.1 kHz and
+the console at 48 kHz (SAMPLE RATE)…
+
+20
+00:01:53.000 --> 00:01:57.000
+…unconverted, it plays 8.8%
+faster and 1.5 semitones sharp.
+
+21
+00:01:57.200 --> 00:02:04.600
+With everything at 48 kHz, or
+converted, it sounds right again.
+
+22
+00:02:05.400 --> 00:02:10.800
+AES3 and ADAT carry channels, one clock
+syncs them and USB records it all.
+
+23
+00:02:11.000 --> 00:02:16.800
+And everything at the same sample rate.
+
+24
+00:02:17.300 --> 00:02:22.200
+Analog and digital get along
+when everyone follows one clock.
+
+25
+00:02:22.400 --> 00:02:27.600
+Next: Troubleshooting:
+Follow the Signal (C39).

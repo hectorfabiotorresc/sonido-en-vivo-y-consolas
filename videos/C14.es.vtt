@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C14 · El panel trasero: cada conector
+
+2
+00:00:07.400 --> 00:00:11.400
+Atrás, el panel de conectores:
+todo entra y sale aquí.
+
+3
+00:00:11.600 --> 00:00:16.600
+A la izquierda, entradas
+(INPUTS) y salidas (OUTPUTS).
+
+4
+00:00:16.800 --> 00:00:21.400
+En el centro, la red (AUDIO
+NETWORK) y DIGITAL I/O.
+
+5
+00:00:21.600 --> 00:00:24.600
+A la derecha, la alimentación (POWER).
+
+6
+00:00:25.300 --> 00:00:29.000
+MIC / LINE INPUTS: 16 entradas XLR hembra.
+
+7
+00:00:29.200 --> 00:00:32.600
+Reciben micrófonos y fuentes de línea.
+
+8
+00:00:32.800 --> 00:00:36.800
+INPUT 7: el piano, con
+micrófono de condensador.
+
+9
+00:00:37.000 --> 00:00:41.400
+Sin +48V no hay señal. Se
+silencia el canal y se enciende.
+
+10
+00:00:41.600 --> 00:00:46.800
++48V alimenta el condensador:
+el piano entra a la mezcla.
+
+11
+00:00:47.200 --> 00:00:51.600
+El XLR es balanceado: pin
+2 positivo, pin 3 negativo.
+
+12
+00:00:51.800 --> 00:00:56.600
+El pin 1 es tierra. Así se
+rechaza el ruido del cable.
+
+13
+00:00:57.300 --> 00:01:01.000
+OUTPUTS: 8 salidas XLR macho.
+
+14
+00:01:01.200 --> 00:01:04.400
+La señal sale a
+amplificadores y parlantes.
+
+15
+00:01:04.600 --> 00:01:11.400
+Las salidas 1 y 2 llevan el
+MAIN L/R al sistema de sala.
+
+16
+00:01:11.600 --> 00:01:15.000
+OUTPUT 3-8: se asignan
+en el patch de salidas.
+
+17
+00:01:15.200 --> 00:01:18.600
+Matrices, fills, retardos
+o salidas directas.
+
+18
+00:01:19.300 --> 00:01:23.200
+INSERTS: un jack TRS por
+canal, para un equipo externo.
+
+19
+00:01:23.400 --> 00:01:28.800
+Un solo jack lleva la señal
+en las dos direcciones.
+
+20
+00:01:29.000 --> 00:01:33.800
+SEND, por la punta: la
+señal sale al procesador.
+
+21
+00:01:34.000 --> 00:01:38.800
+RETURN, por el anillo:
+vuelve procesada al canal.
+
+22
+00:01:39.000 --> 00:01:43.600
+El Y CABLE separa el TRS en
+dos plugs: envío y retorno.
+
+23
+00:01:43.800 --> 00:01:48.600
+El cuerpo del plug (sleeve)
+es la tierra común.
+
+24
+00:01:49.300 --> 00:01:53.400
+AUX OUT: cuatro salidas TRS balanceadas.
+
+25
+00:01:53.600 --> 00:01:57.800
+Llevan las mezclas de
+monitores al escenario.
+
+26
+00:01:58.000 --> 00:02:03.000
+AFL en AUX 1: los audífonos
+oyen la mezcla del monitor.
+
+27
+00:02:03.200 --> 00:02:08.800
+Mucho piano y algo de teclado:
+lo que pidió el músico.
+
+28
+00:02:09.000 --> 00:02:12.800
+El público sigue oyendo el MAIN L/R.
+
+29
+00:02:15.300 --> 00:02:19.600
+AUDIO NETWORK: conectores
+etherCON para cable de red.
+
+30
+00:02:19.800 --> 00:02:24.600
+STAGE A: un cable lleva
+y trae todo de la medusa.
+
+31
+00:02:24.800 --> 00:02:30.600
+STAGE B: un cable de respaldo,
+por si falla el primero.
+
+32
+00:02:30.800 --> 00:02:38.600
+EXPANSION: más entradas y salidas,
+o una consola de monitores.
+
+33
+00:02:39.300 --> 00:02:42.600
+DIGITAL I/O: las conexiones digitales.
+
+34
+00:02:42.800 --> 00:02:46.400
+WORD CLOCK (BNC): sincroniza
+el reloj de los equipos.
+
+35
+00:02:46.600 --> 00:02:50.000
+AES/EBU: dos canales
+digitales en un cable XLR.
+
+36
+00:02:50.200 --> 00:02:53.400
+Por ejemplo, hacia un
+grabador o un procesador.
+
+37
+00:02:53.600 --> 00:02:57.400
+USB AUDIO: graba cada
+canal en un computador.
+
+38
+00:02:57.600 --> 00:03:01.400
+Y lo reproduce para una
+prueba de sonido virtual.
+
+39
+00:03:01.600 --> 00:03:05.000
+MIDI IN y OUT: control
+remoto entre equipos.
+
+40
+00:03:05.200 --> 00:03:08.600
+Por ejemplo, cambiar de
+escena desde otro equipo.
+
+41
+00:03:09.300 --> 00:03:14.600
+LAMP: una lámpara de cuello
+flexible para ver la consola.
+
+42
+00:03:14.800 --> 00:03:19.800
+POWER: la consola se enciende
+antes que los amplificadores.
+
+43
+00:03:20.000 --> 00:03:24.600
+100-240 V~: entrada de
+corriente, cualquier voltaje.
+
+44
+00:03:25.500 --> 00:03:31.000
+Cada conector en su lugar.
+Ahora, la tira de canal.

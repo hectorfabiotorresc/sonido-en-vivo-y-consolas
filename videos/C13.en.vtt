@@ -1,0 +1,218 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C13 · Analog vs. Digital
+
+2
+00:00:07.400 --> 00:00:11.400
+Two consoles for the same
+job: one analog, one digital.
+
+3
+00:00:11.600 --> 00:00:16.400
+In the ANALOG console, the signal
+is a voltage from start to finish.
+
+4
+00:00:16.600 --> 00:00:21.600
+In the DIGITAL one, it turns
+into numbers: ADC, DSP and DAC.
+
+5
+00:00:22.400 --> 00:00:26.400
+Inside, each channel is a
+card with its own circuits.
+
+6
+00:00:26.600 --> 00:00:30.800
+The signal enters the PREAMP
+and runs through the EQ…
+
+7
+00:00:31.000 --> 00:00:35.200
+…and the FADER, a potentiometer.
+Every control touches the audio.
+
+8
+00:00:35.400 --> 00:00:39.400
+All the channels add up on the MIX BUS.
+
+9
+00:00:39.600 --> 00:00:41.800
+Latency: practically zero.
+
+10
+00:00:42.400 --> 00:00:46.400
+In the digital console, the preamp
+sits at the back, by the input.
+
+11
+00:00:46.600 --> 00:00:50.800
+The ADC turns voltage into numbers;
+the DSP does all the processing…
+
+12
+00:00:51.000 --> 00:00:55.000
+…and the DAC turns the
+numbers back into voltage.
+
+13
+00:00:55.200 --> 00:00:59.400
+The controls don't touch the
+audio: they send numbers (CONTROL).
+
+14
+00:00:59.600 --> 00:01:01.800
+Latency: 48 samples, 1 ms.
+
+15
+00:01:02.400 --> 00:01:06.400
+The ADC measures the voltage
+48,000 times a second: 48 kHz.
+
+16
+00:01:06.600 --> 00:01:10.400
+This is SAMPLING: a 1 kHz tone
+gets 48 samples per cycle.
+
+17
+00:01:10.600 --> 00:01:14.600
+A 10 kHz tone gets fewer than 5,
+and the DAC still rebuilds it.
+
+18
+00:01:14.800 --> 00:01:16.800
+The limit: 24 kHz (Nyquist).
+
+19
+00:01:17.400 --> 00:01:20.800
+What if the signal carries
+frequencies above 24 kHz?
+
+20
+00:01:21.000 --> 00:01:25.400
+With no filter, an ultrasonic tone
+on the piano comes back as a whistle.
+
+21
+00:01:25.600 --> 00:01:30.000
+The ANTI-ALIAS filter
+removes it before sampling.
+
+22
+00:01:31.400 --> 00:01:35.400
+Each sample is a 24-bit number
+(24 BITS): 16,777,216 levels.
+
+23
+00:01:35.600 --> 00:01:39.600
+With 8 bits, only 256 levels:
+the error sounds like noise.
+
+24
+00:01:39.800 --> 00:01:43.400
+Each bit adds 6 dB of
+range: 24 bits give 146 dB.
+
+25
+00:01:43.600 --> 00:01:45.800
+More than any microphone gives.
+
+26
+00:01:46.400 --> 00:01:50.400
+Both have a ceiling, and
+HEADROOM above normal level.
+
+27
+00:01:50.600 --> 00:01:54.600
+20 dB too hot: the analog console
+hits +22 dBu and saturates gently.
+
+28
+00:01:54.800 --> 00:01:58.800
+In the digital one, 0 dBFS (+18
+dBu) is a hard ceiling: it clips.
+
+29
+00:01:59.000 --> 00:02:02.800
+That's why peaks stay
+between −18 and −6 dBFS.
+
+30
+00:02:03.400 --> 00:02:07.400
+LATENCY of 1 ms: sound
+travels 34 cm in that time.
+
+31
+00:02:07.600 --> 00:02:11.600
+Alone, it's inaudible. Added to
+a 0 ms path, it makes a comb.
+
+32
+00:02:11.800 --> 00:02:15.800
+The console aligns its
+internal paths (ALIGN)…
+
+33
+00:02:16.000 --> 00:02:17.800
+…and the full sound returns.
+
+34
+00:02:18.400 --> 00:02:22.400
+In the analog console, every
+channel has a strip: 24 FADERS.
+
+35
+00:02:22.600 --> 00:02:26.600
+The digital one uses LAYERS:
+the same faders do other jobs.
+
+36
+00:02:26.800 --> 00:02:30.800
+So a compact console handles
+more channels and mixes.
+
+37
+00:02:31.400 --> 00:02:35.400
+The digital one stores everything
+in SCENES: faders, EQ, routing.
+
+38
+00:02:35.600 --> 00:02:39.600
+Recall a SCENE and the motorized
+faders move by themselves.
+
+39
+00:02:39.800 --> 00:02:43.800
+On the analog console, every
+control is moved BY HAND.
+
+40
+00:02:44.000 --> 00:02:47.800
+And the mix is written
+down on paper to repeat it.
+
+41
+00:02:48.400 --> 00:02:52.800
+ANALOG: no latency, and one
+control for every function.
+
+42
+00:02:53.000 --> 00:02:57.400
+DIGITAL: 1 ms, but with layers, scenes
+and processing on every channel.
+
+43
+00:02:57.600 --> 00:03:01.800
+In both, the rule is the
+same: stay below the ceiling.
+
+44
+00:03:02.300 --> 00:03:07.200
+Voltage or numbers: the
+same job, two paths.
+
+45
+00:03:07.400 --> 00:03:12.600
+Next: The Rear Panel: Every Jack (C14).

@@ -1,0 +1,123 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C26 · Puerta y expansor
+
+2
+00:00:07.400 --> 00:00:11.400
+El micrófono del bombo capta
+también caja, hi-hat y bajo (LEAK).
+
+3
+00:00:11.600 --> 00:00:16.800
+Entre golpe y golpe se
+oye todo lo que se cuela.
+
+4
+00:00:17.000 --> 00:00:22.600
+Una puerta (GATE) deja pasar
+el bombo y calla el resto.
+
+5
+00:00:23.400 --> 00:00:28.800
+El umbral (THRESHOLD) decide qué la
+abre: −20,5 dB, entre la fuga y el bombo.
+
+6
+00:00:29.000 --> 00:00:34.800
+Muy alto, ni el bombo la
+abre: se pierden golpes.
+
+7
+00:00:35.000 --> 00:00:40.800
+Muy bajo, la abre cualquier
+cosa: la caja pasa a ratos.
+
+8
+00:00:41.000 --> 00:00:48.600
+El umbral va justo por
+encima de la fuga más fuerte.
+
+9
+00:00:49.400 --> 00:00:55.800
+El rango (RANGE) dice cuánto baja
+cerrada: con 60 dB, silencio entre golpes.
+
+10
+00:00:56.000 --> 00:01:04.600
+Con 12 dB, la fuga sigue ahí,
+más baja: suena más natural.
+
+11
+00:01:05.400 --> 00:01:10.000
+La liberación (RELEASE) dice qué tan
+rápido cierra; el HOLD, cuánto espera.
+
+12
+00:01:10.200 --> 00:01:14.200
+Con 20 ms y sin espera, corta
+la cola del bombo y tartamudea.
+
+13
+00:01:14.400 --> 00:01:24.600
+Con HOLD de 40 ms y RELEASE de 150 ms,
+cierra suave después de cada golpe.
+
+14
+00:01:25.400 --> 00:01:30.000
+Con el umbral en −24 dB,
+para no perder ningún golpe…
+
+15
+00:01:30.200 --> 00:01:34.800
+…la caja y el hi-hat
+que se cuelan la abren.
+
+16
+00:01:35.000 --> 00:01:41.600
+El filtro de la cadena lateral (KEY
+FILTER) hace que escuche solo los graves:
+
+17
+00:01:41.800 --> 00:01:48.600
+la caja y el hi-hat ya
+no la abren; el bombo sí.
+
+18
+00:01:49.400 --> 00:01:55.200
+Un expansor (EXPANDER) baja de a poco:
+2:1, por cada dB bajo el umbral, 1 dB más.
+
+19
+00:01:55.400 --> 00:02:01.800
+No abre ni cierra de golpe:
+la fuga baja sin cortes.
+
+20
+00:02:02.000 --> 00:02:08.600
+Puerta para el bombo y los toms;
+expansor para voces y ambientes.
+
+21
+00:02:09.400 --> 00:02:13.400
+Umbral sobre la fuga, rango a
+gusto y tiempos que no corten.
+
+22
+00:02:13.600 --> 00:02:17.400
+Y el filtro del key, para
+que solo el bombo la abra.
+
+23
+00:02:17.600 --> 00:02:20.800
+El expansor, cuando hace
+falta algo más suave.
+
+24
+00:02:21.300 --> 00:02:26.200
+La puerta limpia; el expansor suaviza.
+
+25
+00:02:26.400 --> 00:02:31.600
+Sigue: dinámica avanzada (C27).

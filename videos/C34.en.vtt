@@ -1,0 +1,135 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C34 · Snakes & Stageboxes
+
+2
+00:00:07.400 --> 00:00:11.800
+Two ways to bring the
+stage to the console.
+
+3
+00:00:12.000 --> 00:00:17.200
+On the right, the analog
+SNAKE: a copper multicore.
+
+4
+00:00:17.400 --> 00:00:22.600
+On the left, the digital
+STAGEBOX and a single cable.
+
+5
+00:00:23.400 --> 00:00:28.400
+The stage box has no electronics:
+each of its INPUTS is a pair.
+
+6
+00:00:28.600 --> 00:00:33.200
+32 inputs and 8 returns
+make 40 pairs in one cable.
+
+7
+00:00:33.400 --> 00:00:38.000
+Each pair carries the mic as
+is: millivolts, over 50 m.
+
+8
+00:00:38.200 --> 00:00:44.600
+At the console, the FAN-OUT
+spreads the pairs over the inputs.
+
+9
+00:00:45.400 --> 00:00:51.400
+Over 50 m, the multicore picks up
+interference from the power cable.
+
+10
+00:00:51.600 --> 00:00:58.600
+The balanced pair cancels most of it,
+but what's left enters before the preamp…
+
+11
+00:00:58.800 --> 00:01:06.600
+…and is amplified with the mic:
+a 60 Hz HUM and its harmonics.
+
+12
+00:01:07.400 --> 00:01:13.400
+In the STAGEBOX, the PREAMP
+and the converter sit on stage.
+
+13
+00:01:13.600 --> 00:01:20.600
+The cable carries numbers:
+interference doesn't change them.
+
+14
+00:01:20.800 --> 00:01:28.600
+The same mix, no hum.
+
+15
+00:01:29.400 --> 00:01:35.800
+One NETWORK cable with etherCON
+carries 48 channels each way.
+
+16
+00:01:36.000 --> 00:01:42.600
+Shielded Cat5e, up to 100 m,
+per the X32 manual (AES50).
+
+17
+00:01:42.800 --> 00:01:48.600
+Further, optical FIBER: MADI
+reaches 2 km with 64 channels.
+
+18
+00:01:49.400 --> 00:01:55.800
+50 m of 32-pair multicore weigh 46.5 kg.
+
+19
+00:01:56.000 --> 00:02:02.600
+50 m of shielded Cat5e, under 3 kg.
+
+20
+00:02:03.400 --> 00:02:08.000
+If one pair of the snake
+fails, you lose one channel…
+
+21
+00:02:08.200 --> 00:02:13.600
+…the BASS; the rest keep playing.
+
+22
+00:02:14.000 --> 00:02:18.400
+If the network cable is cut,
+you lose ALL of them at once.
+
+23
+00:02:18.600 --> 00:02:23.400
+Two seconds without the cable:
+silence on every channel.
+
+24
+00:02:23.600 --> 00:02:28.600
+That's why you carry a spare
+cable or a redundant link (C37).
+
+25
+00:02:29.400 --> 00:02:34.800
+Snake: one pair per channel,
+the signal analog all the way.
+
+26
+00:02:35.000 --> 00:02:40.800
+Stagebox: numbers from the
+stage, over a single cable.
+
+27
+00:02:41.300 --> 00:02:46.200
+Less copper, less weight and less
+noise, but it all hangs on one cable.
+
+28
+00:02:46.400 --> 00:02:51.600
+Next: Patchbays (C35).

@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C28 · Reverb
+
+2
+00:00:07.400 --> 00:00:11.400
+Reverb lives on an effects bus:
+each channel SENDs it a little.
+
+3
+00:00:11.600 --> 00:00:13.800
+The piano, dry…
+
+4
+00:00:14.000 --> 00:00:19.800
+…and with the reverb
+RETURN added to the main.
+
+5
+00:00:20.000 --> 00:00:24.800
+The send is post-fader: pull the
+fader and the reverb drops too.
+
+6
+00:00:25.000 --> 00:00:30.600
+So the dry-to-reverb balance holds.
+
+7
+00:00:32.600 --> 00:00:39.600
+A small ROOM: 0.8 s, dark and close.
+
+8
+00:00:40.400 --> 00:00:47.400
+A PLATE: 1.8 s, bright and dense.
+
+9
+00:00:48.200 --> 00:00:55.200
+A HALL: 2.8 s, big and wide.
+
+10
+00:00:55.400 --> 00:01:00.600
+Three TYPES; the time is the RT60:
+how long it takes to drop 60 dB.
+
+11
+00:01:01.400 --> 00:01:06.600
+PRE-DELAY waits before the tail begins.
+
+12
+00:01:06.800 --> 00:01:10.600
+With no wait, the piano's
+attack blends into the tail…
+
+13
+00:01:11.000 --> 00:01:17.000
+…with 80 ms, the attack stays
+clean and the tail comes after.
+
+14
+00:01:17.200 --> 00:01:22.600
+The room is still big, but
+the piano stays in front.
+
+15
+00:01:23.400 --> 00:01:31.600
+DECAY sets the RT60: at
+1.2 s the tail dies early…
+
+16
+00:01:32.400 --> 00:01:38.800
+…at 4 s each note hangs in
+the air and covers the next.
+
+17
+00:01:39.600 --> 00:01:46.600
+A single hit: the room
+fades out in 4 s, 60 dB.
+
+18
+00:01:47.400 --> 00:01:51.400
+A post-fader send, an
+effects bus and its return.
+
+19
+00:01:51.600 --> 00:01:55.400
+Type and RT60 give the size;
+pre-delay, the distance.
+
+20
+00:01:55.600 --> 00:01:58.800
+A little reverb usually does it.
+
+21
+00:01:59.300 --> 00:02:04.200
+Reverb puts the sound in a place.
+
+22
+00:02:04.400 --> 00:02:09.600
+Next: Delay & Modulation (C29).

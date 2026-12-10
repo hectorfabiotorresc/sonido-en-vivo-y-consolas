@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C09 · Cajas directas
+
+2
+00:00:07.400 --> 00:00:11.400
+El bajo (BASS) y el teclado (KEYS)
+no tienen salida de micrófono.
+
+3
+00:00:11.600 --> 00:00:15.400
+Su salida es un plug TS: no balanceada.
+
+4
+00:00:15.600 --> 00:00:19.800
+La caja directa (DI BOX)
+los lleva a la entrada XLR.
+
+5
+00:00:20.400 --> 00:00:24.600
+Tres diferencias: nivel (LEVEL),
+balance e impedancia (IMPEDANCE).
+
+6
+00:00:24.800 --> 00:00:29.600
+Un bajo pasivo da unos 100 mV
+(INSTRUMENT); un teclado, +4 dBu (LINE).
+
+7
+00:00:29.800 --> 00:00:35.600
+La salida (OUTPUT) da nivel de micrófono,
+balanceado y de baja impedancia.
+
+8
+00:00:36.400 --> 00:00:39.800
+Primero, por una DI
+activa: así debe sonar.
+
+9
+00:00:40.000 --> 00:00:43.600
+Ahora directo a la entrada
+de micrófono (MIC INPUT).
+
+10
+00:00:43.800 --> 00:00:48.600
+La pastilla queda cargada con 2,2
+kΩ: pierde 12,7 dB y los agudos.
+
+11
+00:00:48.800 --> 00:00:53.600
+Suena apagado: la pastilla
+necesita ver una impedancia alta.
+
+12
+00:00:54.400 --> 00:00:58.200
+La DI pasiva (PASSIVE DI): un
+transformador (TRANSFORMER).
+
+13
+00:00:58.400 --> 00:01:03.400
+12 vueltas por cada una: la
+tensión baja 12 veces (−21,6 dB).
+
+14
+00:01:03.600 --> 00:01:08.200
+La impedancia baja 144 veces:
+la pastilla ve unos 317 kΩ.
+
+15
+00:01:08.400 --> 00:01:12.600
+Vuelven los agudos, y
+sale balanceada por XLR.
+
+16
+00:01:13.400 --> 00:01:17.000
+La DI activa (ACTIVE DI):
+un circuito (BUFFER).
+
+17
+00:01:17.200 --> 00:01:22.400
+Su entrada es de 1 MΩ y la
+alimenta el +48V de la consola.
+
+18
+00:01:22.600 --> 00:01:27.200
+La pastilla entrega todos
+sus agudos: el bajo brilla.
+
+19
+00:01:27.400 --> 00:01:31.600
+Activa para pastillas pasivas;
+pasiva para teclados y bajos activos.
+
+20
+00:01:32.400 --> 00:01:36.400
+Su salida (LINE OUT) da +4
+dBu, con picos de +16 dBu.
+
+21
+00:01:36.600 --> 00:01:42.000
+La entrada de la DI activa
+recorta sobre +9 dBu: distorsiona.
+
+22
+00:01:42.200 --> 00:01:46.400
+Con el PAD (−20 dB), entra limpio.
+
+23
+00:01:46.600 --> 00:01:50.600
+En la consola se sube la
+ganancia (GAIN) 20 dB.
+
+24
+00:01:51.200 --> 00:01:54.800
+El bajo también va a su
+amplificador, por la salida THRU.
+
+25
+00:01:55.000 --> 00:01:59.600
+Amplificador y consola en enchufes
+distintos: lazo de tierra.
+
+26
+00:01:59.800 --> 00:02:04.200
+Por la malla circula corriente:
+zumbido de 60 Hz (HUM).
+
+27
+00:02:04.400 --> 00:02:08.400
+El GND LIFT abre el pin 1 de
+la salida y corta el lazo.
+
+28
+00:02:08.600 --> 00:02:11.600
+El zumbido desaparece.
+
+29
+00:02:12.600 --> 00:02:16.600
+La DI entrega nivel de micrófono,
+balanceado y de baja impedancia.
+
+30
+00:02:16.800 --> 00:02:21.000
+Activa para pastillas pasivas;
+pasiva para fuentes de línea.
+
+31
+00:02:21.200 --> 00:02:25.600
+PAD para fuentes fuertes;
+GND LIFT contra el zumbido.
+
+32
+00:02:26.300 --> 00:02:31.200
+Con una DI, cualquier instrumento
+llega limpio a la consola.
+
+33
+00:02:31.400 --> 00:02:36.600
+Sigue: amplificadores y parlantes (C10).

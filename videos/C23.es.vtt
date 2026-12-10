@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C23 · EQ paramétrico
+
+2
+00:00:07.300 --> 00:00:11.200
+Ecualizador paramétrico
+(PEQ): cuatro bandas.
+
+3
+00:00:11.400 --> 00:00:15.800
+La 1 y la 4 son estantes
+(SHELF): mueven un extremo.
+
+4
+00:00:16.000 --> 00:00:20.400
+La 2 y la 3 son campanas: mueven una zona.
+
+5
+00:00:20.600 --> 00:00:26.600
+Cada banda tiene tres
+controles: FREQ, Q y GAIN.
+
+6
+00:00:27.300 --> 00:00:31.000
+Se escucha el piano solo
+(SOLO). Banda 3 en 1 kHz.
+
+7
+00:00:31.200 --> 00:00:37.800
+GAIN en +9 dB (realce): el
+piano suena nasal y cercano.
+
+8
+00:00:38.000 --> 00:00:44.600
+En −9 dB (corte): suena hueco y lejano.
+
+9
+00:00:45.000 --> 00:00:49.800
+En 0 dB la banda no cambia nada.
+
+10
+00:00:51.300 --> 00:00:53.900
+FREQ mueve la banda por el espectro.
+
+11
+00:00:54.100 --> 00:00:58.000
+Graves (200–500 Hz):
+cuerpo; si sobra, barro.
+
+12
+00:00:58.100 --> 00:01:00.800
+Medios (0,5–2 kHz): tono nasal, de caja.
+
+13
+00:01:01.000 --> 00:01:05.800
+Medios-agudos (2–6 kHz):
+ataque y presencia.
+
+14
+00:01:06.000 --> 00:01:13.600
+Así se escucha qué aporta
+cada zona del instrumento.
+
+15
+00:01:15.300 --> 00:01:18.800
+Q es el ancho de la campana.
+
+16
+00:01:19.000 --> 00:01:25.200
+Q bajo: ancha y suave. Q
+alto: estrecha y precisa.
+
+17
+00:01:25.400 --> 00:01:30.800
+Con Q 8 solo cambia una franja
+angosta alrededor de 1 kHz.
+
+18
+00:01:31.000 --> 00:01:35.800
+Q alto para corregir;
+Q bajo para dar color.
+
+19
+00:01:37.300 --> 00:01:40.000
+Banda 1: estante bajo
+(LOW SHELF) en 120 Hz.
+
+20
+00:01:40.200 --> 00:01:47.800
+−6 dB: baja todo lo que está
+debajo de 120 Hz, por igual.
+
+21
+00:01:48.000 --> 00:01:54.200
+Banda 4: estante alto (HIGH
+SHELF), +5 dB desde 8 kHz: brillo.
+
+22
+00:01:54.400 --> 00:01:59.800
+La campana mueve una zona;
+el estante, todo un extremo.
+
+23
+00:02:01.300 --> 00:02:05.800
+Esta toma tiene una resonancia:
+un tono que suena a caja.
+
+24
+00:02:06.000 --> 00:02:10.600
+Barrido (SWEEP): realce
+estrecho, +10 dB con Q 6…
+
+25
+00:02:10.800 --> 00:02:15.600
+…y se mueve FREQ hasta que el tono salta.
+
+26
+00:02:15.800 --> 00:02:18.300
+Ahí está: 630 Hz.
+
+27
+00:02:18.500 --> 00:02:24.200
+Se invierte la ganancia (GAIN):
+−8 dB en 630 Hz, mismo Q.
+
+28
+00:02:26.000 --> 00:02:34.600
+Sin EQ y con EQ (EQ IN /
+OUT): el tono a caja se fue.
+
+29
+00:02:35.700 --> 00:02:40.400
+Regla: cortar (CUT) antes que realzar.
+
+30
+00:02:40.600 --> 00:02:46.000
+Cada realce sube el nivel
+y gasta margen (headroom).
+
+31
+00:02:46.200 --> 00:02:51.600
+Cortar lo que sobra
+limpia sin subir el nivel.
+
+32
+00:02:51.800 --> 00:02:56.400
+Si hay que realzar: poco, y con Q bajo.
+
+33
+00:02:57.700 --> 00:03:03.400
+PEQ: GAIN, FREQ, Q, SHELF, SWEEP y CUT.
+
+34
+00:03:03.900 --> 00:03:08.400
+Siguiente: C24 · EQ gráfico

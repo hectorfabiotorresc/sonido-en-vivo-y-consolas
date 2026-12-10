@@ -1,0 +1,203 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C06 · Cables y conectores
+
+2
+00:00:07.400 --> 00:00:11.600
+Detrás de la consola llega todo:
+micrófonos, parlantes, red y reloj.
+
+3
+00:00:11.800 --> 00:00:15.800
+Cada señal usa su cable y su conector.
+
+4
+00:00:16.000 --> 00:00:19.600
+Vamos a abrirlos para ver
+qué llevan por dentro.
+
+5
+00:00:20.400 --> 00:00:24.600
+El XLR, abierto: el conector de
+micrófonos y de líneas balanceadas.
+
+6
+00:00:24.800 --> 00:00:28.600
+El macho lleva los pines;
+la hembra, los contactos.
+
+7
+00:00:28.800 --> 00:00:32.600
+PIN 1 es la malla (GROUND);
+PIN 2, la señal (HOT +)…
+
+8
+00:00:32.800 --> 00:00:35.600
+…y PIN 3, la misma señal
+invertida (COLD −).
+
+9
+00:00:35.800 --> 00:00:39.600
+Una traba (LATCH) lo sujeta:
+no se suelta con un tirón.
+
+10
+00:00:40.400 --> 00:00:44.800
+El plug de 1/4" TRS: punta (TIP),
+anillo (RING) y cuerpo (SLEEVE).
+
+11
+00:00:45.000 --> 00:00:49.800
+Punta +, anillo −, cuerpo a
+tierra: también es balanceado.
+
+12
+00:00:50.000 --> 00:00:55.600
+El TS no tiene anillo: solo señal y
+tierra. Es desbalanceado (UNBALANCED).
+
+13
+00:00:56.400 --> 00:01:00.600
+El piano va por un cable TS; al lado,
+un cable de corriente (AC POWER).
+
+14
+00:01:00.800 --> 00:01:05.600
+Su campo induce 60 Hz en el
+conductor: un zumbido (HUM).
+
+15
+00:01:05.800 --> 00:01:11.600
+En el TS, el zumbido entra con la
+señal y ya no hay cómo separarlo.
+
+16
+00:01:12.400 --> 00:01:16.800
+En el cable balanceado van dos
+conductores trenzados: HOT y COLD.
+
+17
+00:01:17.000 --> 00:01:21.800
+HOT lleva la señal; COLD,
+la misma señal invertida.
+
+18
+00:01:22.000 --> 00:01:27.600
+El zumbido entra igual en los dos:
+es ruido de modo común (COMMON MODE).
+
+19
+00:01:28.400 --> 00:01:32.600
+En la consola: HOT en el canal
+1, solo. El piano, con zumbido.
+
+20
+00:01:32.800 --> 00:01:37.600
+COLD en el canal 2: la señal
+está invertida, pero suena igual.
+
+21
+00:01:37.800 --> 00:01:43.600
+Los dos sumados: el piano
+desaparece y el zumbido sube 6 dB.
+
+22
+00:01:44.400 --> 00:01:48.800
+Ahora invertimos el COLD con Ø:
+la señal vuelve, 6 dB más fuerte.
+
+23
+00:01:49.000 --> 00:01:53.800
+El zumbido, igual en los dos
+conductores, se resta: baja 60 dB.
+
+24
+00:01:54.000 --> 00:01:59.600
+Eso hace toda entrada balanceada (HOT −
+COLD): el rechazo de modo común (CMRR).
+
+25
+00:02:00.400 --> 00:02:04.600
+Del amplificador al
+parlante: Speakon (SPEAKON).
+
+26
+00:02:04.800 --> 00:02:09.400
+Contactos grandes para mucha
+corriente: 1+ y 1−, 2+ y 2−.
+
+27
+00:02:09.600 --> 00:02:13.600
+Traba de giro. Para parlantes,
+nunca un cable de micrófono.
+
+28
+00:02:14.400 --> 00:02:18.600
+La corriente de los equipos:
+powerCON (POWERCON), con traba.
+
+29
+00:02:18.800 --> 00:02:22.800
+Tres contactos (L N PE):
+fase, neutro y tierra.
+
+30
+00:02:23.000 --> 00:02:26.600
+El azul entra al equipo; el
+gris sale hacia el siguiente.
+
+31
+00:02:27.400 --> 00:02:31.800
+La red de audio: etherCON (ETHERCON),
+un RJ45 en una carcasa de XLR.
+
+32
+00:02:32.000 --> 00:02:36.800
+Ocho contactos, cuatro pares trenzados
+(PAIRS): también balanceados.
+
+33
+00:02:37.000 --> 00:02:41.600
+Un cable lleva decenas de canales
+de audio (DIGITAL) hasta 100 m.
+
+34
+00:02:42.400 --> 00:02:46.800
+BNC: coaxial de 75 Ω; la señal en el
+centro (CENTER), la malla alrededor.
+
+35
+00:02:47.000 --> 00:02:51.800
+Lleva el reloj (WORD
+CLOCK) o 64 canales (MADI).
+
+36
+00:02:52.000 --> 00:02:57.600
+El óptico (OPTICAL) lleva la señal
+como luz: el zumbido no la toca.
+
+37
+00:02:58.600 --> 00:03:03.000
+Speakon: parlantes. powerCON:
+corriente. Red, BNC y luz: lo digital.
+
+38
+00:03:03.200 --> 00:03:07.800
+El ruido entra igual en los dos
+conductores y la entrada lo resta.
+
+39
+00:03:08.000 --> 00:03:12.600
+XLR y TRS llevan líneas
+balanceadas: HOT, COLD y malla.
+
+40
+00:03:13.300 --> 00:03:18.800
+Cada señal, su cable: así
+llega limpia a la consola.
+
+41
+00:03:19.000 --> 00:03:24.600
+Sigue: los tipos de micrófono (C07).

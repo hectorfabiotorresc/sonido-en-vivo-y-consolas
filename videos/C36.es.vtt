@@ -1,0 +1,115 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C36 · Splits
+
+2
+00:00:07.400 --> 00:00:12.600
+Para que dos consolas reciban el mismo
+micrófono, la señal se divide (SPLIT).
+
+3
+00:00:12.800 --> 00:00:17.600
+Un split pasivo tiene una salida
+directa (DIRECT) a la sala…
+
+4
+00:00:18.000 --> 00:00:23.600
+…y otra por un transformador
+(ISO) a monitores.
+
+5
+00:00:23.800 --> 00:00:29.600
+Las dos consolas reciben el mismo piano.
+
+6
+00:00:30.400 --> 00:00:35.600
+El micrófono ve las entradas de las
+dos consolas en paralelo (LOAD).
+
+7
+00:00:35.800 --> 00:00:42.400
+Con 150 Ω de micrófono y 1 kΩ por entrada,
+la segunda consola baja el piano 1,1 dB.
+
+8
+00:00:42.600 --> 00:00:48.600
+Con tres consolas, 2,0 dB:
+cada salida suma carga.
+
+9
+00:00:49.400 --> 00:00:55.400
+El +48 V lo manda la sala
+por el lado directo (DIRECT).
+
+10
+00:00:55.600 --> 00:01:02.600
+El transformador bloquea la continua: el
++48 V de monitores no llega al micrófono.
+
+11
+00:01:03.400 --> 00:01:08.800
+Con las consolas en enchufes distintos, la
+malla del cable cierra un lazo de tierra…
+
+12
+00:01:09.000 --> 00:01:13.600
+…y monitores oye un zumbido (HUM).
+
+13
+00:01:14.000 --> 00:01:19.600
+El GROUND LIFT del lado aislado
+abre la malla: el lazo se corta.
+
+14
+00:01:19.800 --> 00:01:25.600
+La señal sigue, sin zumbido.
+
+15
+00:01:26.400 --> 00:01:31.000
+Un cable de monitores en corto (SHORT)…
+
+16
+00:01:31.200 --> 00:01:36.600
+…con el split pasivo, el piano
+se va también de la sala.
+
+17
+00:01:37.000 --> 00:01:42.600
+Un split activo (ACTIVE) tiene
+un amplificador por salida…
+
+18
+00:01:42.800 --> 00:01:50.600
+…el corto queda en monitores
+y la sala no se entera.
+
+19
+00:01:51.400 --> 00:01:57.000
+Con una medusa digital (C31), dividir
+es copiar números: sin carga ni lazo.
+
+20
+00:01:57.200 --> 00:02:02.800
+Pero el preamplificador es uno
+solo para las dos consolas.
+
+21
+00:02:03.400 --> 00:02:08.800
+Pasivo: directo y transformador,
+con carga y GROUND LIFT.
+
+22
+00:02:09.000 --> 00:02:14.800
+Activo: un amplificador por
+salida, cada consola por su lado.
+
+23
+00:02:15.300 --> 00:02:20.200
+Un micrófono para dos consolas: cada
+una debe poder fallar sin la otra.
+
+24
+00:02:20.400 --> 00:02:25.600
+Sigue: redes de audio digital (C37).

@@ -1,0 +1,210 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C04 · Acoustics: Reflect,
+Absorb, Diffract, Interfere
+
+2
+00:00:07.400 --> 00:00:11.600
+A SPEAKER, a mic (MIC A) and a WALL.
+
+3
+00:00:11.800 --> 00:00:16.400
+The wall sends the sound back
+like a mirror: REFLECTION.
+
+4
+00:00:16.600 --> 00:00:22.600
+It leaves at the same angle it
+arrives. Here, in slow motion.
+
+5
+00:00:23.400 --> 00:00:27.800
+At real speed, the reflection
+arrives 8 ms after the direct sound.
+
+6
+00:00:28.000 --> 00:00:32.400
+Under 50 ms the ear merges
+them: one fuller hit.
+
+7
+00:00:32.600 --> 00:00:36.600
+It arrives 4.5 dB lower:
+it traveled farther.
+
+8
+00:00:37.400 --> 00:00:41.600
+Now the wall is 20 m from the speaker.
+
+9
+00:00:41.800 --> 00:00:46.800
+The reflection arrives 94
+ms after the direct sound.
+
+10
+00:00:47.000 --> 00:00:52.600
+Past 50 ms the ear
+hears it apart: an ECHO.
+
+11
+00:00:53.400 --> 00:00:57.800
+An ABSORBER panel where
+the reflection hits.
+
+12
+00:00:58.000 --> 00:01:02.800
+It soaks up 90% of the energy:
+the reflection drops 10 dB.
+
+13
+00:01:03.000 --> 00:01:08.600
+The echo almost disappears:
+that's ABSORPTION.
+
+14
+00:01:09.400 --> 00:01:13.600
+In a ROOM, six surfaces reflect at once.
+
+15
+00:01:13.800 --> 00:01:18.600
+Each reflection reflects
+again: thousands of paths.
+
+16
+00:01:18.800 --> 00:01:24.600
+They blend into a tail:
+REVERB. RT60 = 1.3 s.
+
+17
+00:01:25.400 --> 00:01:29.800
+Absorbing PANELS on the
+back and side walls.
+
+18
+00:01:30.000 --> 00:01:34.800
+The tail gets shorter: RT60 = 0.8 s.
+
+19
+00:01:35.000 --> 00:01:40.600
+Sabine: RT60 = 0.161·V/A; more
+absorption A, less reverb.
+
+20
+00:01:41.400 --> 00:01:45.800
+No room now. An 80 cm
+COLUMN in front of mic B.
+
+21
+00:01:46.000 --> 00:01:50.800
+A 125 Hz tone: its wave is 2.7
+m long, bigger than the column.
+
+22
+00:01:51.000 --> 00:01:56.600
+It wraps around: behind it, MIC B
+reads only 1.8 dB less than mic A.
+
+23
+00:01:57.400 --> 00:02:01.800
+Now 1 kHz: the wave is 34 cm
+long, smaller than the column.
+
+24
+00:02:02.000 --> 00:02:06.800
+Behind it there's a
+SHADOW: mic B drops 11 dB.
+
+25
+00:02:07.000 --> 00:02:11.600
+Lows bend around obstacles,
+highs don't: DIFFRACTION.
+
+26
+00:02:12.400 --> 00:02:16.800
+With a piano: mic A sounds complete.
+
+27
+00:02:17.000 --> 00:02:21.600
+Behind the column, mic B loses
+its sparkle: the highs are gone.
+
+28
+00:02:21.800 --> 00:02:25.600
+That's why a speaker blocked
+by a column sounds dull.
+
+29
+00:02:26.400 --> 00:02:30.400
+Two speakers (SPEAKER 2) with
+the same signal, 4 m apart.
+
+30
+00:02:30.600 --> 00:02:33.800
+A 500 Hz tone, first from one speaker.
+
+31
+00:02:34.000 --> 00:02:37.800
+With both, at the center
+(MIC C) they add up: +6 dB.
+
+32
+00:02:38.000 --> 00:02:41.600
+Crest meets crest:
+constructive INTERFERENCE.
+
+33
+00:02:42.400 --> 00:02:46.800
+54 cm over (MIC D), with one
+speaker, it sounds the same.
+
+34
+00:02:47.000 --> 00:02:51.800
+With both, one wave arrives
+half a wavelength late: −26 dB.
+
+35
+00:02:52.000 --> 00:02:56.600
+Crest meets trough: they cancel.
+The floor shows the zones.
+
+36
+00:02:57.400 --> 00:03:01.800
+With pink noise, mic D
+loses 500, 1500, 2500 Hz…
+
+37
+00:03:02.000 --> 00:03:06.800
+It sounds hollow: a
+COMB FILTER, as in C02.
+
+38
+00:03:07.000 --> 00:03:12.600
+In the center, every frequency
+adds up and it sounds full.
+
+39
+00:03:13.600 --> 00:03:18.000
+Surfaces reflect sound;
+past 50 ms you hear an echo.
+
+40
+00:03:18.200 --> 00:03:22.800
+Absorbers kill reflections
+and shorten the reverb.
+
+41
+00:03:23.000 --> 00:03:27.600
+Lows bend around obstacles;
+two equal sources interfere.
+
+42
+00:03:28.300 --> 00:03:33.800
+REFLECTION, ABSORPTION, DIFFRACTION and
+INTERFERENCE: the acoustics of a show.
+
+43
+00:03:34.000 --> 00:03:39.600
+Next: the complete live
+sound system (C05).

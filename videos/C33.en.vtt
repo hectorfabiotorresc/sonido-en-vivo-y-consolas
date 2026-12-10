@@ -1,0 +1,180 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C33 · Output Patch & Matrix
+
+2
+00:00:07.400 --> 00:00:12.600
+Inside the console, a bus is
+a sum: MAIN, AUX, matrices.
+
+3
+00:00:12.800 --> 00:00:18.000
+The OUTPUTS are connectors: the
+stagebox (SB 1 to SB 8), the panel, USB.
+
+4
+00:00:18.200 --> 00:00:23.600
+The output patch decides which
+bus leaves through each connector.
+
+5
+00:00:24.400 --> 00:00:29.600
+In the PATCH you pick the
+output first, then the source.
+
+6
+00:00:29.800 --> 00:00:35.600
+Each output carries a single
+source: SB 1 carries MAIN L.
+
+7
+00:00:35.800 --> 00:00:40.400
+A source can feed several
+outputs: MAIN L also to LOCAL 1.
+
+8
+00:00:40.600 --> 00:00:45.600
+Each output also has its
+own tap point and delay.
+
+9
+00:00:46.400 --> 00:00:49.600
+A patch mistake: AUX 1 on SB 1 and SB 2.
+
+10
+00:00:49.800 --> 00:00:55.600
+The PA plays the wedge mix:
+piano and keys, no drums.
+
+11
+00:00:56.200 --> 00:01:02.600
+It's fixed in the patch, without
+touching a cable: the MAIN is back.
+
+12
+00:01:03.400 --> 00:01:08.200
+A MATRIX is a mix of mixes: it adds buses.
+
+13
+00:01:08.400 --> 00:01:13.200
+On the X32 it takes only buses; on
+the StudioLive III, channels too.
+
+14
+00:01:13.400 --> 00:01:17.600
+GRP 2 (piano and bass) skips the
+main: it's only for the matrices.
+
+15
+00:01:17.800 --> 00:01:21.600
+Each matrix has its own
+EQ, compressor and fader.
+
+16
+00:01:22.400 --> 00:01:27.400
+In ROW 1 you hear the
+stage more than the PA.
+
+17
+00:01:27.600 --> 00:01:32.600
+The drums and the amps cover the piano.
+
+18
+00:01:32.800 --> 00:01:38.400
+The FILL (MTX 1) carries the MAIN
+low plus GRP 2: piano and bass.
+
+19
+00:01:38.600 --> 00:01:44.600
+With the fill on SB 4, the
+piano comes back to row 1.
+
+20
+00:01:45.400 --> 00:01:49.600
+The fill is closer: with no delay
+it arrives first, at 7.3 ms.
+
+21
+00:01:49.800 --> 00:01:53.600
+The stage arrives at 17.5
+ms and the PA at 26.2 ms.
+
+22
+00:01:53.800 --> 00:01:58.200
+With a 15 ms DELAY on SB
+4, it arrives at 22.3 ms.
+
+23
+00:01:58.400 --> 00:02:02.600
+It arrives after the stage: the
+sound still seems to come from there.
+
+24
+00:02:03.400 --> 00:02:09.000
+The towers get MTX 2: MAIN L
+and R at −3 dB, the mix in mono.
+
+25
+00:02:09.200 --> 00:02:14.600
+Their output has its own delay;
+how to set it comes in C47.
+
+26
+00:02:15.400 --> 00:02:20.400
+Recording (REC) the MAIN
+as is: it lacks drums.
+
+27
+00:02:20.600 --> 00:02:25.000
+In the room the drums sit 6 dB down:
+the stage already provides them.
+
+28
+00:02:25.200 --> 00:02:30.400
+MTX 3 and MTX 4 add the MAIN and GRP 1…
+
+29
+00:02:30.600 --> 00:02:35.600
+…and the drums come back
+to level in the recording.
+
+30
+00:02:36.400 --> 00:02:40.000
+The venue asks for 10 dB less:
+the main fader comes down.
+
+31
+00:02:40.200 --> 00:02:46.400
+With the TAP at POST, all but
+the drums drops in the recording.
+
+32
+00:02:47.000 --> 00:02:52.400
+With the TAP at PRE, the
+recording doesn't change.
+
+33
+00:02:52.600 --> 00:02:58.600
+The X32 lets matrices take
+PRE sources for recording.
+
+34
+00:02:59.400 --> 00:03:04.800
+PATCH: which bus leaves each
+connector, with its delay.
+
+35
+00:03:05.000 --> 00:03:10.800
+Matrix: a mix of buses for
+each zone and for recording.
+
+36
+00:03:11.300 --> 00:03:16.200
+Each zone and each
+recording needs its own mix.
+
+37
+00:03:16.400 --> 00:03:21.600
+Next: Snakes & Stageboxes (C34).

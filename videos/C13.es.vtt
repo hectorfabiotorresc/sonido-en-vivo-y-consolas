@@ -1,0 +1,219 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C13 · Analógica vs. digital
+
+2
+00:00:07.400 --> 00:00:11.400
+Dos consolas para el mismo trabajo:
+una analógica y una digital.
+
+3
+00:00:11.600 --> 00:00:16.400
+En la analógica (ANALOG), la señal
+es tensión de principio a fin.
+
+4
+00:00:16.600 --> 00:00:21.600
+En la digital (DIGITAL), se
+vuelve números: ADC, DSP y DAC.
+
+5
+00:00:22.400 --> 00:00:26.400
+Por dentro, cada canal es una
+tarjeta con sus propios circuitos.
+
+6
+00:00:26.600 --> 00:00:30.800
+La señal entra al preamplificador
+(PREAMP) y pasa por el EQ…
+
+7
+00:00:31.000 --> 00:00:35.200
+…y por el FADER: un potenciómetro.
+Cada perilla toca el audio.
+
+8
+00:00:35.400 --> 00:00:39.400
+Todos los canales se suman en
+el bus de mezcla (MIX BUS).
+
+9
+00:00:39.600 --> 00:00:41.800
+Latencia: prácticamente cero.
+
+10
+00:00:42.400 --> 00:00:46.400
+En la digital, el preamplificador
+está atrás, junto a la entrada.
+
+11
+00:00:46.600 --> 00:00:50.800
+El ADC vuelve números la tensión;
+el DSP hace todo el proceso…
+
+12
+00:00:51.000 --> 00:00:55.000
+…y el DAC devuelve la tensión a la salida.
+
+13
+00:00:55.200 --> 00:00:59.400
+Las perillas no tocan el audio:
+mandan números al DSP (CONTROL).
+
+14
+00:00:59.600 --> 00:01:01.800
+Latencia: 48 muestras, 1 ms.
+
+15
+00:01:02.400 --> 00:01:06.400
+El ADC mide la tensión 48 000
+veces por segundo: 48 kHz.
+
+16
+00:01:06.600 --> 00:01:10.400
+Es el muestreo (SAMPLING): un
+tono de 1 kHz tiene 48 por ciclo.
+
+17
+00:01:10.600 --> 00:01:14.600
+Uno de 10 kHz tiene menos de 5,
+y el DAC lo reconstruye igual.
+
+18
+00:01:14.800 --> 00:01:16.800
+El límite: 24 kHz (Nyquist).
+
+19
+00:01:17.400 --> 00:01:20.800
+¿Y si la señal trae frecuencias
+por encima de 24 kHz?
+
+20
+00:01:21.000 --> 00:01:25.400
+Sin filtro, un ultrasonido que entra
+con el piano vuelve como un silbido.
+
+21
+00:01:25.600 --> 00:01:30.000
+El filtro antialias (ANTI-ALIAS)
+lo quita antes de muestrear.
+
+22
+00:01:31.400 --> 00:01:35.400
+Cada muestra es un número de 24
+bits (24 BITS): 16 777 216 niveles.
+
+23
+00:01:35.600 --> 00:01:39.600
+Con 8 bits serían 256 niveles,
+y el error se oye como ruido.
+
+24
+00:01:39.800 --> 00:01:43.400
+Cada bit suma 6 dB de
+rango: con 24 bits, 146 dB.
+
+25
+00:01:43.600 --> 00:01:45.800
+Más de lo que da un micrófono.
+
+26
+00:01:46.400 --> 00:01:50.400
+Las dos tienen un techo y un
+margen (HEADROOM) sobre lo normal.
+
+27
+00:01:50.600 --> 00:01:54.600
+Con 20 dB de más, la analógica
+llega a +22 dBu y satura de a poco.
+
+28
+00:01:54.800 --> 00:01:58.800
+En la digital, 0 dBFS (+18
+dBu) es un techo duro: recorta.
+
+29
+00:01:59.000 --> 00:02:02.800
+Por eso, los picos van
+entre −18 y −6 dBFS.
+
+30
+00:02:03.400 --> 00:02:07.400
+La latencia (LATENCY): 1 ms, lo
+que tarda el sonido en 34 cm.
+
+31
+00:02:07.600 --> 00:02:11.600
+Sola no se nota. Pero sumada a
+un camino de 0 ms, hace un peine.
+
+32
+00:02:11.800 --> 00:02:15.800
+La consola alinea sus
+caminos internos (ALIGN)…
+
+33
+00:02:16.000 --> 00:02:17.800
+…y vuelve el sonido entero.
+
+34
+00:02:18.400 --> 00:02:22.400
+En la analógica, cada canal tiene
+su tira: 24 canales, 24 FADERS.
+
+35
+00:02:22.600 --> 00:02:26.600
+La digital usa capas (LAYERS): los
+mismos faders hacen otras cosas.
+
+36
+00:02:26.800 --> 00:02:30.800
+Así, una consola compacta
+maneja más canales y mezclas.
+
+37
+00:02:31.400 --> 00:02:35.400
+La digital guarda todo en escenas
+(SCENES): faders, EQ y ruteo.
+
+38
+00:02:35.600 --> 00:02:39.600
+Al llamar una (SCENE), los faders
+motorizados se mueven solos.
+
+39
+00:02:39.800 --> 00:02:43.800
+En la analógica, cada control
+se mueve a mano (BY HAND).
+
+40
+00:02:44.000 --> 00:02:47.800
+Y la mezcla se anota en
+papel para repetirla.
+
+41
+00:02:48.400 --> 00:02:52.800
+La analógica (ANALOG): sin latencia
+y un control por cada función.
+
+42
+00:02:53.000 --> 00:02:57.400
+La digital (DIGITAL): 1 ms, pero con
+capas, escenas y proceso por canal.
+
+43
+00:02:57.600 --> 00:03:01.800
+En las dos, la regla es la
+misma: no llegar al techo.
+
+44
+00:03:02.300 --> 00:03:07.200
+Tensión o números: el
+mismo trabajo, dos caminos.
+
+45
+00:03:07.400 --> 00:03:12.600
+Sigue: el panel trasero,
+conector por conector (C14).

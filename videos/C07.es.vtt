@@ -1,0 +1,238 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C07 · Tipos de micrófono
+
+2
+00:00:07.400 --> 00:00:11.400
+Un micrófono convierte la presión
+del aire en una señal eléctrica.
+
+3
+00:00:11.600 --> 00:00:16.200
+Tres maneras: dinámico (DYNAMIC),
+condensador (CONDENSER) y cinta (RIBBON).
+
+4
+00:00:16.400 --> 00:00:18.900
+Los tres oyen el mismo piano: 94 dB SPL.
+
+5
+00:00:19.400 --> 00:00:23.400
+El dinámico, abierto:
+el más usado en vivo.
+
+6
+00:00:23.600 --> 00:00:28.400
+El diafragma (DIAPHRAGM) lleva
+pegada una bobina (VOICE COIL).
+
+7
+00:00:28.600 --> 00:00:33.200
+La bobina se mueve en el campo de un
+imán (MAGNET): así se induce la señal.
+
+8
+00:00:33.400 --> 00:00:37.600
+Es un generador: no necesita
+alimentación y aguanta niveles muy altos.
+
+9
+00:00:38.400 --> 00:00:42.200
+El condensador, abierto: su
+cápsula es un condensador.
+
+10
+00:00:42.400 --> 00:00:47.200
+Un diafragma de pocas micras (DIAPHRAGM)
+frente a una placa fija (BACKPLATE).
+
+11
+00:00:47.400 --> 00:00:51.600
+Al moverse, cambia la distancia
+(GAP), la capacidad y la tensión.
+
+12
+00:00:51.800 --> 00:00:54.800
+Pero necesita tensión:
+sin +48V no entrega nada.
+
+13
+00:00:55.400 --> 00:00:59.600
+En la consola, cada canal
+tiene su botón +48V (PHANTOM).
+
+14
+00:00:59.800 --> 00:01:04.600
+Se enciende con el fader abajo:
+al conectarse hace un golpe.
+
+15
+00:01:04.800 --> 00:01:09.600
+Viaja por el mismo cable: 48 V en
+los pines 2 y 3; vuelve por el 1.
+
+16
+00:01:09.800 --> 00:01:14.600
+Igual en los dos conductores:
+la entrada balanceada no lo oye.
+
+17
+00:01:15.400 --> 00:01:19.600
+El de cinta: una lámina de
+aluminio de unas 2 micras (RIBBON).
+
+18
+00:01:19.800 --> 00:01:24.600
+Cuelga entre los polos de un imán
+(MAGNET); ella misma es el conductor.
+
+19
+00:01:24.800 --> 00:01:29.600
+Da tan poca tensión que un
+transformador (TRANSFORMER) la sube.
+
+20
+00:01:30.400 --> 00:01:36.600
+Capta por delante y por detrás, no por
+los costados: figura de ocho (FIGURE-8).
+
+21
+00:01:37.400 --> 00:01:43.200
+El dinámico entrega unos 2 mV por
+pascal: pide +44 dB de ganancia (GAIN).
+
+22
+00:01:43.600 --> 00:01:49.200
+El condensador, unos 20 mV/Pa:
+20 dB más, así que solo +24 dB.
+
+23
+00:01:49.600 --> 00:01:53.000
+La cinta, cerca de 1
+mV/Pa: necesita +50 dB.
+
+24
+00:01:53.200 --> 00:01:58.600
+Y sin +48V: una cinta pasiva no lo usa,
+y con un cable dañado podría estropearse.
+
+25
+00:01:59.400 --> 00:02:03.200
+La misma batería por los tres
+(SOLO), cada uno con su ganancia.
+
+26
+00:02:03.400 --> 00:02:08.600
+Dinámico: realza la presencia
+(5 kHz) y cae sobre 10 kHz.
+
+27
+00:02:08.900 --> 00:02:14.100
+Condensador: parejo hasta 20 kHz;
+escuchen cómo brilla el hi-hat.
+
+28
+00:02:14.400 --> 00:02:19.600
+Cinta: los agudos bajan suave
+sobre 10 kHz; suena más cálida.
+
+29
+00:02:19.800 --> 00:02:22.400
+Ninguno es mejor: cada
+uno sirve para algo.
+
+30
+00:02:22.900 --> 00:02:26.900
+El inalámbrico (WIRELESS): la
+misma cápsula (CAPSULE), sin cable.
+
+31
+00:02:27.100 --> 00:02:31.900
+Adentro, un transmisor (TRANSMITTER)
+y sus pilas (BATTERIES).
+
+32
+00:02:32.100 --> 00:02:37.100
+Por su antena (ANTENNA) manda
+el audio por radio: 548,200 MHz.
+
+33
+00:02:37.900 --> 00:02:41.900
+El receptor (RECEIVER), en
+la misma frecuencia de UHF.
+
+34
+00:02:42.100 --> 00:02:46.100
+Muestra la señal de radio
+(RF) y el audio (AF).
+
+35
+00:02:46.300 --> 00:02:50.100
+Su salida (XLR OUT) va a la
+consola, como cualquier micrófono.
+
+36
+00:02:50.900 --> 00:02:55.100
+La radio también rebota en una
+pared de metal (METAL WALL).
+
+37
+00:02:55.300 --> 00:03:00.100
+Donde la onda directa y la reflejada
+se cancelan, la señal cae (FADING).
+
+38
+00:03:00.300 --> 00:03:05.100
+Con una sola antena (ANTENNA), bajo
+el umbral (SQUELCH) el receptor calla.
+
+39
+00:03:05.300 --> 00:03:10.100
+Cinco metros de quien canta
+(SINGER): tres cortes (DROPOUT).
+
+40
+00:03:10.900 --> 00:03:15.100
+Diversidad (DIVERSITY): dos
+antenas, A y B, separadas 80 cm.
+
+41
+00:03:15.300 --> 00:03:20.100
+El receptor usa la más fuerte; es
+raro que las dos caigan a la vez.
+
+42
+00:03:20.300 --> 00:03:25.100
+El mismo paseo, sin un solo corte.
+
+43
+00:03:25.300 --> 00:03:30.100
+Pilas nuevas y frecuencias
+libres, antes de cada función.
+
+44
+00:03:31.100 --> 00:03:35.300
+Dinámico: robusto, sin
+alimentación, para niveles altos.
+
+45
+00:03:35.500 --> 00:03:39.700
+Condensador: +48V, sensible
+y con agudos hasta 20 kHz.
+
+46
+00:03:39.900 --> 00:03:44.300
+Cinta: figura de ocho, suave y
+delicada. Inalámbrico: radio y pilas.
+
+47
+00:03:44.800 --> 00:03:49.700
+Elegir el micrófono es la
+primera decisión del sonido.
+
+48
+00:03:49.900 --> 00:03:55.100
+Sigue: patrones polares y
+efecto de proximidad (C08).

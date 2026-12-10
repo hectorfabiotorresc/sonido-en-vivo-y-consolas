@@ -1,0 +1,107 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C20 · Preparar la sesión:
+patch, nombres y escenas
+
+2
+00:00:07.400 --> 00:00:11.400
+En el escenario, un STAGEBOX
+digital recibe los micrófonos.
+
+3
+00:00:11.600 --> 00:00:16.000
+Los convierte ahí mismo y los
+manda por un solo cable de red.
+
+4
+00:00:16.200 --> 00:00:20.600
+Llegan a la consola por STAGE A.
+
+5
+00:00:21.400 --> 00:00:25.400
+El PATCH dice qué entrada del
+stagebox llega a cada canal.
+
+6
+00:00:25.600 --> 00:00:30.000
+Mal hecho, el canal del piano
+(CH 20) suena como la guitarra.
+
+7
+00:00:30.200 --> 00:00:34.400
+Con la entrada 7 en el
+canal 20, vuelve el piano.
+
+8
+00:00:34.600 --> 00:00:38.600
+Se revisa canal por canal con PFL.
+
+9
+00:00:39.400 --> 00:00:43.400
+Cada canal recibe su nombre (NAMES)…
+
+10
+00:00:43.600 --> 00:00:47.600
+…y el color de su grupo (COLORS):
+batería, bajo, guitarras…
+
+11
+00:00:47.800 --> 00:00:52.600
+Así se encuentra cada canal de un vistazo.
+
+12
+00:00:53.400 --> 00:00:57.400
+La batería se asigna al DCA 1, DRUMS.
+
+13
+00:00:57.600 --> 00:01:01.600
+Un solo fader baja bombo,
+caja y hi-hat juntos…
+
+14
+00:01:01.800 --> 00:01:06.600
+…sin perder el balance entre ellos.
+
+15
+00:01:07.400 --> 00:01:11.400
+Las escenas (SCENES) guardan
+la mezcla de cada canción.
+
+16
+00:01:11.600 --> 00:01:15.600
+Al llamar la escena 2, los
+faders se mueven solos…
+
+17
+00:01:15.800 --> 00:01:20.600
+…menos el piano: está en
+RECALL SAFE y no cambia.
+
+18
+00:01:20.800 --> 00:01:24.800
+Lo que se ajusta en vivo queda a salvo.
+
+19
+00:01:25.400 --> 00:01:29.400
+Patch, nombres y colores, DCA y escenas:
+
+20
+00:01:29.600 --> 00:01:33.400
+la sesión se prepara antes
+de que llegue la banda.
+
+21
+00:01:33.600 --> 00:01:36.800
+Y se guarda para el próximo show.
+
+22
+00:01:37.300 --> 00:01:42.200
+Una sesión ordenada es
+una mezcla más rápida.
+
+23
+00:01:42.400 --> 00:01:47.600
+Sigue: preparar la consola
+para cada evento (C21).

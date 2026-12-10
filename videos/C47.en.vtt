@@ -1,0 +1,82 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C47 · PA & Monitor Alignment
+
+2
+00:00:07.400 --> 00:00:12.600
+At the back, 60 m from the
+PA, a DELAY TOWER 10 m away.
+
+3
+00:00:12.800 --> 00:00:16.400
+With no delay it arrives
+145.8 ms early: an echo.
+
+4
+00:00:16.600 --> 00:00:22.400
+50 m ÷ 343 m/s = 145.8 ms, plus
+10 ms so the PA arrives first.
+
+5
+00:00:22.600 --> 00:00:28.600
+Every meter is 2.9 ms;
+every millisecond, 34 cm.
+
+6
+00:00:29.400 --> 00:00:34.600
+The ground subs are 2.2 m closer to
+the mix position than the line array.
+
+7
+00:00:34.800 --> 00:00:38.400
+They arrive 6.4 ms early
+and cancel at the crossover.
+
+8
+00:00:38.600 --> 00:00:44.400
+In the processor, the subs are
+delayed 6.4 ms (SUB ALIGNMENT).
+
+9
+00:00:44.600 --> 00:00:50.600
+They arrive together: the crossover sums
+again and the kick gets its punch back.
+
+10
+00:00:51.400 --> 00:00:56.600
+At the mix position, the boxes add lows
+at 200 Hz and the air takes the highs.
+
+11
+00:00:56.800 --> 00:01:00.000
+It's measured with pink
+noise and a measurement mic.
+
+12
+00:01:00.200 --> 00:01:06.000
+The SYSTEM EQ fixes it
+with a few wide curves.
+
+13
+00:01:06.200 --> 00:01:10.600
+Monitors too: each one
+with the EQ on its send.
+
+14
+00:01:11.400 --> 00:01:16.800
+Towers and subs aligned in
+time: meters ÷ 343 = seconds.
+
+15
+00:01:17.000 --> 00:01:22.800
+Then the system EQ and each monitor's EQ.
+
+16
+00:01:23.300 --> 00:01:28.200
+Time first, then EQ.
+
+17
+00:01:28.400 --> 00:01:33.600
+Next: Measurement Tools (C48).

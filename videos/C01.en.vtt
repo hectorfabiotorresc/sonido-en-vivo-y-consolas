@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C01 · What Is Sound?
+
+2
+00:00:07.600 --> 00:00:10.400
+Every sound starts at a SOURCE.
+
+3
+00:00:10.600 --> 00:00:14.600
+Here, a hit on a KICK drum.
+
+4
+00:00:14.800 --> 00:00:17.800
+The head pushes the air:
+squeezed, then stretched.
+
+5
+00:00:18.400 --> 00:00:22.400
+That pressure wave
+travels through the AIR.
+
+6
+00:00:22.600 --> 00:00:27.000
+The air stays put; the
+pressure moves on, at 343 m/s.
+
+7
+00:00:27.200 --> 00:00:30.600
+Here it runs 1000 times
+slower, so you can see it.
+
+8
+00:00:31.600 --> 00:00:36.000
+When it reaches the MIC, its
+diaphragm moves, and you hear it.
+
+9
+00:00:39.600 --> 00:00:43.600
+The mic turns pressure into voltage.
+
+10
+00:00:43.800 --> 00:00:48.400
+The XLR cable carries it
+to the console's INPUT 1.
+
+11
+00:00:48.600 --> 00:00:52.600
+Each hit arrives as an electrical signal.
+
+12
+00:00:53.600 --> 00:00:57.800
+On the surface, that
+input is channel 1 (CH 1).
+
+13
+00:00:58.000 --> 00:01:03.000
+Its meter shows the signal level in dBFS.
+
+14
+00:01:03.200 --> 00:01:08.400
+0 dBFS is the ceiling:
+above it, the signal clips.
+
+15
+00:01:09.600 --> 00:01:13.400
+Now a SPEAKER plays a pure tone.
+
+16
+00:01:13.600 --> 00:01:17.400
+FREQUENCY: how many waves per second.
+
+17
+00:01:17.600 --> 00:01:21.400
+It is measured in hertz (Hz).
+100 Hz: low, 3.43 m waves.
+
+18
+00:01:22.000 --> 00:01:25.600
+1000 Hz (1 kHz): higher, 34 cm waves.
+
+19
+00:01:25.800 --> 00:01:29.600
+Higher frequency, shorter
+waves: λ = 343 / f.
+
+20
+00:01:30.600 --> 00:01:34.000
+10,000 Hz (10 kHz):
+very high, 3.4 cm waves.
+
+21
+00:01:34.200 --> 00:01:38.000
+All travel at the same speed;
+only the spacing changes.
+
+22
+00:01:38.200 --> 00:01:44.400
+A sweep from 20 Hz to 20 kHz:
+the range of human hearing.
+
+23
+00:01:47.400 --> 00:01:50.400
+AMPLITUDE: how much the pressure changes.
+
+24
+00:01:50.600 --> 00:01:54.400
+In the air it is measured
+in dB SPL: 94 dB SPL = 1 Pa.
+
+25
+00:01:54.600 --> 00:01:57.800
+On the console, the same
+tone reads −18 dBFS.
+
+26
+00:01:58.000 --> 00:02:03.800
++6 dB: twice the pressure,
+and the meter rises 6 dB.
+
+27
+00:02:04.000 --> 00:02:09.800
+−6 dB: half. 88 dB SPL reads −24 dBFS.
+
+28
+00:02:10.000 --> 00:02:16.400
+dB SPL in the air, dBFS on the
+console: they move together.
+
+29
+00:02:17.400 --> 00:02:20.800
+TIMBRE tells apart sounds
+playing the same note.
+
+30
+00:02:21.000 --> 00:02:26.800
+A pure 220 Hz tone: the
+RTA shows a single bar.
+
+31
+00:02:27.000 --> 00:02:32.800
+Add odd harmonics (×3, ×5…):
+660 Hz, 1100 Hz… A hollow sound.
+
+32
+00:02:33.000 --> 00:02:38.800
+Add every harmonic: 440 Hz,
+660 Hz, 880 Hz… A bright sound.
+
+33
+00:02:39.400 --> 00:02:45.400
+A piano on the same note, A3:
+its harmonics draw another shape.
+
+34
+00:02:45.600 --> 00:02:52.400
+Same frequency, different
+TIMBRE: the harmonics decide.
+
+35
+00:02:53.600 --> 00:02:58.400
+The source moves the air,
+the wave reaches the mic…
+
+36
+00:02:58.600 --> 00:03:03.000
+…and the cable carries the
+signal to the console channel.
+
+37
+00:03:03.200 --> 00:03:08.600
+Frequency in Hz, amplitude
+in dB, timbre in harmonics.
+
+38
+00:03:09.300 --> 00:03:14.800
+SOURCE, AIR, MIC, XLR and CH
+1: sound's path to the console.
+
+39
+00:03:15.000 --> 00:03:20.600
+When two waves meet they add up
+or cancel out: that's phase (C02).

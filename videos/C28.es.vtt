@@ -1,0 +1,106 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C28 · Reverberación
+
+2
+00:00:07.400 --> 00:00:11.400
+La reverberación va en un bus:
+cada canal le envía un poco (SEND).
+
+3
+00:00:11.600 --> 00:00:13.800
+El piano, seco…
+
+4
+00:00:14.000 --> 00:00:19.800
+…y con el retorno de la reverberación
+(RETURN) sumado al máster.
+
+5
+00:00:20.000 --> 00:00:24.800
+El envío es post fader: si baja
+el fader, baja la reverberación.
+
+6
+00:00:25.000 --> 00:00:30.600
+Así se mantiene la mezcla
+de seco y reverberación.
+
+7
+00:00:32.600 --> 00:00:39.600
+Una sala chica (ROOM):
+0,8 s, oscura y cercana.
+
+8
+00:00:40.400 --> 00:00:47.400
+Una placa (PLATE): 1,8
+s, brillante y densa.
+
+9
+00:00:48.200 --> 00:00:55.200
+Un salón (HALL): 2,8 s, grande y amplio.
+
+10
+00:00:55.400 --> 00:01:00.600
+Tres tipos (TYPES); el tiempo es el
+RT60: lo que tarda en bajar 60 dB.
+
+11
+00:01:01.400 --> 00:01:06.600
+El pre-delay (PRE-DELAY) espera
+antes de que empiece la cola.
+
+12
+00:01:06.800 --> 00:01:10.600
+Sin espera, el ataque del
+piano se mezcla con la cola…
+
+13
+00:01:11.000 --> 00:01:17.000
+…con 80 ms, el ataque queda
+limpio y la cola llega después.
+
+14
+00:01:17.200 --> 00:01:22.600
+La sala sigue grande, pero
+el piano queda adelante.
+
+15
+00:01:23.400 --> 00:01:31.600
+El decaimiento (DECAY) fija el RT60:
+con 1,2 s, la cola se apaga pronto…
+
+16
+00:01:32.400 --> 00:01:38.800
+…con 4 s, cada nota se queda en
+el aire y tapa a la siguiente.
+
+17
+00:01:39.600 --> 00:01:46.600
+Un solo golpe: la sala
+se apaga en 4 s, 60 dB.
+
+18
+00:01:47.400 --> 00:01:51.400
+Envío post fader, un bus
+de efectos y su retorno.
+
+19
+00:01:51.600 --> 00:01:55.400
+El tipo y el RT60 dan el tamaño;
+el pre-delay, la distancia.
+
+20
+00:01:55.600 --> 00:01:58.800
+Poca reverberación suele alcanzar.
+
+21
+00:01:59.300 --> 00:02:04.200
+La reverberación pone
+el sonido en un lugar.
+
+22
+00:02:04.400 --> 00:02:09.600
+Sigue: delay y modulación (C29).

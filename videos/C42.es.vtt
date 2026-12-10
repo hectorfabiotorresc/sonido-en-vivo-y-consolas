@@ -1,0 +1,88 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C42 · El acople: el lazo
+
+2
+00:00:07.400 --> 00:00:12.400
+El micrófono (MIC) capta al
+piano y también al wedge.
+
+3
+00:00:12.600 --> 00:00:17.600
+El wedge toca lo que el
+micrófono capta: un lazo (LOOP).
+
+4
+00:00:17.800 --> 00:00:22.600
+Micrófono, consola, wedge,
+aire y otra vez micrófono.
+
+5
+00:00:23.400 --> 00:00:29.400
+La ganancia de lazo (LOOP GAIN) es
+lo que vuelve después de una vuelta.
+
+6
+00:00:29.600 --> 00:00:35.400
+Cada dB que sube el envío al
+wedge es un dB más de lazo.
+
+7
+00:00:35.600 --> 00:00:40.000
+Cerca de 0 dB el sonido se
+colorea y queda sonando.
+
+8
+00:00:40.200 --> 00:00:44.600
+Todavía no acopla: lo que
+vuelve es un poco menos.
+
+9
+00:00:45.400 --> 00:00:49.000
+Un poco más de envío y
+el lazo pasa de 0 dB…
+
+10
+00:00:49.200 --> 00:00:52.200
+…cada vuelta suma: el
+acople (FEEDBACK) crece.
+
+11
+00:00:52.400 --> 00:00:57.000
+Se baja el envío y el tono se apaga solo.
+
+12
+00:00:57.200 --> 00:01:02.600
+Arrancó en 2,5 kHz: ahí
+el lazo era más alto.
+
+13
+00:01:03.400 --> 00:01:09.800
+El lazo no es parejo: el wedge tiene
+picos (PEAKS) en 250, 630, 2500 y 4000 Hz.
+
+14
+00:01:10.000 --> 00:01:16.600
+El acople empieza en el más alto. El
+próximo video los baja uno por uno.
+
+15
+00:01:17.400 --> 00:01:22.800
+Un lazo (LOOP) acopla cuando
+devuelve más de lo que entra.
+
+16
+00:01:23.000 --> 00:01:28.800
+Con la ganancia de lazo (LOOP
+GAIN) bajo 0 dB, no hay acople.
+
+17
+00:01:29.300 --> 00:01:34.200
+El acople no es un misterio:
+es una cuenta que pasa de cero.
+
+18
+00:01:34.400 --> 00:01:39.600
+Sigue: ring-out de los monitores (C43).

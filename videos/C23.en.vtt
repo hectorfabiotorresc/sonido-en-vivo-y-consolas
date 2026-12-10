@@ -1,0 +1,152 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C23 · Parametric EQ
+
+2
+00:00:07.300 --> 00:00:11.200
+Parametric EQ (PEQ): four bands.
+
+3
+00:00:11.400 --> 00:00:15.800
+Bands 1 and 4 are SHELF
+bands: they move one end.
+
+4
+00:00:16.000 --> 00:00:20.400
+Bands 2 and 3 are bells:
+they move one region.
+
+5
+00:00:20.600 --> 00:00:26.600
+Each band has three
+controls: FREQ, Q and GAIN.
+
+6
+00:00:27.300 --> 00:00:31.000
+The piano, soloed (SOLO). Band 3 at 1 kHz.
+
+7
+00:00:31.200 --> 00:00:37.800
+GAIN at +9 dB (boost): the
+piano sounds nasal and close.
+
+8
+00:00:38.000 --> 00:00:44.600
+At −9 dB (cut): it sounds
+hollow and distant.
+
+9
+00:00:45.000 --> 00:00:49.800
+At 0 dB the band changes nothing.
+
+10
+00:00:51.300 --> 00:00:53.900
+FREQ moves the band across the spectrum.
+
+11
+00:00:54.100 --> 00:00:58.000
+Lows (200–500 Hz): body; too much is mud.
+
+12
+00:00:58.100 --> 00:01:00.800
+Mids (0.5–2 kHz): a nasal, boxy tone.
+
+13
+00:01:01.000 --> 00:01:05.800
+Upper mids (2–6 kHz): attack and presence.
+
+14
+00:01:06.000 --> 00:01:13.600
+That's how you hear
+what each region brings.
+
+15
+00:01:15.300 --> 00:01:18.800
+Q is the width of the bell.
+
+16
+00:01:19.000 --> 00:01:25.200
+Low Q: wide and gentle.
+High Q: narrow and precise.
+
+17
+00:01:25.400 --> 00:01:30.800
+At Q 8 only a narrow slice
+around 1 kHz changes.
+
+18
+00:01:31.000 --> 00:01:35.800
+High Q to fix; low Q to add color.
+
+19
+00:01:37.300 --> 00:01:40.000
+Band 1: LOW SHELF at 120 Hz.
+
+20
+00:01:40.200 --> 00:01:47.800
+−6 dB: everything below 120
+Hz drops by the same amount.
+
+21
+00:01:48.000 --> 00:01:54.200
+Band 4: HIGH SHELF, +5 dB
+from 8 kHz up: sparkle.
+
+22
+00:01:54.400 --> 00:01:59.800
+A bell moves a region; a
+shelf moves a whole end.
+
+23
+00:02:01.300 --> 00:02:05.800
+This take has a resonance:
+a boxy, ringing tone.
+
+24
+00:02:06.000 --> 00:02:10.600
+The SWEEP: a narrow boost, +10 dB at Q 6…
+
+25
+00:02:10.800 --> 00:02:15.600
+…then move FREQ until the tone jumps out.
+
+26
+00:02:15.800 --> 00:02:18.300
+There it is: 630 Hz.
+
+27
+00:02:18.500 --> 00:02:24.200
+Flip the GAIN: −8 dB at 630 Hz, same Q.
+
+28
+00:02:26.000 --> 00:02:34.600
+Without and with EQ (EQ IN /
+OUT): the boxy ring is gone.
+
+29
+00:02:35.700 --> 00:02:40.400
+Rule: CUT before you boost.
+
+30
+00:02:40.600 --> 00:02:46.000
+Every boost raises the
+level and eats headroom.
+
+31
+00:02:46.200 --> 00:02:51.600
+Cutting the excess cleans up
+without raising the level.
+
+32
+00:02:51.800 --> 00:02:56.400
+If you must boost: a little, with a low Q.
+
+33
+00:02:57.700 --> 00:03:03.400
+PEQ: GAIN, FREQ, Q, SHELF, SWEEP and CUT.
+
+34
+00:03:03.900 --> 00:03:08.400
+Next: C24 · Graphic EQ

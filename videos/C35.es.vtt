@@ -1,0 +1,128 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C35 · Patchbays
+
+2
+00:00:07.400 --> 00:00:12.400
+Un PATCHBAY reúne las conexiones
+de los equipos en un solo panel.
+
+3
+00:00:12.600 --> 00:00:17.400
+Arriba, las salidas (aquí, los envíos
+de inserto); abajo, las entradas.
+
+4
+00:00:17.600 --> 00:00:22.600
+Un cable corto cambia el ruteo
+sin ir atrás de la consola.
+
+5
+00:00:23.400 --> 00:00:28.400
+Normalizado (FULL-NORMAL): sin nada
+enchufado, arriba y abajo están unidos.
+
+6
+00:00:28.600 --> 00:00:32.400
+El envío vuelve solo al
+retorno: el piano suena.
+
+7
+00:00:32.600 --> 00:00:37.000
+Un plug en cualquiera de las dos
+filas corta la unión (BREAK)…
+
+8
+00:00:37.200 --> 00:00:43.600
+…y con un cable sin destino, el
+piano desaparece de la mezcla.
+
+9
+00:00:44.400 --> 00:00:49.400
+Semi-normalizado (HALF-NORMAL): un
+plug arriba toma una copia sin cortar.
+
+10
+00:00:49.600 --> 00:00:53.400
+La mezcla no cambia:
+el piano sigue sonando.
+
+11
+00:00:53.800 --> 00:01:00.400
+Y el grabador (REC) recibe
+el piano por el cable.
+
+12
+00:01:00.600 --> 00:01:06.600
+Solo un plug en la fila
+de abajo corta la unión.
+
+13
+00:01:07.400 --> 00:01:12.600
+Para un compresor externo hacen
+falta dos cables (INSERT):
+
+14
+00:01:12.800 --> 00:01:17.000
+del envío a la entrada del
+compresor, y de su salida al retorno.
+
+15
+00:01:17.200 --> 00:01:22.600
+El plug de abajo corta el normal: ahora
+el piano vuelve comprimido (COMP).
+
+16
+00:01:22.800 --> 00:01:28.600
+Se agrega y se saca sin
+tocar la parte de atrás.
+
+17
+00:01:29.400 --> 00:01:34.400
+Abierto (OPEN): arriba
+y abajo no están unidos.
+
+18
+00:01:34.600 --> 00:01:38.000
+Sin un cable, el piano
+no llega a la mezcla.
+
+19
+00:01:38.200 --> 00:01:43.000
+Con un cable del envío al retorno
+(PATCH), vuelve igual que antes.
+
+20
+00:01:43.200 --> 00:01:46.800
+Cada jack es una extensión
+del equipo de atrás.
+
+21
+00:01:47.400 --> 00:01:53.800
+Los insertos se cablean en HALF-NORMAL:
+la consola funciona sin cables…
+
+22
+00:01:54.000 --> 00:02:00.600
+…y en la fila de arriba se escucha
+o se graba sin cortar nada.
+
+23
+00:02:01.400 --> 00:02:06.800
+Normalizado: cualquier plug corta.
+Semi-normalizado: solo el de abajo.
+
+24
+00:02:07.000 --> 00:02:12.800
+Abierto: nada pasa sin un cable.
+
+25
+00:02:13.300 --> 00:02:18.200
+Saber qué corta cada plug evita
+perder un canal en pleno show.
+
+26
+00:02:18.400 --> 00:02:23.600
+Sigue: splits (C36).

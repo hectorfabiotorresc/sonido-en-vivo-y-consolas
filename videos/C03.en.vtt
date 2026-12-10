@@ -1,0 +1,218 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C03 · Indoors vs. Outdoors
+
+2
+00:00:07.400 --> 00:00:11.600
+OUTDOORS there are no walls:
+only the direct sound arrives.
+
+3
+00:00:11.700 --> 00:00:15.600
+A SPEAKER and four MICS
+at 1, 2, 4 and 8 m.
+
+4
+00:00:15.700 --> 00:00:20.600
+With pink noise, the mic
+at 1 m reads 94 dB SPL.
+
+5
+00:00:21.400 --> 00:00:26.600
+The wave spreads out as a sphere: the
+same energy over more and more area.
+
+6
+00:00:28.000 --> 00:00:32.800
+At 2 m the sphere has 4 times
+the area: 88 dB SPL, 6 dB less.
+
+7
+00:00:33.000 --> 00:00:37.800
+At 4 m, 16 times as much: 82 dB SPL.
+
+8
+00:00:38.000 --> 00:00:42.000
+At 8 m, 64 times as much: 76 dB SPL.
+
+9
+00:00:42.200 --> 00:00:46.600
+That is the INVERSE SQUARE LAW.
+
+10
+00:00:47.400 --> 00:00:51.400
+On the console, each mic
+comes into a channel.
+
+11
+00:00:51.600 --> 00:00:56.600
+Each of the METERS sits 6 dB
+lower: twice the distance, −6 dB.
+
+12
+00:00:57.400 --> 00:01:01.800
+Now a piano. At 1 m it
+sounds clear and present.
+
+13
+00:01:02.000 --> 00:01:06.400
+At 8 m it is 18 dB
+lower, but just as clear.
+
+14
+00:01:06.600 --> 00:01:11.600
+Outdoors, raising the GAIN is
+enough: it sounds as it did at 1 m.
+
+15
+00:01:12.400 --> 00:01:15.800
+A clap outdoors: dry.
+
+16
+00:01:16.000 --> 00:01:19.800
+Now the same inside a 15 × 10 × 5 m ROOM.
+
+17
+00:01:20.000 --> 00:01:25.200
+The walls send the sound back:
+REVERB adds to the direct sound.
+
+18
+00:01:25.400 --> 00:01:29.600
+The same clap leaves a tail
+that takes a while to die away.
+
+19
+00:01:30.400 --> 00:01:35.400
+With pink noise: 95 dB SPL at 1 m.
+
+20
+00:01:35.600 --> 00:01:40.200
+At 2 m, 91. It drops less than outdoors.
+
+21
+00:01:40.400 --> 00:01:45.000
+At 4 m, 89.
+
+22
+00:01:45.200 --> 00:01:50.600
+At 8 m, 88: far from the speaker,
+what you hear is the room.
+
+23
+00:01:51.400 --> 00:01:56.400
+CRITICAL DISTANCE: where the direct
+sound and the room are equally loud.
+
+24
+00:01:56.600 --> 00:02:00.600
+In this room, at 2 m.
+
+25
+00:02:00.800 --> 00:02:04.600
+Closer in, the direct sound
+wins; farther out, the reverb.
+
+26
+00:02:05.400 --> 00:02:09.400
+When the noise stops,
+the room keeps sounding…
+
+27
+00:02:09.600 --> 00:02:14.400
+…and drops 60 dB in 1.2 s:
+the reverberation time (RT60).
+
+28
+00:02:14.600 --> 00:02:19.600
+Outdoors there is no tail: the sound
+goes away and never comes back.
+
+29
+00:02:20.400 --> 00:02:25.400
+The piano in the room: at 1 m, inside
+the critical distance, it is clear.
+
+30
+00:02:25.600 --> 00:02:29.600
+At 8 m it sounds distant and blurry.
+
+31
+00:02:29.800 --> 00:02:34.400
+Raising the GAIN doesn't help: the
+reverb comes up with the signal.
+
+32
+00:02:34.600 --> 00:02:37.800
+That's why mics go close to the source.
+
+33
+00:02:38.400 --> 00:02:42.600
+Outdoors, the air itself
+changes: wind and temperature.
+
+34
+00:02:42.800 --> 00:02:47.600
+The WIND blows harder up
+high than near the ground.
+
+35
+00:02:47.800 --> 00:02:52.600
+Downwind, the sound bends toward
+the ground and carries farther.
+
+36
+00:02:52.800 --> 00:02:56.600
+Upwind, it lifts off and
+leaves a SHADOW ZONE.
+
+37
+00:02:57.400 --> 00:03:01.000
+TEMPERATURE changes the speed of sound.
+
+38
+00:03:01.200 --> 00:03:05.600
+331 m/s at 0 °C, 343 at
+20 °C and 352 at 35 °C.
+
+39
+00:03:05.800 --> 00:03:09.600
+Sound bends toward cooler
+air, where it travels slower.
+
+40
+00:03:09.800 --> 00:03:13.600
+By day, the ground warms the
+air below: the sound lifts off.
+
+41
+00:03:13.800 --> 00:03:18.600
+At night, the air below cools: the
+sound bends down and carries far.
+
+42
+00:03:19.600 --> 00:03:24.400
+Outdoors: −6 dB each time
+the distance doubles.
+
+43
+00:03:24.600 --> 00:03:29.400
+Indoors, beyond the critical
+distance, the reverb takes over.
+
+44
+00:03:29.600 --> 00:03:34.600
+And outdoors, wind and
+temperature bend the sound.
+
+45
+00:03:35.300 --> 00:03:40.800
+DIRECT, REVERB, CRITICAL DISTANCE
+and RT60: sound shaped by the space.
+
+46
+00:03:41.000 --> 00:03:46.600
+Surfaces reflect, absorb
+and diffract sound (C04).

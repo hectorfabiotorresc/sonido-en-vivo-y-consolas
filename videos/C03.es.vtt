@@ -1,0 +1,220 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C03 · En la sala y al aire libre
+
+2
+00:00:07.400 --> 00:00:11.600
+Al aire libre (OUTDOORS), sin
+paredes, solo llega el sonido directo.
+
+3
+00:00:11.700 --> 00:00:15.600
+Un parlante (SPEAKER) y cuatro
+micrófonos (MICS): 1, 2, 4 y 8 m.
+
+4
+00:00:15.700 --> 00:00:20.600
+Con ruido rosa, el micrófono
+a 1 m marca 94 dB SPL.
+
+5
+00:00:21.400 --> 00:00:26.600
+La onda se abre en una esfera: la
+misma energía en cada vez más área.
+
+6
+00:00:28.000 --> 00:00:32.800
+A 2 m, la esfera tiene 4 veces
+más área: 88 dB SPL, 6 dB menos.
+
+7
+00:00:33.000 --> 00:00:37.800
+A 4 m, 16 veces más: 82 dB SPL.
+
+8
+00:00:38.000 --> 00:00:42.000
+A 8 m, 64 veces más: 76 dB SPL.
+
+9
+00:00:42.200 --> 00:00:46.600
+Es la ley del inverso del
+cuadrado (INVERSE SQUARE LAW).
+
+10
+00:00:47.400 --> 00:00:51.400
+En la consola, cada
+micrófono entra a un canal.
+
+11
+00:00:51.600 --> 00:00:56.600
+Cada medidor (METERS) queda 6 dB más
+abajo: el doble de distancia, −6 dB.
+
+12
+00:00:57.400 --> 00:01:01.800
+Ahora, un piano. A 1 m
+suena claro y presente.
+
+13
+00:01:02.000 --> 00:01:06.400
+A 8 m, 18 dB más bajo,
+pero igual de claro.
+
+14
+00:01:06.600 --> 00:01:11.600
+Al aire libre basta con subir la
+ganancia (GAIN): suena como a 1 m.
+
+15
+00:01:12.400 --> 00:01:15.800
+Un aplauso al aire libre: seco.
+
+16
+00:01:16.000 --> 00:01:19.800
+Ahora, lo mismo dentro de una
+sala (ROOM) de 15 × 10 × 5 m.
+
+17
+00:01:20.000 --> 00:01:25.200
+Las paredes devuelven el sonido: al
+directo se suma la reverberación (REVERB).
+
+18
+00:01:25.400 --> 00:01:29.600
+El mismo aplauso deja una
+cola que tarda en apagarse.
+
+19
+00:01:30.400 --> 00:01:35.400
+Con ruido rosa: a 1 m, 95 dB SPL.
+
+20
+00:01:35.600 --> 00:01:40.200
+A 2 m, 91. Baja menos que afuera.
+
+21
+00:01:40.400 --> 00:01:45.000
+A 4 m, 89.
+
+22
+00:01:45.200 --> 00:01:50.600
+A 8 m, 88: lejos del parlante,
+lo que suena es la sala.
+
+23
+00:01:51.400 --> 00:01:56.400
+La distancia crítica (CRITICAL DISTANCE):
+donde directo y sala suenan igual.
+
+24
+00:01:56.600 --> 00:02:00.600
+En esta sala, a 2 m.
+
+25
+00:02:00.800 --> 00:02:04.600
+Más cerca manda el directo;
+más lejos, la reverberación.
+
+26
+00:02:05.400 --> 00:02:09.400
+Al cortar el ruido, la sala sigue sonando…
+
+27
+00:02:09.600 --> 00:02:14.400
+…y cae 60 dB en 1,2 s: es el
+tiempo de reverberación (RT60).
+
+28
+00:02:14.600 --> 00:02:19.600
+Al aire libre no hay cola:
+el sonido se va y no vuelve.
+
+29
+00:02:20.400 --> 00:02:25.400
+El piano en la sala: a 1 m, dentro
+de la distancia crítica, suena claro.
+
+30
+00:02:25.600 --> 00:02:29.600
+A 8 m suena lejano y sin definición.
+
+31
+00:02:29.800 --> 00:02:34.400
+Subir la ganancia no ayuda: la
+reverberación sube con la señal.
+
+32
+00:02:34.600 --> 00:02:37.800
+Por eso los micrófonos
+van cerca de la fuente.
+
+33
+00:02:38.400 --> 00:02:42.600
+Al aire libre, el aire mismo
+cambia: viento y temperatura.
+
+34
+00:02:42.800 --> 00:02:47.600
+El viento sopla más fuerte
+arriba que abajo (WIND).
+
+35
+00:02:47.800 --> 00:02:52.600
+A favor del viento, el sonido se dobla
+hacia el suelo y llega más lejos.
+
+36
+00:02:52.800 --> 00:02:56.600
+En contra, se levanta y deja una
+zona de sombra (SHADOW ZONE).
+
+37
+00:02:57.400 --> 00:03:01.000
+La temperatura (TEMPERATURE)
+cambia la velocidad del sonido.
+
+38
+00:03:01.200 --> 00:03:05.600
+331 m/s a 0 °C, 343 a 20 °C y 352 a 35 °C.
+
+39
+00:03:05.800 --> 00:03:09.600
+El sonido se dobla hacia el aire
+más frío, donde va más lento.
+
+40
+00:03:09.800 --> 00:03:13.600
+De día, el suelo calienta el
+aire de abajo y el sonido sube.
+
+41
+00:03:13.800 --> 00:03:18.600
+De noche, el aire de abajo se
+enfría: el sonido baja y llega lejos.
+
+42
+00:03:19.600 --> 00:03:24.400
+Al aire libre: −6 dB cada vez
+que se duplica la distancia.
+
+43
+00:03:24.600 --> 00:03:29.400
+En una sala, más allá de la distancia
+crítica, manda la reverberación.
+
+44
+00:03:29.600 --> 00:03:34.600
+Y al aire libre, el viento y la
+temperatura doblan el sonido.
+
+45
+00:03:35.300 --> 00:03:40.800
+DIRECT, REVERB, CRITICAL DISTANCE
+y RT60: el sonido según el espacio.
+
+46
+00:03:41.000 --> 00:03:46.600
+Las superficies reflejan, absorben
+y difractan el sonido (C04).

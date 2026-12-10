@@ -1,0 +1,164 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C16 · Buses: auxiliares,
+grupos, DCA, matrices y máster
+
+2
+00:00:07.400 --> 00:00:11.400
+Cada canal se reparte a
+varios destinos por los buses.
+
+3
+00:00:11.600 --> 00:00:16.000
+MAIN va a la PA; los AUX, a
+los monitores y al efecto (FX).
+
+4
+00:00:16.200 --> 00:00:21.800
+Las matrices (MATRIX) alimentan la
+torre de retardo y la grabación (REC).
+
+5
+00:00:23.400 --> 00:00:27.400
+Todos los canales se suman en
+el máster estéreo (MAIN L/R).
+
+6
+00:00:27.600 --> 00:00:31.600
+Su fader mueve toda la
+mezcla de la sala a la vez.
+
+7
+00:00:31.800 --> 00:00:35.800
+Es lo que oye el público por la PA.
+
+8
+00:00:36.400 --> 00:00:40.400
+El AUX 1 arma la mezcla del wedge
+del pianista; se escucha con AFL.
+
+9
+00:00:40.600 --> 00:00:44.600
+En la sala bajamos el piano con su FADER…
+
+10
+00:00:44.800 --> 00:00:48.800
+…y en el wedge no cambia nada.
+
+11
+00:00:49.000 --> 00:00:52.800
+El envío es PRE: sale antes del fader.
+
+12
+00:00:53.400 --> 00:00:57.400
+Si el envío fuera POST,
+saldría después del fader.
+
+13
+00:00:57.600 --> 00:01:01.600
+Ahora, al bajar el fader, el
+piano se va también del wedge.
+
+14
+00:01:01.800 --> 00:01:06.800
+Por eso los monitores van en PRE:
+el músico no depende de la sala.
+
+15
+00:01:08.400 --> 00:01:12.400
+El envío al efecto (FX) sí va en POST.
+
+16
+00:01:12.600 --> 00:01:16.600
+Al bajar el fader, se van juntos
+el piano y su reverberación.
+
+17
+00:01:16.800 --> 00:01:21.800
+Si fuera PRE, la reverberación
+quedaría sonando sola.
+
+18
+00:01:23.400 --> 00:01:27.400
+El grupo (GROUP) suma
+audio: aquí, la batería.
+
+19
+00:01:27.600 --> 00:01:31.600
+Al bajarlo, la batería se va… pero
+su reverberación (REVERB) queda.
+
+20
+00:01:31.800 --> 00:01:35.800
+Los envíos al efecto salen de
+cada canal, antes del grupo.
+
+21
+00:01:36.000 --> 00:01:39.800
+El grupo sirve para procesar
+la suma, no para apagarla.
+
+22
+00:01:40.400 --> 00:01:44.400
+El DCA no suma audio: mueve a
+distancia los faders de sus canales.
+
+23
+00:01:44.600 --> 00:01:48.600
+Al bajarlo, se van la
+batería y su reverberación.
+
+24
+00:01:48.800 --> 00:01:52.800
+Los envíos POST siguen a los
+faders, y el DCA los mueve.
+
+25
+00:01:53.000 --> 00:01:56.800
+Para subir y bajar
+secciones enteras, el DCA.
+
+26
+00:01:57.400 --> 00:02:01.400
+Al fondo del público, la PA
+llega tarde: está a 40 m.
+
+27
+00:02:01.600 --> 00:02:05.600
+Una torre a 10 m, desde una
+MATRIX, llega antes: eco (ECHO).
+
+28
+00:02:05.800 --> 00:02:09.800
+La salida de la matriz tiene
+retardo (DELAY): 97,5 ms.
+
+29
+00:02:10.000 --> 00:02:14.400
+Así la torre llega justo después
+de la PA: suena una sola fuente.
+
+30
+00:02:17.400 --> 00:02:21.600
+Monitores en PRE; efectos en POST.
+
+31
+00:02:21.800 --> 00:02:26.400
+El GROUP suma y procesa; el
+DCA mueve faders sin sumar.
+
+32
+00:02:26.600 --> 00:02:30.800
+Y las matrices reparten las mezclas
+a cada zona, con su retardo.
+
+33
+00:02:31.300 --> 00:02:36.200
+Cada bus, un destino: la sala,
+el músico, el efecto, la torre.
+
+34
+00:02:36.400 --> 00:02:41.600
+Sigue: solo, PFL/AFL y medidores (C17).

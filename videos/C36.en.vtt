@@ -1,0 +1,115 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C36 · Splits
+
+2
+00:00:07.400 --> 00:00:12.600
+To feed two consoles from one
+mic, the signal is split (SPLIT).
+
+3
+00:00:12.800 --> 00:00:17.600
+A passive split has a DIRECT
+output to front of house…
+
+4
+00:00:18.000 --> 00:00:23.600
+…and another through a
+transformer (ISO) to monitors.
+
+5
+00:00:23.800 --> 00:00:29.600
+Both consoles get the same piano.
+
+6
+00:00:30.400 --> 00:00:35.600
+The mic sees both consoles'
+inputs in parallel (LOAD).
+
+7
+00:00:35.800 --> 00:00:42.400
+With a 150 Ω mic and 1 kΩ per input, the
+second console drops the piano 1.1 dB.
+
+8
+00:00:42.600 --> 00:00:48.600
+With three consoles, 2.0
+dB: every output adds load.
+
+9
+00:00:49.400 --> 00:00:55.400
+Front of house sends the
++48 V down the DIRECT side.
+
+10
+00:00:55.600 --> 00:01:02.600
+The transformer blocks DC: the monitor
+desk's +48 V never reaches the mic.
+
+11
+00:01:03.400 --> 00:01:08.800
+With the consoles on different outlets,
+the cable shield closes a ground loop…
+
+12
+00:01:09.000 --> 00:01:13.600
+…and monitors hears a HUM.
+
+13
+00:01:14.000 --> 00:01:19.600
+The GROUND LIFT on the isolated side
+opens the shield: the loop is broken.
+
+14
+00:01:19.800 --> 00:01:25.600
+The signal stays, without the hum.
+
+15
+00:01:26.400 --> 00:01:31.000
+A shorted monitor cable (SHORT)…
+
+16
+00:01:31.200 --> 00:01:36.600
+…with a passive split, the piano
+drops out at front of house too.
+
+17
+00:01:37.000 --> 00:01:42.600
+An ACTIVE split has one
+amplifier per output…
+
+18
+00:01:42.800 --> 00:01:50.600
+…the short stays on the monitor side
+and front of house never notices.
+
+19
+00:01:51.400 --> 00:01:57.000
+With a digital stage box (C31), splitting
+is copying numbers: no load, no loop.
+
+20
+00:01:57.200 --> 00:02:02.800
+But there's a single
+preamp for both consoles.
+
+21
+00:02:03.400 --> 00:02:08.800
+Passive: direct and transformer,
+with load and GROUND LIFT.
+
+22
+00:02:09.000 --> 00:02:14.800
+Active: one amplifier per
+output, each console on its own.
+
+23
+00:02:15.300 --> 00:02:20.200
+One mic for two consoles: each must
+be able to fail without the other.
+
+24
+00:02:20.400 --> 00:02:25.600
+Next: Digital Audio Networks (C37).

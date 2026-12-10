@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C24 · Ecualizador gráfico
+
+2
+00:00:07.400 --> 00:00:11.400
+Un ecualizador gráfico (GEQ)
+tiene 31 bandas fijas (31 BANDS).
+
+3
+00:00:11.600 --> 00:00:15.800
+Una cada tercio de
+octava, de 20 Hz a 20 kHz.
+
+4
+00:00:16.000 --> 00:00:21.800
+Cada fader corta o realza solo
+su banda: aquí, 1 kHz en −12 dB.
+
+5
+00:00:22.000 --> 00:00:30.600
+La curva queda dibujada en los mismos
+faders: por eso se llama gráfico.
+
+6
+00:00:31.400 --> 00:00:35.600
+Las bandas se superponen (OVERLAP):
+cada una toca a sus vecinas.
+
+7
+00:00:35.800 --> 00:00:42.800
+Tres vecinas en −6 dB hacen un valle
+de −8,6 dB, casi tres veces más ancho.
+
+8
+00:00:43.000 --> 00:00:48.600
+Por eso se mueven de a
+poco, mirando la curva.
+
+9
+00:00:49.400 --> 00:00:53.400
+El GEQ va en una salida (OUTPUT):
+el AUX 1, el monitor (WEDGE).
+
+10
+00:00:53.600 --> 00:00:59.200
+Con ruido rosa se ven sus resonancias:
+250 Hz, 630 Hz, 2,5 kHz y 4 kHz.
+
+11
+00:00:59.400 --> 00:01:04.800
+El GEQ las corta y el wedge queda parejo.
+
+12
+00:01:05.200 --> 00:01:10.800
+Con la banda: así suena
+el wedge sin corregir…
+
+13
+00:01:11.000 --> 00:01:18.600
+…y corregido: vale para todo
+lo que sale por ese parlante.
+
+14
+00:01:19.400 --> 00:01:26.400
+Si el problema es de un canal
+(CHANNEL): el piano resuena en 700 Hz…
+
+15
+00:01:26.600 --> 00:01:32.400
+…el GEQ no tiene banda en 700: con 630 y
+800 queda un pico y se abren dos huecos.
+
+16
+00:01:32.600 --> 00:01:38.600
+El EQ paramétrico del canal (PEQ) va justo
+a 700 Hz, con el ancho que hace falta.
+
+17
+00:01:38.800 --> 00:01:44.600
+En el canal, el paramétrico; en las
+salidas, wedge o PA, el gráfico.
+
+18
+00:01:45.400 --> 00:01:49.400
+31 bandas fijas, que se superponen.
+
+19
+00:01:49.600 --> 00:01:53.400
+En las salidas corrige
+el parlante y la sala.
+
+20
+00:01:53.600 --> 00:01:56.800
+Y lo de un solo canal, con su paramétrico.
+
+21
+00:01:57.300 --> 00:02:02.200
+Cada ecualizador tiene su lugar.
+
+22
+00:02:02.400 --> 00:02:07.600
+Sigue: el compresor (C25).

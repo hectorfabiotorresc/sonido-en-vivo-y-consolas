@@ -1,0 +1,214 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C04 · Acústica: reflejar,
+absorber, difractar, interferir
+
+2
+00:00:07.400 --> 00:00:11.600
+Un parlante (SPEAKER), un micrófono
+(MIC A) y una pared (WALL).
+
+3
+00:00:11.800 --> 00:00:16.400
+La pared devuelve el sonido como un
+espejo: la reflexión (REFLECTION).
+
+4
+00:00:16.600 --> 00:00:22.600
+Sale con el mismo ángulo con
+que llega. Aquí, a cámara lenta.
+
+5
+00:00:23.400 --> 00:00:27.800
+A velocidad real, la reflexión
+llega 8 ms después del directo.
+
+6
+00:00:28.000 --> 00:00:32.400
+Antes de 50 ms, el oído suma los
+dos: un solo golpe, más lleno.
+
+7
+00:00:32.600 --> 00:00:36.600
+Llega 4,5 dB más baja:
+recorrió más camino.
+
+8
+00:00:37.400 --> 00:00:41.600
+Ahora la pared está a 20 m del parlante.
+
+9
+00:00:41.800 --> 00:00:46.800
+La reflexión llega 94
+ms después del directo.
+
+10
+00:00:47.000 --> 00:00:52.600
+Pasados 50 ms, el oído la
+separa: es un eco (ECHO).
+
+11
+00:00:53.400 --> 00:00:57.800
+Un panel absorbente (ABSORBER)
+donde pega la reflexión.
+
+12
+00:00:58.000 --> 00:01:02.800
+Se queda con el 90 % de la
+energía: la reflexión baja 10 dB.
+
+13
+00:01:03.000 --> 00:01:08.600
+El eco casi desaparece: es
+la absorción (ABSORPTION).
+
+14
+00:01:09.400 --> 00:01:13.600
+En una sala (ROOM), seis
+superficies reflejan a la vez.
+
+15
+00:01:13.800 --> 00:01:18.600
+Cada reflexión vuelve a
+reflejarse: miles de caminos.
+
+16
+00:01:18.800 --> 00:01:24.600
+Se funden en una cola: la
+reverberación (REVERB). RT60 = 1,3 s.
+
+17
+00:01:25.400 --> 00:01:29.800
+Paneles absorbentes (PANELS)
+en el fondo y en los costados.
+
+18
+00:01:30.000 --> 00:01:34.800
+La cola se acorta: RT60 = 0,8 s.
+
+19
+00:01:35.000 --> 00:01:40.600
+Sabine: RT60 = 0,161·V/A; más
+absorción A, menos reverberación.
+
+20
+00:01:41.400 --> 00:01:45.800
+Sin la sala. Una columna (COLUMN)
+de 80 cm delante del micrófono B.
+
+21
+00:01:46.000 --> 00:01:50.800
+Un tono de 125 Hz: su onda
+mide 2,7 m, más que la columna.
+
+22
+00:01:51.000 --> 00:01:56.600
+La rodea: detrás, el MIC B marca
+solo 1,8 dB menos que el A.
+
+23
+00:01:57.400 --> 00:02:01.800
+Ahora 1 kHz: la onda mide
+34 cm, menos que la columna.
+
+24
+00:02:02.000 --> 00:02:06.800
+Detrás queda una sombra (SHADOW):
+el micrófono B baja 11 dB.
+
+25
+00:02:07.000 --> 00:02:11.600
+El grave rodea el obstáculo y el
+agudo no: la difracción (DIFFRACTION).
+
+26
+00:02:12.400 --> 00:02:16.800
+Con un piano: el micrófono
+A suena completo.
+
+27
+00:02:17.000 --> 00:02:21.600
+Detrás de la columna, el B pierde
+el brillo: le faltan los agudos.
+
+28
+00:02:21.800 --> 00:02:25.600
+Por eso un parlante tapado
+por una columna suena opaco.
+
+29
+00:02:26.400 --> 00:02:30.400
+Dos parlantes (SPEAKER 2) con la
+misma señal, a 4 m uno del otro.
+
+30
+00:02:30.600 --> 00:02:33.800
+Un tono de 500 Hz, primero
+en un solo parlante.
+
+31
+00:02:34.000 --> 00:02:37.800
+Con los dos, en el centro
+(MIC C) llegan juntas: +6 dB.
+
+32
+00:02:38.000 --> 00:02:41.600
+Cresta con cresta: interferencia
+constructiva (INTERFERENCE).
+
+33
+00:02:42.400 --> 00:02:46.800
+54 cm al costado (MIC D), con
+un solo parlante, suena igual.
+
+34
+00:02:47.000 --> 00:02:51.800
+Con los dos, una onda llega
+media longitud tarde: −26 dB.
+
+35
+00:02:52.000 --> 00:02:56.600
+Cresta con valle: se cancelan.
+En el piso se ven las zonas.
+
+36
+00:02:57.400 --> 00:03:01.800
+Con ruido rosa, en el micrófono
+D se anulan 500, 1500, 2500 Hz…
+
+37
+00:03:02.000 --> 00:03:06.800
+Suena hueco: un filtro de peine
+(COMB FILTER), como en C02.
+
+38
+00:03:07.000 --> 00:03:12.600
+En el centro, en cambio, todas las
+frecuencias suman y suena completo.
+
+39
+00:03:13.600 --> 00:03:18.000
+Las superficies reflejan el sonido;
+pasados 50 ms, se oye un eco.
+
+40
+00:03:18.200 --> 00:03:22.800
+Los absorbentes apagan las reflexiones
+y acortan la reverberación.
+
+41
+00:03:23.000 --> 00:03:27.600
+El grave rodea los obstáculos;
+dos fuentes iguales interfieren.
+
+42
+00:03:28.300 --> 00:03:33.800
+REFLECTION, ABSORPTION, DIFFRACTION
+e INTERFERENCE: la acústica del show.
+
+43
+00:03:34.000 --> 00:03:39.600
+Sigue: el sistema de sonido
+en vivo completo (C05).

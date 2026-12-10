@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C01 · ¿Qué es el sonido?
+
+2
+00:00:07.600 --> 00:00:10.400
+Todo sonido empieza en
+una fuente (SOURCE).
+
+3
+00:00:10.600 --> 00:00:14.600
+Aquí, el golpe de un bombo (KICK).
+
+4
+00:00:14.800 --> 00:00:17.800
+El parche empuja el aire:
+lo comprime y lo estira.
+
+5
+00:00:18.400 --> 00:00:22.400
+Esa onda de presión
+viaja por el aire (AIR).
+
+6
+00:00:22.600 --> 00:00:27.000
+No se mueve el aire: avanza
+la presión, a 343 m/s.
+
+7
+00:00:27.200 --> 00:00:30.600
+Aquí va mil veces más
+lenta, para poder verla.
+
+8
+00:00:31.600 --> 00:00:36.000
+Al llegar al micrófono (MIC),
+mueve su diafragma y suena.
+
+9
+00:00:39.600 --> 00:00:43.600
+El micrófono convierte
+la presión en voltaje.
+
+10
+00:00:43.800 --> 00:00:48.400
+El cable XLR lo lleva a la
+entrada 1 (INPUT 1) de la consola.
+
+11
+00:00:48.600 --> 00:00:52.600
+Cada golpe llega como una señal eléctrica.
+
+12
+00:00:53.600 --> 00:00:57.800
+En la superficie, esa
+entrada es el canal 1 (CH 1).
+
+13
+00:00:58.000 --> 00:01:03.000
+Su medidor muestra el
+nivel de la señal en dBFS.
+
+14
+00:01:03.200 --> 00:01:08.400
+0 dBFS es el máximo: más
+arriba, la señal se recorta.
+
+15
+00:01:09.600 --> 00:01:13.400
+Un parlante (SPEAKER)
+toca ahora un tono puro.
+
+16
+00:01:13.600 --> 00:01:17.400
+La frecuencia (FREQUENCY):
+cuántas ondas por segundo.
+
+17
+00:01:17.600 --> 00:01:21.400
+Se mide en hercios (Hz). 100
+Hz: grave, ondas de 3,43 m.
+
+18
+00:01:22.000 --> 00:01:25.600
+1000 Hz (1 kHz): más
+agudo, ondas de 34 cm.
+
+19
+00:01:25.800 --> 00:01:29.600
+A más frecuencia, ondas
+más cortas: λ = 343 / f.
+
+20
+00:01:30.600 --> 00:01:34.000
+10 000 Hz (10 kHz): muy
+agudo, ondas de 3,4 cm.
+
+21
+00:01:34.200 --> 00:01:38.000
+Todas viajan a la misma velocidad;
+cambia solo la distancia.
+
+22
+00:01:38.200 --> 00:01:44.400
+Un barrido de 20 Hz a 20 kHz:
+lo que puede oír el ser humano.
+
+23
+00:01:47.400 --> 00:01:50.400
+La amplitud (AMPLITUDE):
+cuánto cambia la presión.
+
+24
+00:01:50.600 --> 00:01:54.400
+En el aire se mide en dB
+SPL: 94 dB SPL = 1 Pa.
+
+25
+00:01:54.600 --> 00:01:57.800
+En la consola, el mismo
+tono marca −18 dBFS.
+
+26
+00:01:58.000 --> 00:02:03.800
++6 dB: el doble de presión,
+y el medidor sube 6 dB.
+
+27
+00:02:04.000 --> 00:02:09.800
+−6 dB: la mitad. 88 dB
+SPL marcan −24 dBFS.
+
+28
+00:02:10.000 --> 00:02:16.400
+dB SPL en el aire, dBFS en la
+consola: suben y bajan juntos.
+
+29
+00:02:17.400 --> 00:02:20.800
+El timbre (TIMBRE) distingue
+sonidos de la misma nota.
+
+30
+00:02:21.000 --> 00:02:26.800
+Un tono puro de 220 Hz: el
+RTA muestra una sola barra.
+
+31
+00:02:27.000 --> 00:02:32.800
+Con armónicos impares (×3, ×5…):
+660 Hz, 1100 Hz… Suena hueco.
+
+32
+00:02:33.000 --> 00:02:38.800
+Con todos los armónicos: 440 Hz,
+660 Hz, 880 Hz… Suena brillante.
+
+33
+00:02:39.400 --> 00:02:45.400
+Un piano en la misma nota, La3:
+sus armónicos tienen otro dibujo.
+
+34
+00:02:45.600 --> 00:02:52.400
+Misma frecuencia, distinto
+timbre: lo deciden los armónicos.
+
+35
+00:02:53.600 --> 00:02:58.400
+La fuente mueve el aire,
+la onda llega al micrófono…
+
+36
+00:02:58.600 --> 00:03:03.000
+…y el cable lleva la señal
+al canal de la consola.
+
+37
+00:03:03.200 --> 00:03:08.600
+Frecuencia en Hz, amplitud
+en dB y timbre en armónicos.
+
+38
+00:03:09.300 --> 00:03:14.800
+SOURCE, AIR, MIC, XLR y CH 1: el
+camino del sonido hasta la consola.
+
+39
+00:03:15.000 --> 00:03:20.600
+Cuando dos ondas se juntan, se
+suman o se restan: es la fase (C02).

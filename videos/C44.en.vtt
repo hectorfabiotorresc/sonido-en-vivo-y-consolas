@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C44 · Gain Before Feedback
+
+2
+00:00:07.400 --> 00:00:12.000
+GAIN BEFORE FEEDBACK: how far you
+can turn it up before it rings.
+
+3
+00:00:12.200 --> 00:00:15.600
+With the wedge at 1.2 m, a +3
+dB send already feeds back.
+
+4
+00:00:15.800 --> 00:00:22.600
+Three changes buy more
+MARGIN at the same send.
+
+5
+00:00:23.400 --> 00:00:28.800
+The wedge at twice the DISTANCE:
+it reaches the mic 6 dB lower.
+
+6
+00:00:29.000 --> 00:00:34.800
+It's the inverse square law:
+every doubling of distance, −6 dB.
+
+7
+00:00:35.000 --> 00:00:40.600
+With a +3 dB send it no longer feeds
+back: the loop sits at −3.9 dB.
+
+8
+00:00:41.400 --> 00:00:46.800
+A cardioid mic barely picks up
+what arrives from behind (PATTERN).
+
+9
+00:00:47.000 --> 00:00:52.800
+With the wedge in its blind
+spot, another 6 dB less loop.
+
+10
+00:00:53.000 --> 00:00:58.600
+On a supercardioid, the blind
+spot is at about 125 degrees.
+
+11
+00:00:59.400 --> 00:01:04.800
+The mic CLOSER to the source: at half
+the distance, it arrives 6 dB louder.
+
+12
+00:01:05.000 --> 00:01:10.800
+You use 6 dB less gain and
+the piano sounds the same.
+
+13
+00:01:11.000 --> 00:01:16.600
+The loop drops another 6 dB:
+−15.9 dB at the same send.
+
+14
+00:01:17.400 --> 00:01:23.800
+From +2.1 to −15.9 dB at the same
+send: 18 dB more before feedback.
+
+15
+00:01:24.000 --> 00:01:30.600
+Distance, pattern and closeness
+are worth more than any equalizer.
+
+16
+00:01:31.400 --> 00:01:36.800
+Wedge farther, in the blind spot,
+and the mic close to the source.
+
+17
+00:01:37.000 --> 00:01:42.800
+More GAIN BEFORE FEEDBACK,
+without touching the EQ.
+
+18
+00:01:43.300 --> 00:01:48.200
+Placement first; equalization comes after.
+
+19
+00:01:48.400 --> 00:01:53.600
+Next: Difficult Rooms (C45).

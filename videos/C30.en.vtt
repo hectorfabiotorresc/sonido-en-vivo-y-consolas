@@ -1,0 +1,164 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C30 · Monitor Mix vs. Main Mix
+
+2
+00:00:07.400 --> 00:00:12.600
+From the same inputs, the console
+builds several mixes at once.
+
+3
+00:00:12.800 --> 00:00:19.600
+The MAIN MIX leaves through the
+master to the PA: it's the audience's.
+
+4
+00:00:20.400 --> 00:00:25.400
+The MONITOR MIX leaves through
+an aux: AUX 1 feeds the wedge.
+
+5
+00:00:25.600 --> 00:00:30.600
+It carries what the pianist asks for:
+piano, bass, kick and a little snare…
+
+6
+00:00:30.800 --> 00:00:35.800
+…no guitar or keys: another
+mix, for other ears.
+
+7
+00:00:36.400 --> 00:00:41.600
+Monitor sends leave before the
+fader: PRE FADER, as in C16.
+
+8
+00:00:41.800 --> 00:00:47.600
+Front of house pulls the piano down
+12 dB: the wedge stays the same.
+
+9
+00:00:47.800 --> 00:00:53.600
+Each engineer moves their own
+mix without touching the other.
+
+10
+00:00:54.400 --> 00:00:59.400
+Where in the channel does the send
+leave? There are two before the fader.
+
+11
+00:00:59.600 --> 00:01:04.800
+PRE 1 leaves after the HPF and
+gate, before the EQ and compressor.
+
+12
+00:01:05.000 --> 00:01:10.000
+Front of house cuts the
+piano's lows with the EQ…
+
+13
+00:01:10.200 --> 00:01:15.600
+…and with PRE 1 the wedge doesn't change:
+the pianist still hears the full piano.
+
+14
+00:01:16.400 --> 00:01:21.600
+PRE 2 leaves after all the processing:
+EQ and compressor, before the fader.
+
+15
+00:01:21.800 --> 00:01:27.200
+With PRE 2, the low cut made for
+the room reaches the wedge too…
+
+16
+00:01:27.400 --> 00:01:32.200
+…and the pianist loses
+the body of the piano.
+
+17
+00:01:32.400 --> 00:01:37.600
+The StudioLive ships its
+aux mixes set to PRE 1.
+
+18
+00:01:38.400 --> 00:01:43.600
+Front of house compresses the piano:
+4:1 with +8 dB of makeup gain.
+
+19
+00:01:43.800 --> 00:01:48.800
+With PRE 2, the compressor
+is in the wedge's path too…
+
+20
+00:01:49.000 --> 00:01:54.400
+…in every pause it lets go and the
+loop rises above 0 dB: FEEDBACK.
+
+21
+00:01:54.600 --> 00:01:59.600
+The wedge feeds back into the
+mic and howls near 2.5 kHz.
+
+22
+00:02:00.400 --> 00:02:05.600
+The fix: the wedge on PRE
+1, before the compressor.
+
+23
+00:02:05.800 --> 00:02:10.800
+The loop stays 7 dB below 0
+and the pauses stay clean.
+
+24
+00:02:11.000 --> 00:02:15.800
+That's why PRE 2 is
+avoided for floor wedges.
+
+25
+00:02:16.400 --> 00:02:21.600
+The IN-EAR mix travels
+by radio: here, AUX 2.
+
+26
+00:02:21.800 --> 00:02:28.800
+No speaker points at the mic: there's
+no loop, so PRE 2 can't feed back.
+
+27
+00:02:29.600 --> 00:02:35.400
+With PRE 1, the piano arrives
+uncompressed: its peaks jump in the ear…
+
+28
+00:02:36.000 --> 00:02:41.800
+…with PRE 2, compressed and even:
+the manual recommends it for in-ears.
+
+29
+00:02:42.400 --> 00:02:46.400
+Monitors before the fader:
+each musician, their own mix.
+
+30
+00:02:46.600 --> 00:02:50.400
+Wedges on PRE 1: the
+compressor out of the loop.
+
+31
+00:02:50.600 --> 00:02:53.800
+In-ears on PRE 2:
+compressed, with no loop.
+
+32
+00:02:54.300 --> 00:02:59.200
+The monitor mix is a mix of
+its own, with its own rules.
+
+33
+00:02:59.400 --> 00:03:04.600
+Next: The Monitor Engineer (C31).

@@ -1,0 +1,140 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C43 · Ring-out de los monitores
+
+2
+00:00:07.400 --> 00:00:12.600
+El micrófono (MIC) capta también
+el monitor de piso (WEDGE).
+
+3
+00:00:12.800 --> 00:00:19.000
+Micrófono → consola → wedge
+→ micrófono: un lazo (LOOP).
+
+4
+00:00:19.200 --> 00:00:26.000
+Si el lazo devuelve más
+de lo que entra, acopla.
+
+5
+00:00:27.400 --> 00:00:32.000
+Ring-out: antes del concierto,
+con el escenario armado.
+
+6
+00:00:32.200 --> 00:00:36.800
+El RTA muestra qué frecuencia acopla…
+
+7
+00:00:37.000 --> 00:00:41.200
+…y el gráfico (GEQ) del monitor la baja.
+
+8
+00:00:42.400 --> 00:00:46.400
+Se sube de a poco el envío
+al monitor (AUX 1 SEND)…
+
+9
+00:00:46.600 --> 00:00:50.300
+…hasta que acopla. El
+RTA lo marca: 2,5 kHz.
+
+10
+00:00:50.500 --> 00:00:56.600
+Se baja 3 dB la banda de 2,5 kHz
+del gráfico: el acople se va.
+
+11
+00:00:56.800 --> 00:01:05.000
+Antes del ring-out acoplaba
+con menos de +1 dB.
+
+12
+00:01:06.400 --> 00:01:11.800
+Con +4 dB aparece otra frecuencia: 630 Hz.
+
+13
+00:01:12.000 --> 00:01:14.600
+630 Hz, 3 dB abajo…
+
+14
+00:01:14.800 --> 00:01:16.800
+…y vuelve 2,5 kHz.
+
+15
+00:01:17.000 --> 00:01:22.600
+La misma banda, otros
+3 dB: queda en −6 dB.
+
+16
+00:01:22.800 --> 00:01:29.000
+Siempre de a 3 dB: lo justo para que pare.
+
+17
+00:01:30.400 --> 00:01:34.800
+Con +5,5 dB: 4 kHz.
+
+18
+00:01:35.000 --> 00:01:42.400
+4 kHz, 3 dB abajo.
+
+19
+00:01:42.600 --> 00:01:48.800
+Con +5,5 dB ya no acopla:
+es el último acople.
+
+20
+00:01:50.400 --> 00:01:54.800
+Al final se devuelve el envío 3
+dB: margen de seguridad (MARGIN).
+
+21
+00:01:55.000 --> 00:02:01.400
+Queda en +2,5 dB, 3 dB
+bajo el último acople.
+
+22
+00:02:01.600 --> 00:02:08.800
+Unos 5 dB más de monitor antes del
+acople, con tres bandas del gráfico.
+
+23
+00:02:10.400 --> 00:02:15.800
+En el concierto, un supresor de
+acople (FBS) vigila el monitor.
+
+24
+00:02:16.000 --> 00:02:19.400
+Si alguien sube el monitor
+de más, aparecen tonos…
+
+25
+00:02:19.600 --> 00:02:24.800
+…el FBS los detecta y pone un
+filtro muy angosto en cada uno.
+
+26
+00:02:25.000 --> 00:02:30.200
+1/10 de octava: más angosto que
+una banda del gráfico (1/3).
+
+27
+00:02:30.400 --> 00:02:35.800
+Con +8 dB ya no acopla.
+
+28
+00:02:36.000 --> 00:02:40.800
+Es una red de seguridad:
+el ring-out se hace igual.
+
+29
+00:02:42.300 --> 00:02:48.000
+Ring-out: subir, encontrar, bajar
+3 dB, repetir y dejar margen.
+
+30
+00:02:48.500 --> 00:02:53.000
+Siguiente: C44 · Ganancia antes del acople

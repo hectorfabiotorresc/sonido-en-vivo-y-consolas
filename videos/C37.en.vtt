@@ -1,0 +1,116 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C37 · Digital Audio Networks
+
+2
+00:00:07.400 --> 00:00:13.000
+An audio network carries SAMPLES:
+48,000 a second, 24 bits each.
+
+3
+00:00:13.200 --> 00:00:18.600
+That's 1.152 Mbit/s per channel;
+64 channels, 73.7 Mbit/s.
+
+4
+00:00:18.800 --> 00:00:24.600
+They travel in PACKETS,
+over network cable or fiber.
+
+5
+00:00:25.400 --> 00:00:31.000
+AES50 and MADI link two devices
+directly, point to point.
+
+6
+00:00:31.200 --> 00:00:38.400
+AES50: 48 channels each way
+over Cat5e, up to 100 m.
+
+7
+00:00:38.600 --> 00:00:44.600
+MADI: 64 channels over coax
+(100 m) or fiber (2 km).
+
+8
+00:00:45.400 --> 00:00:52.600
+Dante and AVB go through switches:
+any device can receive any channel.
+
+9
+00:00:52.800 --> 00:01:00.600
+The console, the stage box, the laptop
+and the player share one network.
+
+10
+00:01:01.400 --> 00:01:07.200
+Every device must sample
+on the same CLOCK.
+
+11
+00:01:07.400 --> 00:01:14.400
+On its own clock, 0.1% fast, the
+buffer overflows: one jump a second.
+
+12
+00:01:14.800 --> 00:01:20.200
+Dante elects a leader with PTP
+(IEEE 1588) and the rest follow it…
+
+13
+00:01:20.400 --> 00:01:25.600
+…and the jumps are gone.
+
+14
+00:01:26.400 --> 00:01:31.600
+The receiver holds packets in a
+buffer: that wait is the LATENCY.
+
+15
+00:01:31.800 --> 00:01:38.000
+In Dante it goes from 0.25 to 5 ms (1
+ms by default); more hops need more.
+
+16
+00:01:38.200 --> 00:01:43.600
+AES50 runs at about 0.06
+ms; AVB, at about 2 ms.
+
+17
+00:01:44.400 --> 00:01:49.000
+With no backup, if the cable is CUT…
+
+18
+00:01:49.200 --> 00:01:54.600
+…every channel is lost until it's back.
+
+19
+00:01:55.000 --> 00:02:01.600
+With REDUNDANCY, the audio travels
+over two separate networks at once…
+
+20
+00:02:01.800 --> 00:02:09.600
+…and if one is cut, the other
+carries on: nothing is heard.
+
+21
+00:02:10.400 --> 00:02:15.800
+Samples in packets, one clock
+for all and a buffer you choose.
+
+22
+00:02:16.000 --> 00:02:21.800
+And a second network, in
+case the first one is cut.
+
+23
+00:02:22.300 --> 00:02:27.200
+A well-synced network is never heard:
+you only hear it when it fails.
+
+24
+00:02:27.400 --> 00:02:32.600
+Next: Analog + Digital Together (C38).

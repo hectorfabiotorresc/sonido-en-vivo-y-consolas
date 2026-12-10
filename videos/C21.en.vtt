@@ -1,0 +1,102 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C21 · Setting Up for the Event
+
+2
+00:00:07.400 --> 00:00:11.400
+The same console is set up
+differently for each event.
+
+3
+00:00:11.600 --> 00:00:15.600
+Each setup is saved in a SHOW FILE.
+
+4
+00:00:15.800 --> 00:00:19.800
+Let's see three: a
+conference, a band and a play.
+
+5
+00:00:20.400 --> 00:00:24.400
+A CONFERENCE: a few lavalier
+mics and the podium.
+
+6
+00:00:24.600 --> 00:00:28.600
+The mics are far from the mouth
+and close to the speakers.
+
+7
+00:00:28.800 --> 00:00:32.400
+If the podium monitor
+goes up, it feeds back.
+
+8
+00:00:32.600 --> 00:00:36.600
+The feedback suppressor (FBS)
+catches it with narrow filters.
+
+9
+00:00:36.800 --> 00:00:41.800
+At a conference, headroom
+before feedback rules.
+
+10
+00:00:42.400 --> 00:00:46.400
+A BAND: many channels, each
+with a name and a color.
+
+11
+00:00:46.600 --> 00:00:50.600
+DCA groups, monitor mixes and effects.
+
+12
+00:00:50.800 --> 00:00:57.600
+All ready before the band walks on stage.
+
+13
+00:00:58.400 --> 00:01:02.400
+A play (THEATER): one mic per actor.
+
+14
+00:01:02.600 --> 00:01:06.600
+Each scene is a CUE: the
+play's music (PLAY) runs…
+
+15
+00:01:06.800 --> 00:01:11.800
+…in cue 2 only the actors
+on stage stay open.
+
+16
+00:01:12.000 --> 00:01:16.000
+The rest go to MUTE, so no noise leaks in.
+
+17
+00:01:16.200 --> 00:01:19.800
+One button (GO) and the next cue.
+
+18
+00:01:20.400 --> 00:01:24.400
+Conference: few channels
+and watch for feedback.
+
+19
+00:01:24.600 --> 00:01:28.400
+Band: many channels, organized.
+Theater: one cue per scene.
+
+20
+00:01:28.600 --> 00:01:31.800
+Every event has its own show file.
+
+21
+00:01:32.300 --> 00:01:37.200
+The console is the
+same; the setup changes.
+
+22
+00:01:37.400 --> 00:01:42.600
+Next: Balance & Panorama (C22).

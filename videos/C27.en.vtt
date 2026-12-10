@@ -1,0 +1,107 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C27 · Advanced Dynamics
+
+2
+00:00:07.400 --> 00:00:12.600
+A DE-ESSER is a compressor
+that only listens to the highs.
+
+3
+00:00:12.800 --> 00:00:18.600
+On a voice it tames the S's; here,
+the hi-hat's sizzle, in the same band.
+
+4
+00:00:18.800 --> 00:00:24.800
+It only lowers the high band, and
+only when it's too much: up to 14 dB.
+
+5
+00:00:25.000 --> 00:00:32.600
+Without it and with it: the rest
+of the sound doesn't change.
+
+6
+00:00:33.400 --> 00:00:38.800
+A MULTIBAND compressor splits the
+mix into lows, mids and highs.
+
+7
+00:00:39.000 --> 00:00:45.000
+Each band has its own compressor;
+uncompressed, the three sum flat.
+
+8
+00:00:45.200 --> 00:00:52.000
+Here only the lows work, below 120
+Hz: kick and bass drop up to 6 dB…
+
+9
+00:00:52.200 --> 00:01:00.600
+…while the piano and
+cymbals stay the same.
+
+10
+00:01:01.400 --> 00:01:06.600
+A DYNAMIC EQ is a bell
+that moves with the level.
+
+11
+00:01:06.800 --> 00:01:12.600
+At 630 Hz the piano gets
+heavy when it plays loud…
+
+12
+00:01:12.800 --> 00:01:19.600
+…the bell cuts up to 9 dB only then;
+in the soft parts it barely moves.
+
+13
+00:01:19.800 --> 00:01:26.600
+A static EQ would cut all
+the time, even what was fine.
+
+14
+00:01:27.400 --> 00:01:32.600
+A LIMITER on the main is the
+ceiling: nothing goes over −1 dBFS.
+
+15
+00:01:32.800 --> 00:01:38.600
+With 20 dB more input, without a
+limiter the peaks go over 0 dBFS (OVER).
+
+16
+00:01:38.800 --> 00:01:45.600
+With it, it looks 1.5 ms ahead and
+turns down right before each peak.
+
+17
+00:01:45.800 --> 00:01:52.600
+It goes at the end of the chain, as a
+safety; it doesn't replace good gain.
+
+18
+00:01:53.400 --> 00:01:57.400
+De-esser and dynamic EQ:
+one band, only when needed.
+
+19
+00:01:57.600 --> 00:02:01.400
+Multiband: one compressor per band.
+
+20
+00:02:01.600 --> 00:02:04.800
+And the limiter, the main's ceiling.
+
+21
+00:02:05.300 --> 00:02:10.200
+Each processor listens
+to one part of the sound.
+
+22
+00:02:10.400 --> 00:02:15.600
+Next: Reverb (C28).

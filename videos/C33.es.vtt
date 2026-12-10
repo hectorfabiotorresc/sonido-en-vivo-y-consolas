@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C33 · Patch de salidas y matrices
+
+2
+00:00:07.400 --> 00:00:12.600
+Dentro de la consola, un bus es
+una suma: MAIN, AUX, matrices.
+
+3
+00:00:12.800 --> 00:00:18.000
+Las salidas (OUTPUTS) son conectores: el
+stagebox (SB 1 a SB 8), el panel, el USB.
+
+4
+00:00:18.200 --> 00:00:23.600
+El patch de salidas decide qué
+bus sale por cada conector.
+
+5
+00:00:24.400 --> 00:00:29.600
+En el PATCH se elige primero
+la salida y después la fuente.
+
+6
+00:00:29.800 --> 00:00:35.600
+Cada salida lleva una sola
+fuente: SB 1 lleva MAIN L.
+
+7
+00:00:35.800 --> 00:00:40.400
+Una fuente puede ir a varias
+salidas: MAIN L también a LOCAL 1.
+
+8
+00:00:40.600 --> 00:00:45.600
+Cada salida tiene además su
+punto de toma y su retardo.
+
+9
+00:00:46.400 --> 00:00:49.600
+Un error de patch: el
+AUX 1 en SB 1 y SB 2.
+
+10
+00:00:49.800 --> 00:00:55.600
+La PA toca la mezcla del wedge:
+piano y teclado, sin batería.
+
+11
+00:00:56.200 --> 00:01:02.600
+Se corrige en el patch, sin
+tocar un cable: vuelve el MAIN.
+
+12
+00:01:03.400 --> 00:01:08.200
+Una matriz (MATRIX) es una
+mezcla de mezclas: suma buses.
+
+13
+00:01:08.400 --> 00:01:13.200
+En la X32 recibe solo buses; en la
+StudioLive III, también canales.
+
+14
+00:01:13.400 --> 00:01:17.600
+El GRP 2 (piano y bajo) no va al
+máster: es solo para las matrices.
+
+15
+00:01:17.800 --> 00:01:21.600
+Cada matriz tiene su EQ,
+su compresor y su fader.
+
+16
+00:01:22.400 --> 00:01:27.400
+En la fila 1 (ROW 1) se oye
+más el escenario que la PA.
+
+17
+00:01:27.600 --> 00:01:32.600
+La batería y los
+amplificadores tapan el piano.
+
+18
+00:01:32.800 --> 00:01:38.400
+El relleno (FILL, MTX 1) lleva el
+MAIN bajo y el GRP 2: piano y bajo.
+
+19
+00:01:38.600 --> 00:01:44.600
+Con el relleno en SB 4, el
+piano vuelve a la fila 1.
+
+20
+00:01:45.400 --> 00:01:49.600
+El relleno está más cerca: sin
+retardo llega primero, a 7,3 ms.
+
+21
+00:01:49.800 --> 00:01:53.600
+El escenario llega a 17,5
+ms y la PA a 26,2 ms.
+
+22
+00:01:53.800 --> 00:01:58.200
+Con 15 ms de retardo (DELAY)
+en SB 4, llega a 22,3 ms.
+
+23
+00:01:58.400 --> 00:02:02.600
+Llega después del escenario: el
+sonido se sigue ubicando allí.
+
+24
+00:02:03.400 --> 00:02:09.000
+Las torres reciben MTX 2: MAIN L
+y R a −3 dB, la mezcla en mono.
+
+25
+00:02:09.200 --> 00:02:14.600
+Su salida tiene su propio retardo;
+cómo se calcula se ve en C47.
+
+26
+00:02:15.400 --> 00:02:20.400
+Grabar (REC) el MAIN tal
+cual: le falta batería.
+
+27
+00:02:20.600 --> 00:02:25.000
+En la sala la batería va 6 dB
+abajo: el escenario ya la aporta.
+
+28
+00:02:25.200 --> 00:02:30.400
+MTX 3 y MTX 4 suman el MAIN y el GRP 1…
+
+29
+00:02:30.600 --> 00:02:35.600
+…y la batería vuelve a
+su nivel en la grabación.
+
+30
+00:02:36.400 --> 00:02:40.000
+El lugar pide 10 dB
+menos: se baja el máster.
+
+31
+00:02:40.200 --> 00:02:46.400
+Con la toma (TAP) POST, en la
+grabación baja todo menos la batería.
+
+32
+00:02:47.000 --> 00:02:52.400
+Con la toma (TAP) PRE,
+la grabación no cambia.
+
+33
+00:02:52.600 --> 00:02:58.600
+La X32 deja tomar fuentes PRE
+en las matrices para grabar.
+
+34
+00:02:59.400 --> 00:03:04.800
+PATCH: qué bus sale por cada
+conector, con su retardo.
+
+35
+00:03:05.000 --> 00:03:10.800
+Matriz: una mezcla de buses
+para cada zona y para grabar.
+
+36
+00:03:11.300 --> 00:03:16.200
+Cada zona y cada grabación
+pide su propia mezcla.
+
+37
+00:03:16.400 --> 00:03:21.600
+Sigue: medusas y stageboxes (C34).

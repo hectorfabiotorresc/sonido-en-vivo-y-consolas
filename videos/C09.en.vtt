@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C09 · DI Boxes
+
+2
+00:00:07.400 --> 00:00:11.400
+The BASS and the KEYS have no mic output.
+
+3
+00:00:11.600 --> 00:00:15.400
+Their output is a TS jack: unbalanced.
+
+4
+00:00:15.600 --> 00:00:19.800
+The DI BOX takes them to the XLR input.
+
+5
+00:00:20.400 --> 00:00:24.600
+Three differences: LEVEL,
+balance and IMPEDANCE.
+
+6
+00:00:24.800 --> 00:00:29.600
+A passive bass gives about 100 mV
+(INSTRUMENT); a keyboard, +4 dBu (LINE).
+
+7
+00:00:29.800 --> 00:00:35.600
+The OUTPUT gives mic level,
+balanced and low impedance.
+
+8
+00:00:36.400 --> 00:00:39.800
+First, through an active DI:
+this is how it should sound.
+
+9
+00:00:40.000 --> 00:00:43.600
+Now straight into the MIC INPUT.
+
+10
+00:00:43.800 --> 00:00:48.600
+Loaded with 2.2 kΩ, the pickup
+loses 12.7 dB and the highs.
+
+11
+00:00:48.800 --> 00:00:53.600
+It sounds dull: the pickup
+needs to see a high impedance.
+
+12
+00:00:54.400 --> 00:00:58.200
+The PASSIVE DI: a TRANSFORMER.
+
+13
+00:00:58.400 --> 00:01:03.400
+12 turns for every one: the
+voltage drops 12 times (−21.6 dB).
+
+14
+00:01:03.600 --> 00:01:08.200
+The impedance drops 144 times:
+the pickup sees about 317 kΩ.
+
+15
+00:01:08.400 --> 00:01:12.600
+The highs come back, and
+it leaves balanced, on XLR.
+
+16
+00:01:13.400 --> 00:01:17.000
+The ACTIVE DI: a BUFFER circuit.
+
+17
+00:01:17.200 --> 00:01:22.400
+Its input is 1 MΩ, powered
+by the console's +48V.
+
+18
+00:01:22.600 --> 00:01:27.200
+The pickup delivers all
+its highs: the bass shines.
+
+19
+00:01:27.400 --> 00:01:31.600
+Active for passive pickups; passive
+for keyboards and active basses.
+
+20
+00:01:32.400 --> 00:01:36.400
+Its LINE OUT gives +4
+dBu, with +16 dBu peaks.
+
+21
+00:01:36.600 --> 00:01:42.000
+The active DI's input clips
+above +9 dBu: it distorts.
+
+22
+00:01:42.200 --> 00:01:46.400
+With the PAD (−20 dB), it comes in clean.
+
+23
+00:01:46.600 --> 00:01:50.600
+On the console, the GAIN goes up 20 dB.
+
+24
+00:01:51.200 --> 00:01:54.800
+The bass also goes to its
+amp, through the THRU output.
+
+25
+00:01:55.000 --> 00:01:59.600
+Amp and console on different
+outlets: a ground loop.
+
+26
+00:01:59.800 --> 00:02:04.200
+Current flows in the shield: a 60 Hz HUM.
+
+27
+00:02:04.400 --> 00:02:08.400
+GND LIFT opens pin 1 of the
+output and breaks the loop.
+
+28
+00:02:08.600 --> 00:02:11.600
+The hum is gone.
+
+29
+00:02:12.600 --> 00:02:16.600
+The DI delivers mic level,
+balanced and low impedance.
+
+30
+00:02:16.800 --> 00:02:21.000
+Active for passive pickups;
+passive for line sources.
+
+31
+00:02:21.200 --> 00:02:25.600
+PAD for hot sources; GND LIFT against hum.
+
+32
+00:02:26.300 --> 00:02:31.200
+With a DI, any instrument
+reaches the console clean.
+
+33
+00:02:31.400 --> 00:02:36.600
+Next: amplifiers and speakers (C10).

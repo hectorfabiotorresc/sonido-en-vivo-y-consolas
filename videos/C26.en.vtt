@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C26 · Gate & Expander
+
+2
+00:00:07.400 --> 00:00:11.400
+The kick mic also picks up the
+snare, hi-hat and bass: LEAK.
+
+3
+00:00:11.600 --> 00:00:16.800
+Between hits you hear
+everything that leaks in.
+
+4
+00:00:17.000 --> 00:00:22.600
+A GATE lets the kick through
+and silences the rest.
+
+5
+00:00:23.400 --> 00:00:28.800
+The THRESHOLD decides what opens it:
+−20.5 dB, between the leak and the kick.
+
+6
+00:00:29.000 --> 00:00:34.800
+Too high, not even the kick
+opens it: hits are lost.
+
+7
+00:00:35.000 --> 00:00:40.800
+Too low, anything opens it: the
+snare gets through now and then.
+
+8
+00:00:41.000 --> 00:00:48.600
+The threshold sits just
+above the loudest leak.
+
+9
+00:00:49.400 --> 00:00:55.800
+RANGE says how far it closes:
+at 60 dB, silence between hits.
+
+10
+00:00:56.000 --> 00:01:04.600
+At 12 dB the leak is still there,
+lower: it sounds more natural.
+
+11
+00:01:05.400 --> 00:01:10.000
+RELEASE says how fast it
+closes; HOLD, how long it waits.
+
+12
+00:01:10.200 --> 00:01:14.200
+At 20 ms with no hold, it cuts
+the kick's tail and stutters.
+
+13
+00:01:14.400 --> 00:01:24.600
+With 40 ms HOLD and 150 ms RELEASE,
+it closes smoothly after each hit.
+
+14
+00:01:25.400 --> 00:01:30.000
+With the threshold at −24
+dB, so no hit is lost…
+
+15
+00:01:30.200 --> 00:01:34.800
+…the leaking snare and hi-hat open it.
+
+16
+00:01:35.000 --> 00:01:41.600
+The KEY FILTER makes it
+listen to the lows only:
+
+17
+00:01:41.800 --> 00:01:48.600
+the snare and hi-hat no
+longer open it; the kick does.
+
+18
+00:01:49.400 --> 00:01:55.200
+An EXPANDER turns down gradually: 2:1, one
+more dB for each dB below the threshold.
+
+19
+00:01:55.400 --> 00:02:01.800
+It doesn't snap open or shut:
+the leak drops without cuts.
+
+20
+00:02:02.000 --> 00:02:08.600
+A gate for kick and toms; an
+expander for vocals and ambience.
+
+21
+00:02:09.400 --> 00:02:13.400
+Threshold above the leak, range
+to taste, times that don't cut.
+
+22
+00:02:13.600 --> 00:02:17.400
+And the key filter, so
+only the kick opens it.
+
+23
+00:02:17.600 --> 00:02:20.800
+The expander, when
+something gentler is needed.
+
+24
+00:02:21.300 --> 00:02:26.200
+The gate cleans up; the expander smooths.
+
+25
+00:02:26.400 --> 00:02:31.600
+Next: Advanced Dynamics (C27).

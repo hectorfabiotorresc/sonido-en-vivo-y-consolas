@@ -1,0 +1,106 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C27 · Dinámica avanzada
+
+2
+00:00:07.400 --> 00:00:12.600
+Un de-esser (DE-ESSER) es un
+compresor que solo escucha los agudos.
+
+3
+00:00:12.800 --> 00:00:18.600
+En una voz baja las eses; aquí, el
+brillo del hi-hat, en la misma banda.
+
+4
+00:00:18.800 --> 00:00:24.800
+Solo baja la banda aguda, y
+solo cuando sobra: hasta 14 dB.
+
+5
+00:00:25.000 --> 00:00:32.600
+Sin él y con él: el resto
+del sonido no cambia.
+
+6
+00:00:33.400 --> 00:00:38.800
+Un compresor multibanda (MULTIBAND) separa
+la mezcla en graves, medios y agudos.
+
+7
+00:00:39.000 --> 00:00:45.000
+Cada banda tiene su compresor; sin
+comprimir, las tres suman plano.
+
+8
+00:00:45.200 --> 00:00:52.000
+Aquí solo trabajan los graves, bajo 120
+Hz: el bombo y el bajo bajan hasta 6 dB…
+
+9
+00:00:52.200 --> 00:01:00.600
+…y el piano y los platos quedan igual.
+
+10
+00:01:01.400 --> 00:01:06.600
+Un EQ dinámico (DYNAMIC EQ) es una
+campana que se mueve con el nivel.
+
+11
+00:01:06.800 --> 00:01:12.600
+En 630 Hz el piano se pone
+pesado cuando toca fuerte…
+
+12
+00:01:12.800 --> 00:01:19.600
+…la campana corta hasta 9 dB solo
+entonces; en lo suave, casi no toca.
+
+13
+00:01:19.800 --> 00:01:26.600
+Un EQ fijo cortaría siempre,
+también lo que estaba bien.
+
+14
+00:01:27.400 --> 00:01:32.600
+Un limitador (LIMITER) en el máster
+es el techo: nada pasa de −1 dBFS.
+
+15
+00:01:32.800 --> 00:01:38.600
+Con 20 dB más de entrada, sin limitador
+los picos pasan de 0 dBFS (OVER).
+
+16
+00:01:38.800 --> 00:01:45.600
+Con él, mira 1,5 ms adelante y
+baja justo antes de cada pico.
+
+17
+00:01:45.800 --> 00:01:52.600
+Va al final de la cadena, como seguro;
+no reemplaza una buena ganancia.
+
+18
+00:01:53.400 --> 00:01:57.400
+De-esser y EQ dinámico: una
+banda, solo cuando hace falta.
+
+19
+00:01:57.600 --> 00:02:01.400
+Multibanda: un compresor por banda.
+
+20
+00:02:01.600 --> 00:02:04.800
+Y el limitador, el techo del máster.
+
+21
+00:02:05.300 --> 00:02:10.200
+Cada procesador escucha
+una parte del sonido.
+
+22
+00:02:10.400 --> 00:02:15.600
+Sigue: la reverberación (C28).

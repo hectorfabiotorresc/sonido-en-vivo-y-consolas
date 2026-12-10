@@ -1,0 +1,151 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.500
+C25 · Compressor
+
+2
+00:00:07.400 --> 00:00:12.600
+The piano alternates
+loud and soft phrases.
+
+3
+00:00:12.800 --> 00:00:18.600
+There are about 8 dB between them.
+
+4
+00:00:18.800 --> 00:00:24.200
+The compressor (COMP)
+brings those levels closer.
+
+5
+00:00:25.300 --> 00:00:30.800
+THRESHOLD: the level
+where it starts working.
+
+6
+00:00:31.000 --> 00:00:36.000
+At 0 dB the piano never
+gets there: no reduction.
+
+7
+00:00:36.200 --> 00:00:42.200
+At −20 dB the loud phrases
+cross it: gain reduction (GR).
+
+8
+00:00:42.400 --> 00:00:47.800
+The soft ones stay below:
+they're left alone.
+
+9
+00:00:49.300 --> 00:00:57.800
+RATIO 2:1: for every 2 dB over
+the threshold, 1 comes out.
+
+10
+00:00:58.000 --> 00:01:03.400
+4:1: clear compression,
+common on vocals and piano.
+
+11
+00:01:03.600 --> 00:01:08.800
+At 4:1, 8 dB over the
+threshold come out as 2.
+
+12
+00:01:09.000 --> 00:01:16.800
+10:1: nearly a limiter;
+the peaks get flattened.
+
+13
+00:01:17.000 --> 00:01:18.600
+Back to 4:1.
+
+14
+00:01:19.300 --> 00:01:22.800
+Channel 20 now carries a drum loop.
+
+15
+00:01:23.000 --> 00:01:26.400
+ATTACK: how fast it starts reducing.
+
+16
+00:01:26.600 --> 00:01:30.500
+1 ms: it catches the
+kick's hit and flattens it.
+
+17
+00:01:30.700 --> 00:01:36.000
+30 ms: the hit gets through,
+the reduction comes after.
+
+18
+00:01:36.200 --> 00:01:41.600
+Slower keeps the punch;
+faster gives more control.
+
+19
+00:01:42.700 --> 00:01:46.800
+RELEASE: how fast it lets go.
+
+20
+00:01:47.000 --> 00:01:54.500
+50 ms: it lets go at once; between
+hits the level swells back (pumping).
+
+21
+00:01:54.700 --> 00:01:59.800
+1 s: the reduction stays; the
+level is steady and lower.
+
+22
+00:02:00.000 --> 00:02:05.000
+100 to 300 ms usually
+follows the music's pace.
+
+23
+00:02:06.100 --> 00:02:09.200
+KNEE: how it comes in
+around the threshold.
+
+24
+00:02:09.400 --> 00:02:14.600
+HARD KNEE: it kicks in
+right at the threshold.
+
+25
+00:02:14.800 --> 00:02:23.000
+SOFT KNEE: it starts earlier and eases in.
+
+26
+00:02:24.100 --> 00:02:28.800
+The reduction lowered the peaks.
+
+27
+00:02:29.000 --> 00:02:34.700
+MAKE-UP GAIN brings the level back.
+
+28
+00:02:34.900 --> 00:02:40.400
++4 dB: the peaks return
+to where they were…
+
+29
+00:02:40.600 --> 00:02:46.400
+…and the soft phrases rise
+4 dB: a steadier level.
+
+30
+00:02:48.800 --> 00:02:58.400
+Without and with the
+compressor (COMP IN / OUT).
+
+31
+00:02:59.500 --> 00:03:05.200
+COMP: THRESHOLD, RATIO, ATTACK,
+RELEASE, KNEE and MAKE-UP.
+
+32
+00:03:05.700 --> 00:03:10.200
+Next: C26 · Gate & Expander
