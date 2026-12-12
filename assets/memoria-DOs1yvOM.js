@@ -1,0 +1,1 @@
+function o(e,a,r){const t=a.map(s=>e.reservar(Math.max(8,s)));try{return r(t)}finally{t.forEach(s=>e.liberar(s))}}const n=(e,a,r)=>new Float32Array(e.memoria,a,r.length).set(r),l=(e,a,r)=>new Float64Array(e.memoria,a,r.length).set(r),c=(e,a,r)=>new Float32Array(e.memoria,a,r).slice(),i=(e,a,r)=>new Float64Array(e.memoria,a,r).slice();export{i as a,l as b,o as c,n as e,c as l};

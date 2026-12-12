@@ -1,0 +1,1 @@
+import{n as a,o as s,p as r,s as e,u as c,v as i,w as o}from"./modelo-BXnXMzU4.js";import"./memoria-DOs1yvOM.js";const n={medirRta:o,faseLineal:i,escucharGeq:c,escucharCampana:e,escucharFir:r,compararSibilancia:s,analizarEspejo:a};export{n as tareas};

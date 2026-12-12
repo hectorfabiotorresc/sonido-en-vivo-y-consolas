@@ -1,0 +1,177 @@
+{
+ "titulo": "Horizonte (TSPM, 2026)",
+ "bpm": 100,
+ "compases": 24,
+ "segundos": 57.6,
+ "fs": 48000,
+ "pistas": [
+  {
+   "f": 0,
+   "archivo": "bombo.flac",
+   "es": "Bombo",
+   "en": "Kick",
+   "mic_es": "dinámico dentro del parche, con fuga de la caja",
+   "mic_en": "dynamic inside the drum, with snare bleed",
+   "bytes": 1476364,
+   "sha256_16": "0d965afb4517f847"
+  },
+  {
+   "f": 1,
+   "archivo": "caja.flac",
+   "es": "Caja",
+   "en": "Snare",
+   "mic_es": "dinámico sobre el parche, con fuga del hi-hat",
+   "mic_en": "dynamic on the top head, with hi-hat bleed",
+   "bytes": 2726736,
+   "sha256_16": "e1ca72d5de0de1ad"
+  },
+  {
+   "f": 2,
+   "archivo": "hihat.flac",
+   "es": "Hi-hat",
+   "en": "Hi-hat",
+   "mic_es": "condensador de lápiz",
+   "mic_en": "pencil condenser",
+   "bytes": 3740902,
+   "sha256_16": "aeebc013edc6ac26"
+  },
+  {
+   "f": 3,
+   "archivo": "bajo_di.flac",
+   "es": "Bajo DI",
+   "en": "Bass DI",
+   "mic_es": "caja directa del bajo eléctrico (dedos)",
+   "mic_en": "electric bass DI (fingerstyle)",
+   "bytes": 1179127,
+   "sha256_16": "37d7b5ef123ae2cf"
+  },
+  {
+   "f": 4,
+   "archivo": "guitarra.flac",
+   "es": "Guitarra",
+   "en": "Guitar",
+   "mic_es": "eléctrica limpia, micrófono frente al amplificador",
+   "mic_en": "clean electric, mic on the amp",
+   "bytes": 1825530,
+   "sha256_16": "1be503fd279cc6e2"
+  },
+  {
+   "f": 5,
+   "archivo": "piano.flac",
+   "es": "Piano",
+   "en": "Piano",
+   "mic_es": "piano de cola, salida de línea (teclado)",
+   "mic_en": "grand piano, line out (keys)",
+   "bytes": 1827487,
+   "sha256_16": "3f3e836da3a3c7f5"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_soprano.flac",
+   "es": "Voz soprano",
+   "en": "Soprano vocal",
+   "mic_es": "condensador de mano: vocalise sin palabras",
+   "mic_en": "handheld condenser: wordless vocalise",
+   "bytes": 3111929,
+   "sha256_16": "dd5c35015d1793d8"
+  },
+  {
+   "f": 8,
+   "archivo": "caja_abajo.flac",
+   "es": "Caja abajo",
+   "en": "Snare bottom",
+   "mic_es": "dinámico bajo la caja (bordona)",
+   "mic_en": "dynamic under the snare (wires)",
+   "bytes": 2308779,
+   "sha256_16": "f842fb78a860cdf6"
+  },
+  {
+   "f": 9,
+   "archivo": "tom1.flac",
+   "es": "Tom 1",
+   "en": "Tom 1",
+   "mic_es": "dinámico de clip en el tom",
+   "mic_en": "clip-on dynamic on the tom",
+   "bytes": 1401804,
+   "sha256_16": "08bc094e3ce0d227"
+  },
+  {
+   "f": 10,
+   "archivo": "tom_piso.flac",
+   "es": "Tom de piso",
+   "en": "Floor tom",
+   "mic_es": "dinámico de clip en el tom de piso",
+   "mic_en": "clip-on dynamic on the floor tom",
+   "bytes": 1116823,
+   "sha256_16": "10e6c1204f1889a5"
+  },
+  {
+   "f": 11,
+   "archivo": "oh_izq.flac",
+   "es": "OH izq.",
+   "en": "OH L",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, izquierda",
+   "mic_en": "small-diaphragm condenser over the kit, left",
+   "bytes": 3136316,
+   "sha256_16": "55a7227577bd5e11"
+  },
+  {
+   "f": 12,
+   "archivo": "oh_der.flac",
+   "es": "OH der.",
+   "en": "OH R",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, derecha",
+   "mic_en": "small-diaphragm condenser over the kit, right",
+   "bytes": 3334922,
+   "sha256_16": "5b6f2257c5dc3769"
+  },
+  {
+   "f": 13,
+   "archivo": "cuerdas_izq.flac",
+   "es": "Cuerdas izq.",
+   "en": "Strings L",
+   "mic_es": "par sobre la sección de cuerdas, izquierda (violines)",
+   "mic_en": "pair over the string section, left (violins)",
+   "bytes": 2924834,
+   "sha256_16": "a811a6730b615684"
+  },
+  {
+   "f": 14,
+   "archivo": "cuerdas_der.flac",
+   "es": "Cuerdas der.",
+   "en": "Strings R",
+   "mic_es": "par sobre la sección de cuerdas, derecha (chelos y contrabajos)",
+   "mic_en": "pair over the string section, right (cellos and basses)",
+   "bytes": 2826223,
+   "sha256_16": "982b3f484c896433"
+  },
+  {
+   "f": 15,
+   "archivo": "metales.flac",
+   "es": "Metales",
+   "en": "Brass",
+   "mic_es": "dinámico frente a las trompas",
+   "mic_en": "dynamic in front of the horns",
+   "bytes": 1078383,
+   "sha256_16": "16305d7cec2f3825"
+  }
+ ],
+ "voces": [
+  {
+   "f": 6,
+   "archivo": "voz_cancion_femenina.flac",
+   "es": "Voz cantada (mujer, español)",
+   "en": "Sung vocal (female, Spanish)",
+   "bytes": 2902497,
+   "sha256_16": "44ac842ab4352006"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_cancion_masculina.flac",
+   "es": "Voz cantada (hombre, español)",
+   "en": "Sung vocal (male, Spanish)",
+   "bytes": 2939987,
+   "sha256_16": "2e161f4a57617d64"
+  }
+ ]
+}

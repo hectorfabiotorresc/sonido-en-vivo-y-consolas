@@ -1,0 +1,1 @@
+import{g as i,e as m,z as p}from"./herramientas-BPH81fO3.js";import"./memoria-DOs1yvOM.js";const z={silencio(r,e,o){return{z:p(r,e,o),e:m(r,e,o)}},gcc(r,e,o,t,c,s,a){return i(r,e,o,t,c,s,a)}};export{z as tareas};
