@@ -1,0 +1,1 @@
+import{v as a,w as r,x as o}from"./modelo-tc2Yqa81.js";import"./index-C9mNzz4Y.js";import"./senales-C2s70K1c.js";import"./audio_archivo-BfJJXiAO.js";import"./memoria-DOs1yvOM.js";const l={calcularNom:o,calcularMesa:r,calcularComparacion:a};export{l as tareas};
