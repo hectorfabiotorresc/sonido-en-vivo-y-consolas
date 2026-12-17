@@ -1,0 +1,180 @@
+{
+ "titulo": "Medianoche (TSPM, 2026)",
+ "estilo_es": "jazz con swing",
+ "estilo_en": "swing jazz",
+ "bpm": 120,
+ "compases": 16,
+ "segundos": 32.0,
+ "fs": 48000,
+ "kit": "Vintage Kit (escobillas)",
+ "pistas": [
+  {
+   "f": 0,
+   "archivo": "bombo.flac",
+   "es": "Bombo",
+   "en": "Kick",
+   "mic_es": "dinámico frente al parche (bombo de jazz, suave)",
+   "mic_en": "dynamic in front of the head (soft jazz kick)",
+   "bytes": 790590,
+   "sha256_16": "719d2d8242f9a88a"
+  },
+  {
+   "f": 1,
+   "archivo": "caja.flac",
+   "es": "Caja",
+   "en": "Snare",
+   "mic_es": "dinámico sobre el parche (escobillas), con fuga del hi-hat",
+   "mic_en": "dynamic on the top head (brushes), with hi-hat bleed",
+   "bytes": 1216871,
+   "sha256_16": "8a57a5da53d0890a"
+  },
+  {
+   "f": 2,
+   "archivo": "hihat.flac",
+   "es": "Hi-hat",
+   "en": "Hi-hat",
+   "mic_es": "condensador de lápiz (hi-hat de pie; se oye el ride)",
+   "mic_en": "pencil condenser (foot hi-hat; the ride bleeds in)",
+   "bytes": 1813619,
+   "sha256_16": "e06ed2f2a2cd1ade"
+  },
+  {
+   "f": 3,
+   "archivo": "bajo_di.flac",
+   "es": "Bajo DI",
+   "en": "Bass DI",
+   "mic_es": "caja directa del bajo eléctrico de caja hueca",
+   "mic_en": "hollow-body electric bass DI",
+   "bytes": 580995,
+   "sha256_16": "eb17ae04147d7302"
+  },
+  {
+   "f": 4,
+   "archivo": "guitarra.flac",
+   "es": "Guitarra",
+   "en": "Guitar",
+   "mic_es": "guitarra eléctrica de jazz, micrófono frente al amplificador",
+   "mic_en": "jazz electric guitar, mic on the amp",
+   "bytes": 934986,
+   "sha256_16": "ee6da4b94cd49731"
+  },
+  {
+   "f": 5,
+   "archivo": "piano.flac",
+   "es": "Piano",
+   "en": "Piano",
+   "mic_es": "piano de cola, salida de línea (teclado)",
+   "mic_en": "grand piano, line out (keys)",
+   "bytes": 848049,
+   "sha256_16": "f63cd037e1399a4f"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_soprano.flac",
+   "es": "Voz soprano",
+   "en": "Soprano vocal",
+   "mic_es": "condensador de mano: vocalise sin palabras (Clara Epic, ACE Studio)",
+   "mic_en": "handheld condenser: wordless vocalise (Clara Epic, ACE Studio)",
+   "bytes": 1807996,
+   "sha256_16": "b2e07bd07779f72b"
+  },
+  {
+   "f": 8,
+   "archivo": "caja_abajo.flac",
+   "es": "Caja abajo",
+   "en": "Snare bottom",
+   "mic_es": "dinámico bajo la caja (bordona)",
+   "mic_en": "dynamic under the snare (wires)",
+   "bytes": 984355,
+   "sha256_16": "053282ae17695f93"
+  },
+  {
+   "f": 9,
+   "archivo": "tom1.flac",
+   "es": "Tom 1",
+   "en": "Tom 1",
+   "mic_es": "dinámico de clip en el tom",
+   "mic_en": "clip-on dynamic on the tom",
+   "bytes": 1139502,
+   "sha256_16": "9e00f3e74f0b9b79"
+  },
+  {
+   "f": 10,
+   "archivo": "tom_piso.flac",
+   "es": "Tom de piso",
+   "en": "Floor tom",
+   "mic_es": "dinámico de clip en el tom de piso",
+   "mic_en": "clip-on dynamic on the floor tom",
+   "bytes": 671392,
+   "sha256_16": "d5ecd3ef63fe815d"
+  },
+  {
+   "f": 11,
+   "archivo": "oh_izq.flac",
+   "es": "OH izq.",
+   "en": "OH L",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, izquierda",
+   "mic_en": "small-diaphragm condenser over the kit, left",
+   "bytes": 2034397,
+   "sha256_16": "df3092e0c5e4746a"
+  },
+  {
+   "f": 12,
+   "archivo": "oh_der.flac",
+   "es": "OH der.",
+   "en": "OH R",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, derecha",
+   "mic_en": "small-diaphragm condenser over the kit, right",
+   "bytes": 1813400,
+   "sha256_16": "1f5e7be1db75615e"
+  },
+  {
+   "f": 13,
+   "archivo": "cuerdas_izq.flac",
+   "es": "Cuerdas izq.",
+   "en": "Strings L",
+   "mic_es": "par sobre la sección de cuerdas, izquierda (violines)",
+   "mic_en": "pair over the string section, left (violins)",
+   "bytes": 1621587,
+   "sha256_16": "9f310363f58c6442"
+  },
+  {
+   "f": 14,
+   "archivo": "cuerdas_der.flac",
+   "es": "Cuerdas der.",
+   "en": "Strings R",
+   "mic_es": "par sobre la sección de cuerdas, derecha (chelos y contrabajos)",
+   "mic_en": "pair over the string section, right (cellos and basses)",
+   "bytes": 1602697,
+   "sha256_16": "fc54a1427a7ea6c3"
+  },
+  {
+   "f": 15,
+   "archivo": "metales.flac",
+   "es": "Metales",
+   "en": "Brass",
+   "mic_es": "dinámico frente a la sección de jazz (trompeta, saxos alto y tenor, trombón)",
+   "mic_en": "dynamic in front of the jazz section (trumpet, alto and tenor sax, trombone)",
+   "bytes": 1118850,
+   "sha256_16": "7d52bd7be4d50545"
+  }
+ ],
+ "voces": [
+  {
+   "f": 6,
+   "archivo": "voz_cancion_femenina.flac",
+   "es": "Voz cantada (mujer, inglés): Jessica",
+   "en": "Sung vocal (female, English): Jessica",
+   "bytes": 1632704,
+   "sha256_16": "c06ff40c85c806c0"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_cancion_masculina.flac",
+   "es": "Voz cantada (hombre, inglés): Laolu",
+   "en": "Sung vocal (male, English): Laolu",
+   "bytes": 1420259,
+   "sha256_16": "e9d2d3b25bc0b395"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+import{M as w}from"./modelo-hPFCnEZu.js";import"./index-DpyveSYo.js";import"./memoria-DOs1yvOM.js";const M={buscarLista(n,t,f,a,c,o,s,i,m){const r=new w(n),p=typeof performance<"u"?performance.now():Date.now(),e=r.rfBuscar(t,f,a,c,o,s,i,m),u=(typeof performance<"u"?performance.now():Date.now())-p;return{lista:e,informe:r.rfVerificar(e,o),ms:u}}};export{M as tareas};

@@ -1,0 +1,1 @@
+import{v as n,A as c}from"./modelo-DyY9EOdE.js";import"./index-DpyveSYo.js";import"./memoria-DOs1yvOM.js";const i=new WeakMap;function o(t){let a=i.get(t);return a||(a=new c(t),i.set(t,a)),a}const s=(t,a,r)=>o(t).calcularYa(a,r),m=(t,a,r,e)=>n(o(t),a,r,e),A={mezclar:s,ruido:m};export{A as tareas};

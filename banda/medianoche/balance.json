@@ -1,0 +1,86 @@
+{
+ "titulo": "Medianoche (TSPM, 2026)",
+ "nota": "Primera mezcla de sala de referencia (dB por toma, sin ecualizar ni comprimir; panorama −1 izquierda a +1 derecha, vista del público). Cada toma queda con la misma sonoridad relativa que en «Horizonte» (exportar_estilos.py).",
+ "voz": "voz_cancion_femenina",
+ "tomas": {
+  "bombo": {
+   "db": -12.1,
+   "pan": 0,
+   "lufs_toma": -17.7
+  },
+  "caja": {
+   "db": -8.8,
+   "pan": 0.05,
+   "lufs_toma": -28.7
+  },
+  "hihat": {
+   "db": -17.9,
+   "pan": 0.35,
+   "lufs_toma": -20.2
+  },
+  "caja_abajo": {
+   "db": -12.8,
+   "pan": 0.05,
+   "lufs_toma": -29.9
+  },
+  "tom1": {
+   "db": -17.8,
+   "pan": 0.15,
+   "lufs_toma": -17.6
+  },
+  "tom_piso": {
+   "db": -6.2,
+   "pan": -0.35,
+   "lufs_toma": -27.9
+  },
+  "oh_izq": {
+   "db": -20.4,
+   "pan": -0.8,
+   "lufs_toma": -22.3
+  },
+  "oh_der": {
+   "db": -15.4,
+   "pan": 0.8,
+   "lufs_toma": -27.2
+  },
+  "bajo_di": {
+   "db": -11.8,
+   "pan": 0,
+   "lufs_toma": -15.1
+  },
+  "guitarra": {
+   "db": -16.9,
+   "pan": -0.45,
+   "lufs_toma": -18.1
+  },
+  "piano": {
+   "db": -9.7,
+   "pan": 0.4,
+   "lufs_toma": -18.6
+  },
+  "cuerdas_izq": {
+   "db": -16.9,
+   "pan": -0.6,
+   "lufs_toma": -15.6
+  },
+  "cuerdas_der": {
+   "db": -17.8,
+   "pan": 0.6,
+   "lufs_toma": -15.1
+  },
+  "metales": {
+   "db": -15.0,
+   "pan": 0.25,
+   "lufs_toma": -18.2
+  },
+  "voz_cancion_femenina": {
+   "db": -2.1,
+   "pan": 0,
+   "lufs_toma": -21.9
+  }
+ },
+ "mezcla": {
+  "lufs": -22.5,
+  "pico_dbfs": -5.0
+ }
+}

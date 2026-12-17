@@ -1,0 +1,180 @@
+{
+ "titulo": "Brisa (TSPM, 2026)",
+ "estilo_es": "chillout",
+ "estilo_en": "chillout",
+ "bpm": 90,
+ "compases": 16,
+ "segundos": 42.666667,
+ "fs": 48000,
+ "kit": "Tight Maple Kit",
+ "pistas": [
+  {
+   "f": 0,
+   "archivo": "bombo.flac",
+   "es": "Bombo",
+   "en": "Kick",
+   "mic_es": "dinámico dentro del parche, con fuga de la caja",
+   "mic_en": "dynamic inside the drum, with snare bleed",
+   "bytes": 881741,
+   "sha256_16": "851504e6e357f600"
+  },
+  {
+   "f": 1,
+   "archivo": "caja.flac",
+   "es": "Caja",
+   "en": "Snare",
+   "mic_es": "dinámico sobre el parche, con fuga del hi-hat",
+   "mic_en": "dynamic on the top head, with hi-hat bleed",
+   "bytes": 1997836,
+   "sha256_16": "63a3152ea87a397e"
+  },
+  {
+   "f": 2,
+   "archivo": "hihat.flac",
+   "es": "Hi-hat",
+   "en": "Hi-hat",
+   "mic_es": "condensador de lápiz",
+   "mic_en": "pencil condenser",
+   "bytes": 3048360,
+   "sha256_16": "4c7e24fea09d428a"
+  },
+  {
+   "f": 3,
+   "archivo": "bajo_di.flac",
+   "es": "Bajo DI",
+   "en": "Bass DI",
+   "mic_es": "caja directa del bajo eléctrico (bajo de IA de ACE Studio)",
+   "mic_en": "electric bass DI (ACE Studio AI bass)",
+   "bytes": 915694,
+   "sha256_16": "d6c83d232a33453d"
+  },
+  {
+   "f": 4,
+   "archivo": "guitarra.flac",
+   "es": "Guitarra",
+   "en": "Guitar",
+   "mic_es": "guitarra de nailon, condensador frente a la boca",
+   "mic_en": "nylon-string guitar, condenser at the sound hole",
+   "bytes": 1213508,
+   "sha256_16": "15aa9ca05f138347"
+  },
+  {
+   "f": 5,
+   "archivo": "piano.flac",
+   "es": "Wurlitzer",
+   "en": "Wurlitzer",
+   "mic_es": "piano eléctrico Wurlitzer, caja directa",
+   "mic_en": "Wurlitzer electric piano, DI",
+   "bytes": 1062136,
+   "sha256_16": "f43f3913f6ab76b2"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_soprano.flac",
+   "es": "Voz soprano",
+   "en": "Soprano vocal",
+   "mic_es": "condensador de mano: vocalise sin palabras (Clara Epic, ACE Studio)",
+   "mic_en": "handheld condenser: wordless vocalise (Clara Epic, ACE Studio)",
+   "bytes": 2534210,
+   "sha256_16": "480deebc0da3b723"
+  },
+  {
+   "f": 8,
+   "archivo": "caja_abajo.flac",
+   "es": "Caja abajo",
+   "en": "Snare bottom",
+   "mic_es": "dinámico bajo la caja (bordona)",
+   "mic_en": "dynamic under the snare (wires)",
+   "bytes": 1336037,
+   "sha256_16": "805480194034ec1f"
+  },
+  {
+   "f": 9,
+   "archivo": "tom1.flac",
+   "es": "Tom 1",
+   "en": "Tom 1",
+   "mic_es": "dinámico de clip en el tom",
+   "mic_en": "clip-on dynamic on the tom",
+   "bytes": 1289224,
+   "sha256_16": "465f50acba26bd54"
+  },
+  {
+   "f": 10,
+   "archivo": "tom_piso.flac",
+   "es": "Tom de piso",
+   "en": "Floor tom",
+   "mic_es": "dinámico de clip en el tom de piso",
+   "mic_en": "clip-on dynamic on the floor tom",
+   "bytes": 626421,
+   "sha256_16": "76c2b793d93972c0"
+  },
+  {
+   "f": 11,
+   "archivo": "oh_izq.flac",
+   "es": "OH izq.",
+   "en": "OH L",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, izquierda",
+   "mic_en": "small-diaphragm condenser over the kit, left",
+   "bytes": 2618473,
+   "sha256_16": "01baf14a32692485"
+  },
+  {
+   "f": 12,
+   "archivo": "oh_der.flac",
+   "es": "OH der.",
+   "en": "OH R",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, derecha",
+   "mic_en": "small-diaphragm condenser over the kit, right",
+   "bytes": 2929574,
+   "sha256_16": "c21caff8a19d9d24"
+  },
+  {
+   "f": 13,
+   "archivo": "cuerdas_izq.flac",
+   "es": "Cuerdas izq.",
+   "en": "Strings L",
+   "mic_es": "par sobre la sección de cuerdas, izquierda (violines)",
+   "mic_en": "pair over the string section, left (violins)",
+   "bytes": 2215293,
+   "sha256_16": "5b7308a17a63051c"
+  },
+  {
+   "f": 14,
+   "archivo": "cuerdas_der.flac",
+   "es": "Cuerdas der.",
+   "en": "Strings R",
+   "mic_es": "par sobre la sección de cuerdas, derecha (chelos y contrabajos)",
+   "mic_en": "pair over the string section, right (cellos and basses)",
+   "bytes": 2137943,
+   "sha256_16": "761ba16929bf866b"
+  },
+  {
+   "f": 15,
+   "archivo": "metales.flac",
+   "es": "Metales",
+   "en": "Brass",
+   "mic_es": "dinámico frente a la trompeta y el trombón",
+   "mic_en": "dynamic in front of the trumpet and trombone",
+   "bytes": 1621106,
+   "sha256_16": "f05b56b86ec5ace0"
+  }
+ ],
+ "voces": [
+  {
+   "f": 6,
+   "archivo": "voz_cancion_femenina.flac",
+   "es": "Voz cantada (mujer, inglés): Elirah",
+   "en": "Sung vocal (female, English): Elirah",
+   "bytes": 2365639,
+   "sha256_16": "f8be6e19f383cd2b"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_cancion_masculina.flac",
+   "es": "Voz cantada (hombre, inglés): Drex L",
+   "en": "Sung vocal (male, English): Drex L",
+   "bytes": 1917116,
+   "sha256_16": "7a5d44f4e9fec226"
+  }
+ ]
+}

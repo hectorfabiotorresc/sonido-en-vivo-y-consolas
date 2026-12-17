@@ -1,0 +1,180 @@
+{
+ "titulo": "Faro (TSPM, 2026)",
+ "estilo_es": "cinemático",
+ "estilo_en": "cinematic",
+ "bpm": 84,
+ "compases": 16,
+ "segundos": 45.714292,
+ "fs": 48000,
+ "kit": "Stadium Kit",
+ "pistas": [
+  {
+   "f": 0,
+   "archivo": "bombo.flac",
+   "es": "Bombo",
+   "en": "Kick",
+   "mic_es": "dinámico dentro del parche, con fuga de la caja",
+   "mic_en": "dynamic inside the drum, with snare bleed",
+   "bytes": 894751,
+   "sha256_16": "87007c491cd55b0e"
+  },
+  {
+   "f": 1,
+   "archivo": "caja.flac",
+   "es": "Caja",
+   "en": "Snare",
+   "mic_es": "dinámico sobre el parche, con fuga del hi-hat",
+   "mic_en": "dynamic on the top head, with hi-hat bleed",
+   "bytes": 2120544,
+   "sha256_16": "3672d9a1626b7f9c"
+  },
+  {
+   "f": 2,
+   "archivo": "hihat.flac",
+   "es": "Hi-hat",
+   "en": "Hi-hat",
+   "mic_es": "condensador de lápiz",
+   "mic_en": "pencil condenser",
+   "bytes": 3077686,
+   "sha256_16": "71cf3c3d252b7723"
+  },
+  {
+   "f": 3,
+   "archivo": "bajo_di.flac",
+   "es": "Bajo DI",
+   "en": "Bass DI",
+   "mic_es": "caja directa del bajo eléctrico (dedos)",
+   "mic_en": "electric bass DI (fingerstyle)",
+   "bytes": 879529,
+   "sha256_16": "785a7bfa24de5da8"
+  },
+  {
+   "f": 4,
+   "archivo": "guitarra.flac",
+   "es": "Guitarra",
+   "en": "Guitar",
+   "mic_es": "eléctrica limpia con eco, micrófono frente al amplificador",
+   "mic_en": "clean electric with echo, mic on the amp",
+   "bytes": 2253200,
+   "sha256_16": "7205cf43e3e11c0f"
+  },
+  {
+   "f": 5,
+   "archivo": "piano.flac",
+   "es": "Piano",
+   "en": "Piano",
+   "mic_es": "piano de cola, salida de línea (teclado)",
+   "mic_en": "grand piano, line out (keys)",
+   "bytes": 1218410,
+   "sha256_16": "3115acb19251a83b"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_soprano.flac",
+   "es": "Voz soprano",
+   "en": "Soprano vocal",
+   "mic_es": "condensador de mano: vocalise sin palabras (Clara Epic, ACE Studio)",
+   "mic_en": "handheld condenser: wordless vocalise (Clara Epic, ACE Studio)",
+   "bytes": 2652271,
+   "sha256_16": "70076db340d69ec1"
+  },
+  {
+   "f": 8,
+   "archivo": "caja_abajo.flac",
+   "es": "Caja abajo",
+   "en": "Snare bottom",
+   "mic_es": "dinámico bajo la caja (bordona)",
+   "mic_en": "dynamic under the snare (wires)",
+   "bytes": 1271613,
+   "sha256_16": "2c2c00c0a97f86a9"
+  },
+  {
+   "f": 9,
+   "archivo": "tom1.flac",
+   "es": "Tom 1",
+   "en": "Tom 1",
+   "mic_es": "dinámico de clip en el tom",
+   "mic_en": "clip-on dynamic on the tom",
+   "bytes": 1068435,
+   "sha256_16": "383b2eeb72153e04"
+  },
+  {
+   "f": 10,
+   "archivo": "tom_piso.flac",
+   "es": "Tom de piso",
+   "en": "Floor tom",
+   "mic_es": "dinámico de clip en el tom de piso",
+   "mic_en": "clip-on dynamic on the floor tom",
+   "bytes": 714423,
+   "sha256_16": "15bdd8ef2d8da9ba"
+  },
+  {
+   "f": 11,
+   "archivo": "oh_izq.flac",
+   "es": "OH izq.",
+   "en": "OH L",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, izquierda",
+   "mic_en": "small-diaphragm condenser over the kit, left",
+   "bytes": 2501840,
+   "sha256_16": "58836bd9981bf09c"
+  },
+  {
+   "f": 12,
+   "archivo": "oh_der.flac",
+   "es": "OH der.",
+   "en": "OH R",
+   "mic_es": "condensador de diafragma pequeño sobre la batería, derecha",
+   "mic_en": "small-diaphragm condenser over the kit, right",
+   "bytes": 2608253,
+   "sha256_16": "a92bb8d88e6e465a"
+  },
+  {
+   "f": 13,
+   "archivo": "cuerdas_izq.flac",
+   "es": "Cuerdas izq.",
+   "en": "Strings L",
+   "mic_es": "par sobre la sección de cuerdas, izquierda (violines)",
+   "mic_en": "pair over the string section, left (violins)",
+   "bytes": 2415343,
+   "sha256_16": "49af0e0a3f8453ce"
+  },
+  {
+   "f": 14,
+   "archivo": "cuerdas_der.flac",
+   "es": "Cuerdas der.",
+   "en": "Strings R",
+   "mic_es": "par sobre la sección de cuerdas, derecha (chelos y contrabajos)",
+   "mic_en": "pair over the string section, right (cellos and basses)",
+   "bytes": 2353217,
+   "sha256_16": "7d1c60db9ec96af4"
+  },
+  {
+   "f": 15,
+   "archivo": "metales.flac",
+   "es": "Metales",
+   "en": "Brass",
+   "mic_es": "dinámico frente a las trompas",
+   "mic_en": "dynamic in front of the horns",
+   "bytes": 1561990,
+   "sha256_16": "7b480ee0b49f4dad"
+  }
+ ],
+ "voces": [
+  {
+   "f": 6,
+   "archivo": "voz_cancion_femenina.flac",
+   "es": "Voz cantada (mujer, inglés): Clara Cinematic",
+   "en": "Sung vocal (female, English): Clara Cinematic",
+   "bytes": 2620991,
+   "sha256_16": "242a735f600e7cbc"
+  },
+  {
+   "f": 6,
+   "archivo": "voz_cancion_masculina.flac",
+   "es": "Voz cantada (hombre, inglés): David",
+   "en": "Sung vocal (male, English): David",
+   "bytes": 2337382,
+   "sha256_16": "8b2d2dcbc11e7380"
+  }
+ ]
+}

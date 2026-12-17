@@ -1,0 +1,65 @@
+{
+ "nota": "Canciones de la banda grabada (exportar_estilos.py). La primera es la predeterminada.",
+ "canciones": [
+  {
+   "clave": "horizonte",
+   "carpeta": "",
+   "titulo": "Horizonte",
+   "es": "Horizonte · orquestal (predeterminada)",
+   "en": "Horizonte · orchestral (default)",
+   "bpm": 100,
+   "compases": 24,
+   "segundos": 57.6
+  },
+  {
+   "clave": "faro",
+   "carpeta": "faro/",
+   "titulo": "Faro",
+   "es": "Faro · cinemático",
+   "en": "Faro · cinematic",
+   "bpm": 84,
+   "compases": 16,
+   "segundos": 45.714292
+  },
+  {
+   "clave": "brisa",
+   "carpeta": "brisa/",
+   "titulo": "Brisa",
+   "es": "Brisa · chillout",
+   "en": "Brisa · chillout",
+   "bpm": 90,
+   "compases": 16,
+   "segundos": 42.666667
+  },
+  {
+   "clave": "ribera",
+   "carpeta": "ribera/",
+   "titulo": "Ribera",
+   "es": "Ribera · cumbia",
+   "en": "Ribera · cumbia",
+   "bpm": 96,
+   "compases": 16,
+   "segundos": 40.0
+  },
+  {
+   "clave": "ciudad",
+   "carpeta": "ciudad/",
+   "titulo": "Ciudad de luz",
+   "es": "Ciudad de luz · pop",
+   "en": "Ciudad de luz · pop",
+   "bpm": 116,
+   "compases": 16,
+   "segundos": 33.103458
+  },
+  {
+   "clave": "medianoche",
+   "carpeta": "medianoche/",
+   "titulo": "Medianoche",
+   "es": "Medianoche · jazz con swing",
+   "en": "Medianoche · swing jazz",
+   "bpm": 120,
+   "compases": 16,
+   "segundos": 32.0
+  }
+ ]
+}

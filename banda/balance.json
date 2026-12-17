@@ -1,0 +1,86 @@
+{
+ "titulo": "Horizonte (TSPM, 2026)",
+ "nota": "Primera mezcla de sala de referencia (dB por toma, sin ecualizar ni comprimir; panorama −1 izquierda a +1 derecha, vista del público). Las ganancias de senales.ts (MEZCLA_BANDA) y acustica_banda.py.",
+ "voz": "voz_cancion_femenina",
+ "tomas": {
+  "bombo": {
+   "db": -6,
+   "pan": 0,
+   "lufs_toma": -23.8
+  },
+  "caja": {
+   "db": -9,
+   "pan": 0.05,
+   "lufs_toma": -28.5
+  },
+  "hihat": {
+   "db": -18,
+   "pan": 0.35,
+   "lufs_toma": -20.1
+  },
+  "caja_abajo": {
+   "db": -20,
+   "pan": 0.05,
+   "lufs_toma": -22.7
+  },
+  "tom1": {
+   "db": -14,
+   "pan": 0.15,
+   "lufs_toma": -21.4
+  },
+  "tom_piso": {
+   "db": -12,
+   "pan": -0.35,
+   "lufs_toma": -22.1
+  },
+  "oh_izq": {
+   "db": -17,
+   "pan": -0.8,
+   "lufs_toma": -25.7
+  },
+  "oh_der": {
+   "db": -17,
+   "pan": 0.8,
+   "lufs_toma": -25.6
+  },
+  "bajo_di": {
+   "db": -9,
+   "pan": 0,
+   "lufs_toma": -17.9
+  },
+  "guitarra": {
+   "db": -15,
+   "pan": -0.45,
+   "lufs_toma": -20.0
+  },
+  "piano": {
+   "db": -9,
+   "pan": 0.4,
+   "lufs_toma": -19.3
+  },
+  "cuerdas_izq": {
+   "db": -16,
+   "pan": -0.6,
+   "lufs_toma": -16.5
+  },
+  "cuerdas_der": {
+   "db": -16,
+   "pan": 0.6,
+   "lufs_toma": -16.9
+  },
+  "metales": {
+   "db": -16,
+   "pan": 0.25,
+   "lufs_toma": -17.2
+  },
+  "voz_cancion_femenina": {
+   "db": -8,
+   "pan": 0,
+   "lufs_toma": -16.0
+  }
+ },
+ "mezcla": {
+  "lufs": -23.1,
+  "pico_dbfs": -4.2
+ }
+}

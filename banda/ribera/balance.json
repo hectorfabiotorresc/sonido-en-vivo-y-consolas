@@ -1,0 +1,86 @@
+{
+ "titulo": "Ribera (TSPM, 2026)",
+ "nota": "Primera mezcla de sala de referencia (dB por toma, sin ecualizar ni comprimir; panorama −1 izquierda a +1 derecha, vista del público). Cada toma queda con la misma sonoridad relativa que en «Horizonte» (exportar_estilos.py).",
+ "voz": "voz_cancion_femenina",
+ "tomas": {
+  "bombo": {
+   "db": -4.9,
+   "pan": 0,
+   "lufs_toma": -24.9
+  },
+  "caja": {
+   "db": -11.2,
+   "pan": 0.05,
+   "lufs_toma": -26.3
+  },
+  "hihat": {
+   "db": -14.8,
+   "pan": 0.35,
+   "lufs_toma": -23.3
+  },
+  "caja_abajo": {
+   "db": -14.8,
+   "pan": 0.05,
+   "lufs_toma": -27.9
+  },
+  "tom1": {
+   "db": -12.2,
+   "pan": 0.15,
+   "lufs_toma": -23.2
+  },
+  "tom_piso": {
+   "db": -13.4,
+   "pan": -0.35,
+   "lufs_toma": -20.7
+  },
+  "oh_izq": {
+   "db": -19.7,
+   "pan": -0.8,
+   "lufs_toma": -23.0
+  },
+  "oh_der": {
+   "db": -20.3,
+   "pan": 0.8,
+   "lufs_toma": -22.3
+  },
+  "bajo_di": {
+   "db": -9.2,
+   "pan": 0,
+   "lufs_toma": -17.7
+  },
+  "guitarra": {
+   "db": -13.7,
+   "pan": -0.45,
+   "lufs_toma": -21.3
+  },
+  "piano": {
+   "db": -11.9,
+   "pan": 0.4,
+   "lufs_toma": -16.4
+  },
+  "cuerdas_izq": {
+   "db": -15.4,
+   "pan": -0.6,
+   "lufs_toma": -17.1
+  },
+  "cuerdas_der": {
+   "db": -16.0,
+   "pan": 0.6,
+   "lufs_toma": -16.9
+  },
+  "metales": {
+   "db": -11.7,
+   "pan": 0.25,
+   "lufs_toma": -21.5
+  },
+  "voz_cancion_femenina": {
+   "db": -7.6,
+   "pan": 0,
+   "lufs_toma": -16.4
+  }
+ },
+ "mezcla": {
+  "lufs": -23.3,
+  "pico_dbfs": -4.5
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "titulo": "Ciudad de luz (TSPM, 2026)",
+ "nota": "Primera mezcla de sala de referencia (dB por toma, sin ecualizar ni comprimir; panorama −1 izquierda a +1 derecha, vista del público). Cada toma queda con la misma sonoridad relativa que en «Horizonte» (exportar_estilos.py).",
+ "voz": "voz_cancion_femenina",
+ "tomas": {
+  "bombo": {
+   "db": -5.2,
+   "pan": 0,
+   "lufs_toma": -24.6
+  },
+  "caja": {
+   "db": -15.5,
+   "pan": 0.05,
+   "lufs_toma": -22.0
+  },
+  "hihat": {
+   "db": -18.2,
+   "pan": 0.35,
+   "lufs_toma": -19.9
+  },
+  "caja_abajo": {
+   "db": -17.3,
+   "pan": 0.05,
+   "lufs_toma": -25.4
+  },
+  "tom1": {
+   "db": -17.3,
+   "pan": 0.15,
+   "lufs_toma": -18.1
+  },
+  "tom_piso": {
+   "db": -14.0,
+   "pan": -0.35,
+   "lufs_toma": -20.1
+  },
+  "oh_izq": {
+   "db": -19.0,
+   "pan": -0.8,
+   "lufs_toma": -23.7
+  },
+  "oh_der": {
+   "db": -18.1,
+   "pan": 0.8,
+   "lufs_toma": -24.5
+  },
+  "bajo_di": {
+   "db": -11.2,
+   "pan": 0,
+   "lufs_toma": -15.7
+  },
+  "guitarra": {
+   "db": -16.8,
+   "pan": -0.45,
+   "lufs_toma": -18.2
+  },
+  "piano": {
+   "db": -12.0,
+   "pan": 0.4,
+   "lufs_toma": -16.3
+  },
+  "cuerdas_izq": {
+   "db": -16.6,
+   "pan": -0.6,
+   "lufs_toma": -15.9
+  },
+  "cuerdas_der": {
+   "db": -17.2,
+   "pan": 0.6,
+   "lufs_toma": -15.7
+  },
+  "metales": {
+   "db": -14.5,
+   "pan": 0.25,
+   "lufs_toma": -18.7
+  },
+  "voz_cancion_femenina": {
+   "db": -5.7,
+   "pan": 0,
+   "lufs_toma": -18.3
+  }
+ },
+ "mezcla": {
+  "lufs": -22.9,
+  "pico_dbfs": -4.8
+ }
+}

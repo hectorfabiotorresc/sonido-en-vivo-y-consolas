@@ -1,0 +1,86 @@
+{
+ "titulo": "Faro (TSPM, 2026)",
+ "nota": "Primera mezcla de sala de referencia (dB por toma, sin ecualizar ni comprimir; panorama −1 izquierda a +1 derecha, vista del público). Cada toma queda con la misma sonoridad relativa que en «Horizonte» (exportar_estilos.py).",
+ "voz": "voz_cancion_femenina",
+ "tomas": {
+  "bombo": {
+   "db": -6.0,
+   "pan": 0,
+   "lufs_toma": -23.8
+  },
+  "caja": {
+   "db": -10.2,
+   "pan": 0.05,
+   "lufs_toma": -27.3
+  },
+  "hihat": {
+   "db": -18.2,
+   "pan": 0.35,
+   "lufs_toma": -19.9
+  },
+  "caja_abajo": {
+   "db": -20.8,
+   "pan": 0.05,
+   "lufs_toma": -21.9
+  },
+  "tom1": {
+   "db": -11.4,
+   "pan": 0.15,
+   "lufs_toma": -24.0
+  },
+  "tom_piso": {
+   "db": -9.2,
+   "pan": -0.35,
+   "lufs_toma": -24.9
+  },
+  "oh_izq": {
+   "db": -18.9,
+   "pan": -0.8,
+   "lufs_toma": -23.8
+  },
+  "oh_der": {
+   "db": -17.3,
+   "pan": 0.8,
+   "lufs_toma": -25.3
+  },
+  "bajo_di": {
+   "db": -7.2,
+   "pan": 0,
+   "lufs_toma": -19.7
+  },
+  "guitarra": {
+   "db": -20.3,
+   "pan": -0.45,
+   "lufs_toma": -14.7
+  },
+  "piano": {
+   "db": -6.2,
+   "pan": 0.4,
+   "lufs_toma": -22.1
+  },
+  "cuerdas_izq": {
+   "db": -15.9,
+   "pan": -0.6,
+   "lufs_toma": -16.6
+  },
+  "cuerdas_der": {
+   "db": -16.7,
+   "pan": 0.6,
+   "lufs_toma": -16.2
+  },
+  "metales": {
+   "db": -14.7,
+   "pan": 0.25,
+   "lufs_toma": -18.5
+  },
+  "voz_cancion_femenina": {
+   "db": -9.4,
+   "pan": 0,
+   "lufs_toma": -14.6
+  }
+ },
+ "mezcla": {
+  "lufs": -22.8,
+  "pico_dbfs": -2.9
+ }
+}
